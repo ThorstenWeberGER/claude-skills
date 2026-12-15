@@ -102,7 +102,7 @@ Ten of the checklist's items already held. Six did not:
 
 **`check.py --rules`, the coverage manifest.** Prints the 62 checks grouped by the file their rule lives in, then names the judgment-only rules that no check covers.
 
-**`evals/evals.json`, six cases and 34 assertions.** Format per the docs. Each case carries a non-standard `gap` field naming the development failure it comes from, because the docs are firm that evals should target real gaps and this skill was built before its evals existed. Two are the founding failures: the em dash that shipped while its pass was reported as run, and "toward the end of last month" that came back as a specific date. One case, `should-not-trigger-on-a-code-question`, measures trigger accuracy, which we had never tested at all. A test asserts the file stays valid and its inputs exist.
+**`evals/evals.json`, six cases and 34 assertions.** Format per the docs. Each case carries a non-standard `gap` field naming the development failure it comes from, because the docs are firm that evals should target real gaps and this skill was built before its evals existed. Two are the founding failures: the em dash that shipped while its pass was reported as run, and "approximately last Tuesday" that came back as a specific date. The case's input file says "toward the end of last month" instead. One case, `should-not-trigger-on-a-code-question`, measures trigger accuracy, which we had never tested at all. A test asserts the file stays valid and its inputs exist.
 
 **The description**, now third person, naming the deliverable types and the trigger verbs a user would actually say.
 

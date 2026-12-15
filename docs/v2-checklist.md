@@ -177,7 +177,7 @@ Researched how working prose style guides get built, and what the platform runni
 
 ### 18. Evals exist, and have not been run
 
-`evals/evals.json`, six cases and 34 assertions, in the format the authoring docs specify. Each carries a `gap` field naming the development failure it targets, because the docs say to build evals against real gaps and this skill was built before its evals existed. Two are the founding failures: the em dash shipped while its pass was reported as run, and "toward the end of last month" returned as a specific date. A test keeps the file valid and its inputs present.
+`evals/evals.json`, six cases and 34 assertions, in the format the authoring docs specify. Each carries a `gap` field naming the development failure it targets, because the docs say to build evals against real gaps and this skill was built before its evals existed. Two are the founding failures: the em dash shipped while its pass was reported as run, and "approximately last Tuesday" returned as a specific date. The case's input file says "toward the end of last month" instead. A test keeps the file valid and its inputs present.
 
 **Why they are not run, and why that matters.** The docs say a baseline comparison needs a fresh session per case, with the skill disabled for one arm, because leftover context from authoring masks gaps in the written instructions. **Every test this project has ever run has run inside the authoring session**, which is precisely that condition. So `tests/test.sh` and `evals/` measure different things and neither substitutes for the other. One case, `should-not-trigger-on-a-code-question`, measures trigger accuracy, which had never been tested at all.
 
