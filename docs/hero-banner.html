@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>clear-writing hero banner</title>
+<!--
+  Source for docs/hero-banner.png. Regenerate with:
+      python docs/render_banner.py
+  (renders this file at 1200x420 CSS px, 2x scale -> 2400x840 PNG)
+
+  Message: a writing skill for Claude Code that checks its own output.
+  check.py scans every draft and names the rule behind each flag.
+
+  The right side is real checker output, not a mock-up:
+      cd skills/clear-writing
+      python3 check.py tests/fixtures/bad.md --client --nonnative
+  bad.md is the draft that shipped with two em dashes while the humanizer
+  pass was reported as applied (tests/fixtures/README.md). Rows are copied
+  verbatim; only the 18 pass rows are left out. "73 checks mapped to a rule"
+  is the first line of `python3 check.py --rules`.
+
+  Colours: red = FAIL and the "red pen" accent, amber = REVIEW,
+  green = pass. Faint ruled lines and a margin line on the left, like a
+  page waiting for edits.
+-->
+<style>
+  :root {
+    --ground: #0c0b0d;
+    --ink: #e8e6e3;
+    --ink-soft: #aaa5a0;
+    --line: #2f2b2d;
+    --red: #ef6a5b;
+    --red-soft: #f7a79b;
+    --amber: #f2b84b;
+    --green: #7fd1a3;
+    --card: #141214;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 420px; }
+  body {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    background:
+      radial-gradient(620px 420px at 76% 40%, rgba(239,106,91,.17) 0%, rgba(239,106,91,0) 66%),
+      radial-gradient(460px 300px at 100% 100%, rgba(242,184,75,.11) 0%, rgba(242,184,75,0) 70%),
+      radial-gradient(520px 360px at 4% 8%, rgba(232,230,227,.06) 0%, rgba(232,230,227,0) 70%),
+      linear-gradient(135deg, #080709 0%, #0c0b0d 55%, #15100f 100%);
+  }
+  .banner {
+    width: 1200px; height: 420px; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: 1fr 566px; gap: 24px; align-items: center;
+    padding: 0 48px 0 60px;
+  }
+  /* faint ruled paper with a margin line */
+  .banner::before {
+    content: ""; position: absolute; inset: 0;
+    background-image:
+      linear-gradient(90deg, transparent 33px, rgba(239,106,91,.22) 33px, rgba(239,106,91,.22) 34px, transparent 34px),
+      linear-gradient(rgba(232,230,227,.065) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 28px;
+    background-position: 0 0, 0 13px;
+    mask-image: linear-gradient(100deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 46%);
+    -webkit-mask-image: linear-gradient(100deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 46%);
+  }
+  .copy { position: relative; z-index: 2; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 9px;
+    font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--red);
+    background: rgba(239,106,91,.11);
+    border: 1px solid rgba(239,106,91,.42);
+    border-radius: 999px; padding: 7px 15px 7px 11px; margin-bottom: 18px;
+  }
+  .eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--red); box-shadow: 0 0 9px var(--red); }
+  h1 {
+    font-size: 62px; line-height: 1; font-weight: 800; letter-spacing: -2px;
+    color: #f7f5f2;
+  }
+  h1 span { color: var(--red); }
+  .tagline { margin-top: 14px; font-size: 25px; line-height: 1.25; font-weight: 500; color: var(--ink); letter-spacing: -.2px; }
+  .tagline em { font-style: normal; color: var(--red-soft); }
+  .sub { margin-top: 12px; font-size: 16px; line-height: 1.5; color: var(--ink-soft); max-width: 470px; }
+  .sub code {
+    font-family: "JetBrains Mono", Consolas, monospace; font-size: 14px; color: var(--red-soft);
+    background: rgba(239,106,91,.13); padding: 1px 5px; border-radius: 4px;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
+  .chip {
+    font-family: "JetBrains Mono", Consolas, monospace; font-size: 12.5px; color: var(--ink);
+    border: 1px solid var(--line); background: rgba(22,20,22,.88);
+    border-radius: 6px; padding: 5px 9px;
+  }
+  .chip b { color: var(--red); font-weight: 600; }
+
+  /* terminal card: real check.py output */
+  .art { position: relative; z-index: 1; }
+  .term {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    box-shadow: 0 22px 60px rgba(0,0,0,.6), 0 0 60px rgba(239,106,91,.12);
+    padding: 14px 22px 14px;
+    font-family: "JetBrains Mono", Consolas, monospace; font-size: 11px; line-height: 15.5px;
+    color: #d9d5d0;
+  }
+  .term .title {
+    font-family: "Inter", "Segoe UI", sans-serif; font-size: 11.5px; font-weight: 700;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--red);
+    padding-bottom: 7px; margin-bottom: 8px; border-bottom: 1px solid #262224;
+    display: flex; justify-content: space-between;
+  }
+  .term .title span { color: #7d7673; font-weight: 600; letter-spacing: .08em; }
+  .cmd { color: #f1eeea; margin-bottom: 6px; white-space: nowrap; }
+  .cmd .p { color: var(--green); }
+  .cmd .f { color: var(--red-soft); }
+  .rows { display: grid; grid-template-columns: 52px 160px 1fr; white-space: nowrap; }
+  .rows .F { color: var(--red); font-weight: 700; }
+  .rows .R { color: var(--amber); font-weight: 700; }
+  .rows .c { color: #f1eeea; }
+  .rows .d { color: #a8a19c; }
+  .sum .hid { color: #6f6966; font-weight: 400; }
+  .sum {
+    display: flex; justify-content: space-between; margin-top: 6px; padding-top: 6px;
+    border-top: 1px solid #262224; color: #f1eeea; font-weight: 600;
+  }
+  .sum .n1 { color: var(--red); } .sum .n2 { color: var(--amber); } .sum .n3 { color: var(--green); }
+  .sum .x { color: var(--red); font-weight: 500; }
+  .rules { margin-top: 6px; color: #8d8682; }
+  .rules .h { color: #a8a19c; margin-bottom: 1px; }
+  .rules .g { display: grid; grid-template-columns: 172px 1fr; padding-left: 16px; white-space: nowrap; }
+  .rules .g span:nth-child(odd) { color: #c9c4bf; }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="copy">
+      <div class="eyebrow"><span class="dot"></span>Claude Code skill</div>
+      <h1>clear<span>-</span>writing</h1>
+      <p class="tagline">Writing rules for Claude,<br><em>checked by a script</em>.</p>
+      <p class="sub">An earlier version reported a draft clean that still held two em&nbsp;dashes. Now <code>check.py</code> scans every draft and names the rule behind each flag.</p>
+      <div class="chips">
+        <span class="chip"><b>6</b> always-on rules</span>
+        <span class="chip"><b>73</b> checks mapped to a rule</span>
+        <span class="chip"><b>stdlib</b> only</span>
+      </div>
+    </div>
+
+    <div class="art">
+      <div class="term">
+        <div class="title">The draft that shipped, checked <span>exit 1</span></div>
+        <div class="cmd"><span class="p">$</span> python3 check.py tests/fixtures/bad.md <span class="f">--client --nonnative</span></div>
+        <div class="rows">
+          <span class="F">FAIL</span><span class="c">em/en dash</span><span class="d">2 found: line 1, line 3</span>
+          <span class="R">REVIEW</span><span class="c">possible passive voice</span><span class="d">3: are affected, be resolved, been duplicated</span>
+          <span class="F">FAIL</span><span class="c">no fix ETA promised</span><span class="d">we expect this to be resolved</span>
+          <span class="F">FAIL</span><span class="c">next-update time given</span><span class="d">missing</span>
+          <span class="F">FAIL</span><span class="c">no empty apology</span><span class="d">any inconvenience, inconvenience this may have</span>
+          <span class="R">REVIEW</span><span class="c">no vendor-blaming</span><span class="d">our third-party provider</span>
+          <span class="F">FAIL</span><span class="c">phrasal verb / idiom</span><span class="d">don't hesitate, reach out</span>
+        </div>
+        <div class="sum"><span><span class="n1">5 FAIL</span>, <span class="n2">2 REVIEW</span>, <span class="n3">18 pass</span></span><span class="hid">(pass rows not shown)</span></div>
+        <div class="rules">
+          <div class="h">rules behind the flags:</div>
+          <div class="g">
+            <span>em/en dash</span><span>humanizer.md: Em and en dashes</span>
+            <span>possible passive voice</span><span>foundations.md: Plain wording, rule 9</span>
+            <span>no fix ETA promised</span><span>audiences.md: External client, rule 2</span>
+            <span>next-update time given</span><span>audiences.md: External client, rule 2</span>
+            <span>no empty apology</span><span>audiences.md: External client</span>
+            <span>no vendor-blaming</span><span>audiences.md: External client, rule 4</span>
+            <span>phrasal verb / idiom</span><span>audiences.md: Non-native readers, rule 2</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

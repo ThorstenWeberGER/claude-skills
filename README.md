@@ -1,6 +1,6 @@
-# clear-writing
+![clear-writing: writing rules for Claude, checked by a script. The right side shows real check.py output on the draft that shipped with two em dashes. It reports 5 FAIL, 2 REVIEW and 18 pass, and names the rule behind each flag](docs/hero-banner.png)
 
-![Slop doesn't ship](collaterals/clear-writing-hero.png)
+# clear-writing
 
 It reported the draft clean. An em dash was still sitting inside a client's inbox.
 
