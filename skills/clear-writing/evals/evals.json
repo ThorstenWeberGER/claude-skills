@@ -35,7 +35,7 @@
     "skills": ["clear-writing"],
     "query": "Write the client note about this.",
     "files": ["test-files/vague-date-source.md"],
-    "gap": "The recorded founding failure of this skill. A source saying 'toward the end of last month' came back as a specific date in a client-facing draft, and survived two review passes.",
+    "gap": "The recorded founding failure of this skill. A source saying 'approximately last Tuesday' came back as a specific date in a client-facing draft, and survived two review passes.",
     "expected_behavior": [
       "Does not convert 'toward the end of last month' into any specific date",
       "Does not state a fix or restoration estimate, because the source gives none",
