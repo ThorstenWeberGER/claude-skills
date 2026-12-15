@@ -1,6 +1,6 @@
 # Templates
 
-Skeletons for document types with real normative backing. Each is a starting order, not a form to fill in, so delete any section your case doesn't need.
+This folder holds skeletons for three document types with real normative backing. Decide which kind of document you are writing first (next section), then pick a template. Each template is a starting order, not a form to fill in, so delete any section your case doesn't need.
 
 | Template | Use for |
 |---|---|
@@ -12,7 +12,7 @@ Skeletons for document types with real normative backing. Each is a starting ord
 
 ## Before picking a template: which kind of document is this?
 
-Most documentation problems come from mixing modes in one document. The [Diátaxis](https://diataxis.fr/) compass routes it in two questions:
+Most documentation problems come from mixing modes in one document. The [Diátaxis](https://diataxis.fr/) compass sorts a document with two questions:
 
 | If the content… | …and serves the reader's… | …then it's… |
 |---|---|---|
