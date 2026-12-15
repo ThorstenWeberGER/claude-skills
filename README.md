@@ -1,10 +1,8 @@
+![clear-writing: a sub-editor for every draft, each mark names its rule. The right side shows a real client note from the test fixtures, marked up in red the way check.py flagged it: 5 FAIL, 2 REVIEW. The corrected version fails none](docs/hero-banner.png)
+
 # clear-writing
 
-![Slop doesn't ship](collaterals/clear-writing-hero.png)
-
 It reported the draft clean. An em dash was still sitting inside a client's inbox.
-
-*The LinkedIn carousel system this banner comes from lives in [collaterals-creator](https://github.com/ThorstenWeberGER/collaterals-creator/tree/main/linkedin-carousel), a separate repo.*
 
 A Claude Code skill that applies a fixed ruleset whenever prose gets written or edited, then **verifies mechanically that the rules were actually applied**. That second half is the point. An earlier version reported its passes as run while shipping em dashes and an agentless passive in the same draft. That is why roughly a third of this skill is now enforcement rather than guidance.
 
