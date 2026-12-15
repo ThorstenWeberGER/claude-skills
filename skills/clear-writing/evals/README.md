@@ -34,7 +34,7 @@ The docs are firm about the order of work:
 
 This skill was built the other way round, so these evals were written afterwards. To keep them from being imagined requirements dressed as tests, every case's `gap` field names a failure that actually happened during development and is recorded in `docs/v2-checklist.md`. Nothing here tests a problem we invented.
 
-Two are the founding cases. In one, an em dash shipped in a client note while the pass that bans it was reported as run. In the other, a source reading "toward the end of last month" came back as a specific date and survived two review passes.
+Two are the founding cases. In one, an em dash shipped in a client note while the pass that bans it was reported as run. In the other, a source reading "approximately last Tuesday" came back as a specific date and survived two review passes. The case tests the same failure with a source that reads "toward the end of last month".
 
 ## Assertions are written to be gradeable
 

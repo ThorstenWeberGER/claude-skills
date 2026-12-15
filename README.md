@@ -39,7 +39,7 @@ Run `./install.sh` from the repo root. It symlinks the skill and the ground rule
 Once installed, the skill triggers on any request to write, draft, summarise, or edit English prose. `skills/clear-writing/SKILL.md` is the entry point. Two commands check the work:
 
 - **Verify a draft:** `python3 skills/clear-writing/check.py DRAFT.md [flags]`. Exit 0 means no FAILs.
-- **Test the skill itself:** `./skills/clear-writing/tests/test.sh`. Drift test plus 12 fixture assertions.
+- **Test the skill itself:** `./skills/clear-writing/tests/test.sh`. Drift test plus 28 assertions.
 
 Paths in this file are relative to the repo root. Paths inside the skill's own files are relative to `skills/clear-writing/`, which is what gets symlinked into `~/.claude/skills/`.
 
@@ -104,7 +104,7 @@ Say what you want in plain words. The table shows a phrase that picks each forma
 | To imitate an outlet's shape | "write this like the Economist" | `--house economist\|ft\|reuters\|hbr` | Conventions, not voice |
 | A README / install doc / meeting notes | "use the template" | none | See `templates/` |
 
-Flags combine: `--email --client`, `--article-full --nonnative`.
+Flags combine, as in `--client --nonnative` or `--article-full --nonnative`. The exception is `--client` with `--email`: the email caps belong to the management-summary variant, so `check.py` asks you to drop `--email`.
 
 ### Worked example: a management email
 
@@ -122,30 +122,37 @@ A passing draft looks like this fixture (`tests/fixtures/mgmt-email.md`, 101 wor
 >
 > The warehouse migration will finish on 12 September rather than 29 August. [...]
 >
-> Nothing is needed from you this week. If the date slips again I will flag it by 5 September.
+> Nothing is needed from you this week. If the date slips again I will flag it by 5 September, before it affects Q3 reporting.
 
 The shape: a subject line that survives being forwarded alone, three bullets that each stand as a fact the reader can act on, then prose. The bullet convention is borrowed from Reuters. The sentence length is not, because every publication measured writes sentences too long for a 125-word container.
 
 ### Which house style for an email?
 
-None of them whole. The email cap of 125 words over 5 sentences implies a 25-word ceiling, and Reuters' median is 30. Take the informational 7-14 word subject line from FT/Reuters, the summary bullets from Reuters, and the sentence length from HBR's tips format (median 12). Reject every publication's sentence length. `house-styles.md` has the full transfer table.
+None of them whole. The email cap of 125 words over 5 sentences implies a 25-word ceiling, and Reuters' median is 30. Take the informational 7-14 word subject line from FT/Reuters, the summary bullets from Reuters, and the sentence length from HBR's tips format (median 12). Reject the article medians of all four publications, which run too long for an email, and write 10-20 word sentences. `house-styles.md` has the full transfer table.
 
 ---
 
 ## 3. Architecture
 
-The repo has three layers, and the split matters: only the middle one gets installed.
+Two parts of the repo get installed: `install.sh` symlinks `CLAUDE.md` and `skills/clear-writing/` into `~/.claude/`. Everything else stays in the repo.
 
 ```
 .
 ├── README.md             this manual
 ├── CLAUDE.md             the six always-on ground rules (section 1b)
 ├── install.sh            symlinks the skill + CLAUDE.md into ~/.claude/
+├── .github/workflows/    CI: runs the skill's test suite on pushes touching it
+├── collaterals/          clear-writing-hero.png, an earlier README banner, now unlinked
 ├── docs/
 │   ├── how-to-derive-a-style-guide.md   the transferable method
 │   ├── research-styleguide-design.md    what the research found
 │   ├── v2-checklist.md   build status and open work
-│   └── backlog.md        the original wishlist. Also voice-sample Source 1
+│   ├── backlog.md        the original wishlist. Also voice-sample Source 1
+│   ├── example-hbr-voice.md   an example draft in the HBR house voice
+│   ├── hero-banner.png   the banner at the top of this file
+│   ├── hero-banner.html  its source. render_banner.py renders it to the PNG
+│   ├── render_banner.py
+│   └── superpowers/      the first design spec and build plan, 2026-08-22
 └── skills/clear-writing/ the skill itself. This whole directory is what installs
 ```
 
@@ -177,13 +184,13 @@ skills/clear-writing/
 
 Three files sit at the skill's top level and the rest are grouped. `SKILL.md` has to be there (Claude Code loads it by name), `CHECKLIST.md` is read on every single draft, and `check.py` is the command you type most often. Everything read occasionally, supplied by you, or used only for maintenance went into a folder.
 
-The rules run to about 20,000 words across `SKILL.md`, `CHECKLIST.md` and `references/`. `foundations.md` is the largest file because it carries the measured evidence for every rule, including which rules real publications contradicted.
+The rules run to about 22,000 words across `SKILL.md`, `CHECKLIST.md` and `references/`. `foundations.md` is the largest file because it carries the measured evidence for every rule, including which rules real publications contradicted.
 
 ### Full-mode pass order
 
 1. **`foundations.md`**. Always. Find the strongest point (cluster related findings before ranking them), work out why it matters to *this* reader, then lead with it. Plus plain wording, sentence and paragraph limits, headings and lists.
 2. **`formats.md`**. The deliverable's shape. Management summary (always paired with an email variant), or a short article. For notes and general prose, `foundations.md` alone is the whole ruleset.
-3. **`house-styles.md`**. Only if you asked for a specific outlet's conventions. Skip otherwise.
+3. **`house-styles.md`** + **`house-voices.md`**. Only if you asked for a specific outlet. The first gives its shape, the second its voice. Skip otherwise.
 4. **`audiences.md`**. What changes for a technical peer, an external client, non-native readers.
 5. **`DONTS.md`** + **`inputs/examples.md`**. Known violations.
 6. **`humanizer.md`**. The anti-slop pass, reading `inputs/voice-sample.md` for voice.
@@ -250,7 +257,7 @@ That last step is the one most likely to catch something real. It has caught a g
 
 `tests/test_drift.py` fails in three directions: a rule documented but not enforced, a term enforced but not documented, or a broken rule anchor (a rule `check.py` depends on that its reference file no longer states). Injecting a fault in each direction confirmed that the test can fail.
 
-The suite also runs the dash check over the skill's own prose, plus this file and `CLAUDE.md`, and locks the number of dash characters the three scripts are allowed to contain. The rule was described across 20,000 words while 257 dashes sat in the files describing it, so it is now enforced rather than intended. Injecting a violation of each guard confirmed that each one fails.
+The suite also runs the full check, every FAIL type, over the skill's own prose, this file, `CLAUDE.md` and three files in `docs/`. It locks the number of dash characters the three scripts are allowed to contain. The check started as a dash-only guard: the rule was described across 20,000 words while 257 dashes sat in the files describing it, so it is now enforced rather than intended. Injecting a violation of each guard confirmed that each one fails.
 
 CI runs this on any push touching the skill.
 
@@ -278,7 +285,7 @@ The drift test keeps documentation and enforcement honest: change a wordlist in 
 
 **Format matters more than publication.** HBR's tips list runs a 12-word median sentence against 19-22 in its own features. Same masthead, same editors. This is why `formats.md` routes on how a piece will be read, not on who publishes it.
 
-**"Zero subheadings" was wrong.** It held across nine Economist excerpts and four FT articles, then broke on Reuters and HBR, which both use subheads and summary bullets. Wire copy is written to be re-cut; a weekly feature is read end to end. The conditional rule survived and the universal claim did not. This happened three times in development, a finding holding on two sources and breaking on the third, and the pattern is recorded in-file as a caution.
+**"Zero subheadings" was wrong.** It held across nine Economist excerpts and four FT articles, then broke on Reuters and HBR, which both use subheads. Reuters also opens its articles with summary bullets. Wire copy is written to be re-cut; a weekly feature is read end to end. The conditional rule survived and the universal claim did not. This happened three times in development, a finding holding on two sources and breaking on the third, and the pattern is recorded in-file as a caution.
 
 **Rules that real publications contradicted, and lost:** the 3-6 bullet range (no primary support, now labelled house convention), "short words over long" (the real rule is familiarity), absolute active voice (two legitimate exceptions), "minimise abbreviations" (the real convention is gloss-then-use).
 
