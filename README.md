@@ -21,6 +21,7 @@ That is why the second half is the point. An earlier version reported its passes
 - [7. Design decisions](#7-design-decisions)
 - [8. Known limits](#8-known-limits)
 - [9. Provenance](#9-provenance)
+- [License](#license)
 
 ---
 
@@ -68,7 +69,7 @@ Six rules must hold in every reply, including ones where no writing task was req
 |---|---|---|---|
 | **Always on** | `~/.claude/CLAUDE.md` | The six ground rules below | Context on every turn, which is why it stays at six |
 | **Project** | `<repo>/CLAUDE.md` | Repo conventions, pointer to the skill | Per-project only |
-| **On demand** | `~/.claude/skills/clear-writing/` | The full ~23,000 words | Loaded when writing starts |
+| **On demand** | `~/.claude/skills/clear-writing/` | The full ~22,000 words | Loaded when writing starts |
 
 ### The six rules
 
@@ -314,3 +315,7 @@ Plain-wording and list rules come from primary text in the publishers' own repos
 Templates come from the standard-readme spec, The Good Docs Project, Robert's Rules, the GitLab handbook, and [Diátaxis](https://diataxis.fr/). `humanizer.md` is condensed from Wikipedia's *Signs of AI writing* via [blader/humanizer](https://github.com/blader/humanizer) (MIT).
 
 Publication measurements come from articles supplied during development. No source text is stored here beyond quotations under 15 words. Per-rule attribution, including which rules each publication corrected, is in `references/foundations.md` under Sources.
+
+## License
+
+MIT, copyright 2026 Thorsten Weber. See [LICENSE](LICENSE), which also carries the MIT notice of blader/humanizer for `humanizer.md`.

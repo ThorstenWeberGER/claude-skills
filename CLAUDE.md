@@ -24,7 +24,7 @@ Six rules that apply to **every** response, including chat replies and commit me
 |---|---|---|
 | **Always on** | `~/.claude/CLAUDE.md` | These six rules. Every session, every project |
 | **Project** | `<repo>/CLAUDE.md` | Repo-specific conventions, and a pointer to the skill |
-| **On demand** | `~/.claude/skills/clear-writing/` | The full ~23,000-word ruleset, loaded when writing starts |
+| **On demand** | `~/.claude/skills/clear-writing/` | The full ~22,000-word ruleset, loaded when writing starts |
 
 This file is the canonical copy. `./install.sh` links it into `~/.claude/` so a `git pull` updates every machine at once.
 

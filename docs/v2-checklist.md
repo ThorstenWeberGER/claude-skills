@@ -2,7 +2,7 @@
 
 Last updated 2026-08-23. The skill lives in this repo at `skills/clear-writing/`. Start with the repo-root `README.md`, which is the user-facing manual; this file tracks status and open work.
 
-Run `./skills/clear-writing/tests/test.sh` to verify the whole thing. Currently all green: drift test in sync, 23/23 rule anchors present, 16 fixtures behaving as expected. About 20,000 words of rules (28,900 counting fixtures and scripts); 66 checks in `check.py`.
+Run `./skills/clear-writing/tests/test.sh` to verify the whole thing. Currently all green: drift test in sync, 36/36 rule anchors present, 10 fixture assertions passing. About 22,000 words of rules (44,000 counting every Markdown, Python, shell and JSON file in `skills/clear-writing/`); 73 checks in `check.py` mapped to a rule.
 
 ---
 
