@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>clear-writing hero banner</title>
+<!--
+  Source for docs/hero-banner.png. Regenerate with:
+      python docs/render_banner.py
+  (renders this file at 1200x420 CSS px, 2x scale -> 2400x840 PNG)
+
+  Message: check.py edits a draft like a newspaper sub-editor, and every
+  mark names the rule behind it. The page on the desk is the real fixture
+  skills/clear-writing/tests/fixtures/bad.md, marked up towards the real
+  corrected version tests/fixtures/good.md. Rule names in the margin are
+  verbatim from `check.py bad.md --client --nonnative`. The stamp and the
+  result line are that run and the run on good.md.
+
+  Colours: warm desk dark, newsprint cream for the page, editor's red ink
+  for every correction. Headline serif = Charter (Georgia on Windows).
+-->
+<style>
+  :root {
+    --ink: #ece6da;
+    --ink-soft: #b3aa9b;
+    --line: #3a332b;
+    --red: #d2412f;
+    --red-soft: #f0907b;
+    --paper: #f5f0e5;
+    --paper-ink: #24211c;
+    --paper-soft: #7d7466;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 420px; }
+  body {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    background:
+      radial-gradient(600px 420px at 78% 40%, rgba(245,240,229,.10) 0%, rgba(245,240,229,0) 66%),
+      radial-gradient(420px 300px at 96% 100%, rgba(210,65,47,.16) 0%, rgba(210,65,47,0) 70%),
+      radial-gradient(520px 360px at 4% 8%, rgba(210,65,47,.08) 0%, rgba(210,65,47,0) 70%),
+      linear-gradient(135deg, #0c0a08 0%, #110e0b 55%, #17120e 100%);
+  }
+  .banner {
+    width: 1200px; height: 420px; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: 540px 1fr; align-items: center;
+    padding-left: 60px;
+  }
+  /* faint ruled lines on the left, like a reporter's notebook */
+  .banner::before {
+    content: ""; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(236,230,218,.055) 1px, transparent 1px);
+    background-size: 100% 28px;
+    mask-image: linear-gradient(100deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 46%);
+    -webkit-mask-image: linear-gradient(100deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 46%);
+  }
+  .copy { position: relative; z-index: 2; max-width: 500px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 9px;
+    font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--red-soft);
+    background: rgba(210,65,47,.12);
+    border: 1px solid rgba(210,65,47,.45);
+    border-radius: 999px; padding: 7px 15px 7px 11px; margin-bottom: 18px;
+  }
+  .eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: #ff5a44; box-shadow: 0 0 9px #ff5a44; }
+  h1 {
+    font-family: "Charter", "Bitstream Charter", Georgia, serif; font-weight: 700;
+    font-size: 66px; line-height: 1; letter-spacing: -1px; color: #f7f2e8;
+  }
+  h1 span { color: var(--red); }
+  .tagline { margin-top: 14px; font-size: 24px; line-height: 1.28; font-weight: 500; color: var(--ink); letter-spacing: -.2px; }
+  .tagline em { font-style: normal; color: var(--red-soft); }
+  .sub { margin-top: 12px; font-size: 16px; line-height: 1.5; color: var(--ink-soft); max-width: 470px; }
+  .sub code {
+    font-family: "JetBrains Mono", Consolas, monospace; font-size: 14px; color: #f6d2c8;
+    background: rgba(210,65,47,.16); padding: 1px 5px; border-radius: 4px;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
+  .chip {
+    font-family: "JetBrains Mono", Consolas, monospace; font-size: 12.5px; color: var(--ink);
+    border: 1px solid var(--line); background: rgba(28,23,19,.85);
+    border-radius: 6px; padding: 5px 9px;
+  }
+  .chip b { color: var(--red-soft); font-weight: 600; }
+  .chip i { font-style: normal; color: #8fd6a8; font-weight: 600; }
+
+  /* ---------- the desk ---------- */
+  .stage { position: relative; height: 420px; z-index: 1; }
+  .paper {
+    position: absolute; left: 30px; top: 22px; width: 560px; height: 386px;
+    transform: rotate(-1.6deg);
+    background:
+      radial-gradient(400px 260px at 20% 10%, rgba(255,255,255,.55), rgba(255,255,255,0) 70%),
+      var(--paper);
+    color: var(--paper-ink);
+    box-shadow: 0 30px 70px rgba(0,0,0,.65), 0 2px 0 rgba(0,0,0,.25);
+    padding: 18px 20px 14px 24px;
+    display: grid; grid-template-columns: 1fr 150px; column-gap: 14px;
+  }
+  .paper .head {
+    grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center;
+    font-family: "JetBrains Mono", Consolas, monospace; font-size: 10px; letter-spacing: .04em;
+    color: var(--paper-soft); border-bottom: 1px solid #d9d0bf; padding-bottom: 6px; margin-bottom: 8px;
+  }
+  .text {
+    font-family: "Charter", "Bitstream Charter", Georgia, serif;
+    font-size: 12.4px; line-height: 1.78; color: var(--paper-ink);
+  }
+  .text p { margin-bottom: 7px; }
+  .text .subj { font-weight: 700; }
+  .del { text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 1.6px; color: #6f675b; }
+  .ins {
+    color: var(--red); font-style: italic; font-weight: 700;
+    font-family: "Charter", "Bitstream Charter", Georgia, serif;
+  }
+  .ins::before { content: "\2038"; font-style: normal; margin: 0 1px 0 2px; }
+  .dash { display: inline-block; width: .95em; height: 1.2px; background: currentColor; vertical-align: .32em; margin: 0 .15em; }
+  .punct { display: inline-block; border: 1.4px solid var(--red); border-radius: 50%; padding: 0 3px; line-height: 1.1; color: #6f675b; margin-left: 2px; }
+  .n {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 14px; height: 14px; border-radius: 50%; border: 1.3px solid var(--red);
+    color: var(--red); font: 700 8.5px/1 "Inter", sans-serif; vertical-align: 2px; margin-left: 2px;
+  }
+  .margin { border-left: 1.5px solid rgba(210,65,47,.55); padding-left: 10px; }
+  .note { margin-bottom: 6px; }
+  .note .r { display: flex; gap: 5px; align-items: center; color: var(--red); font: 700 10.6px/1.2 "Inter", sans-serif; }
+  .note .r .n { margin-left: 0; vertical-align: 0; flex: none; }
+  .note .f { font: 9px/1.3 "JetBrains Mono", Consolas, monospace; color: var(--paper-soft); margin: 2px 0 0 19px; }
+  .stamp {
+    position: absolute; right: 22px; bottom: 52px; transform: rotate(-7deg);
+    border: 2px solid var(--red); color: var(--red); border-radius: 4px;
+    font: 800 11px/1 "Inter", sans-serif; letter-spacing: .07em; padding: 6px 8px 5px; background: rgba(245,240,229,.6);
+    opacity: .9; mix-blend-mode: multiply;
+  }
+  .after {
+    position: absolute; left: 24px; right: 20px; bottom: 12px;
+    font: 10px/1.2 "JetBrains Mono", Consolas, monospace; color: var(--paper-soft);
+    border-top: 1px solid #d9d0bf; padding-top: 7px;
+  }
+  .after b { color: #1f7a45; }
+  .pen { position: absolute; right: -30px; bottom: -6px; width: 260px; transform: rotate(-24deg); filter: drop-shadow(0 12px 14px rgba(0,0,0,.6)); }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="copy">
+      <div class="eyebrow"><span class="dot"></span>Claude Code skill</div>
+      <h1>clear<span>-</span>writing</h1>
+      <p class="tagline">A sub-editor for every draft. <em>Each mark names its rule.</em></p>
+      <p class="sub"><code>check.py</code> marks up a draft the way a newspaper copy desk would. This client note failed 5 checks. The corrected version in the repo fails none.</p>
+      <div class="chips">
+        <span class="chip"><b>73</b> checks mapped to a rule</span>
+        <span class="chip"><b>4</b> publications measured</span>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="paper">
+        <div class="head"><span>tests/fixtures/bad.md</span><span>client note</span></div>
+        <div class="text">
+          <p class="subj">Subject: Duplicate records in your data <span class="del">since 12 Aug</span><span class="punct"><span class="dash"></span></span><span class="ins">.</span> please hold invoicing<span class="n">1</span></p>
+          <p><span class="del">Some records in your account have been duplicated</span><span class="ins">Our sync job duplicated some records</span><span class="n">2</span> since 12 August. If you invoice from these reports, please hold until we confirm the scope<span class="punct"><span class="dash"></span></span><span class="ins">.</span> we don't yet know how many records are affected.</p>
+          <p>What happened: our sync job processed some messages twice. Our <span class="del">third-party provider's</span><span class="ins">vendor's</span> delivery behaviour triggered it<span class="ins">, but running without a duplicate check was our decision</span><span class="n">3</span></p>
+          <p><span class="del">We expect this to be resolved within the hour.</span><span class="ins">Next update by 16:00 CET today.</span><span class="n">4</span> <span class="del">We apologize for any inconvenience this may have caused.</span><span class="ins">We're sorry.</span><span class="n">5</span> <span class="del">Please don't hesitate to reach out.</span><span class="n">6</span></p>
+        </div>
+        <div class="margin">
+          <div class="note"><div class="r"><span class="n">1</span>em/en dash</div><div class="f">humanizer.md</div></div>
+          <div class="note"><div class="r"><span class="n">2</span>possible passive voice</div><div class="f">foundations.md, rule 9</div></div>
+          <div class="note"><div class="r"><span class="n">3</span>no vendor-blaming</div><div class="f">audiences.md, rule 4</div></div>
+          <div class="note"><div class="r"><span class="n">4</span>no fix ETA promised</div><div class="r" style="margin:2px 0 0 19px">next-update time given</div><div class="f">audiences.md, rule 2</div></div>
+          <div class="note"><div class="r"><span class="n">5</span>no empty apology</div><div class="f">audiences.md</div></div>
+          <div class="note"><div class="r"><span class="n">6</span>phrasal verb / idiom</div><div class="f">audiences.md, rule 2</div></div>
+        </div>
+        <div class="stamp">5 FAIL &middot; 2 REVIEW</div>
+        <div class="after">good.md, corrected: <b>0 FAIL</b>, 1 REVIEW, 24 pass</div>
+      </div>
+      <svg class="pen" viewBox="0 0 260 30" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="barrel" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e2584a"/><stop offset=".5" stop-color="#b8321f"/><stop offset="1" stop-color="#7d1d12"/>
+          </linearGradient>
+          <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#3a3532"/><stop offset=".5" stop-color="#1d1a18"/><stop offset="1" stop-color="#0d0c0b"/>
+          </linearGradient>
+        </defs>
+        <path d="M6 15 L34 9 L34 21 Z" fill="#d9cdb8"/>
+        <path d="M2 15 L10 13.4 L10 16.6 Z" fill="#b8321f"/>
+        <rect x="34" y="8" width="150" height="14" rx="3" fill="url(#barrel)"/>
+        <rect x="184" y="7" width="70" height="16" rx="4" fill="url(#cap)"/>
+        <rect x="196" y="4" width="50" height="4" rx="2" fill="#8a8178"/>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

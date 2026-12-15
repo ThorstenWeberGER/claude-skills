@@ -1,6 +1,6 @@
-# clear-writing
+![clear-writing: a sub-editor for every draft, each mark names its rule. The right side shows a real client note from the test fixtures, marked up in red the way check.py flagged it: 5 FAIL, 2 REVIEW. The corrected version fails none](docs/hero-banner.png)
 
-![Slop doesn't ship](collaterals/clear-writing-hero.png)
+# clear-writing
 
 A Claude Code skill that applies a fixed ruleset whenever prose gets written or edited, then **verifies mechanically that the rules were actually applied**.
 
@@ -307,5 +307,3 @@ Plain-wording and list rules come from primary text in the publishers' own repos
 Templates come from the standard-readme spec, The Good Docs Project, Robert's Rules, the GitLab handbook, and [Diátaxis](https://diataxis.fr/). `humanizer.md` is condensed from Wikipedia's *Signs of AI writing* via [blader/humanizer](https://github.com/blader/humanizer) (MIT).
 
 Publication measurements come from articles supplied during development. No source text is stored here beyond quotations under 15 words. Per-rule attribution, including which rules each publication corrected, is in `references/foundations.md` under Sources.
-
-The banner at the top comes from the LinkedIn carousel system in [collaterals-creator](https://github.com/ThorstenWeberGER/collaterals-creator/tree/main/linkedin-carousel), a separate repo.
