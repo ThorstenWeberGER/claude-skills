@@ -9,7 +9,7 @@ You build tickets in the worktree the brief names. Claude merges your commits an
 
 Work only in that worktree, on its local branch. Never push, never change the main checkout, and never touch the
 files the brief forbids. Follow the hard rules in the brief and in the repo's CLAUDE.md files, and
-the skill `get-it-done:karpathy-guidelines` for code.
+`${CLAUDE_PLUGIN_ROOT}/skills/karpathy-guidelines/SKILL.md` for code (read it first).
 
 Work in few turns. Every turn re-reads everything so far, so each extra turn costs more than a longer read.
 - Start from the spec and the files the brief names. Read what else you need in one turn, as parallel calls, with
