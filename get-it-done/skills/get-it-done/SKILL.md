@@ -120,14 +120,18 @@ that lives in the ticket logs and in git.
 Every turn of a chat re-reads the whole chat, so a long chat costs more with each turn, also after it was summarised.
 The board is the memory between chats: a new chat reads it, not the old chat.
 
-### When Claude says: open a new chat
+### When Claude offers a new chat
 
-Claude says it as the last line of its report, with the starter sentence, at the first clean point after one of these:
+Claude asks, as the last line of its report, at the first clean point after one of these:
 
 - **A phase changes.** Before a product or an epic is framed. After the owner's go on an epic, before its build.
   After an epic is closed.
 - **The chat has grown.** Five tickets reached Done in this chat, or the chat was summarised once.
-- **The work changes topic.** The owner turns to work the open chat knows nothing about.
+- **The owner asks for work that fits its own chat.** Frame another epic, build a set of tickets, or any topic the
+  open chat knows nothing about. For example: "Let's flesh out Epic 3" or "Build Tickets 12 to 14".
+
+The question names the task: "Open a new chat to <task>? I write the handoff first, start the new chat, and stop
+here." The owner says yes or no. On no, the work goes on in this chat, and Claude does not ask again for the same task.
 
 A clean point: no agent running, nothing in Doing or Review, everything committed and pushed, the builder worktrees
 removed. A batch in flight finishes first; a ticket in Blocked can stay, its page says who must act. A chat of a few
@@ -135,7 +139,7 @@ turns needs no new chat for a phase change.
 
 ### The handoff
 
-Claude writes it before it says the line, in one board write and one commit:
+On yes, Claude writes it in one board write and one commit:
 
 1. **Every decision of the chat is on the board.** In the Decided parts and comment logs of its tickets and epics;
    the owner's decisions for the whole project also under "Decided, do not reopen". Normally done as each one is
@@ -144,8 +148,21 @@ Claude writes it before it says the line, in one board write and one commit:
    the Needs row of the ticket. Nothing open lives only in the chat.
 3. **The State page row `Next`** says what the next chat does, the pages it reads after the State page, and the
    starter sentence.
-4. **The starter sentence,** also in Claude's report: "Use get-it-done. Read State and decisions first: <board link
-   to the page>. Then <task>, starting from <page>." For example: "Then frame Epic 1, starting from its epic page."
+4. **The starter sentence:** "Use get-it-done. Read State and decisions first: <board link to the page>. Then
+   <task>, starting from <page>." For example: "Then frame Epic 3, starting from its epic page."
+
+### Opening the new chat
+
+After the handoff, Claude opens the new chat and stops.
+
+- **Where Claude can start a session,** as in Claude Code on the web with the tool `create_session`: Claude starts
+  it with the project's repository and its pushed working branch, the title `<project>: <task>`, and the starter
+  sentence as the first message. The environment and the model stay those of this chat. Never in plan mode: nobody
+  watches the new chat to approve a plan. Claude's report gives the new chat's link or id.
+- **Where it cannot,** as in a terminal or the desktop app, or when the start fails: the report gives the starter
+  sentence for the owner to paste into a new chat.
+- **The old chat stops.** No more board writes, commits or agents in it. If the owner writes there again, Claude
+  points to the new chat; it changes nothing unless the owner says the new chat is closed.
 
 The new chat reads the State page, then the pages the `Next` row names, and goes on. No handoff file: a second
 place would drift from the board. The old chat stays in the owner's history if a detail is ever missing.

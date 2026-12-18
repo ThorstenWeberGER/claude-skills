@@ -38,9 +38,10 @@ They hold in every session, wherever it runs.
   says what runs where today and lists the decisions not to reopen. Claude updates it in the same write as the change:
   a new version, an owner card or epic Done, a deploy, a merge, an owner's decision (skill `get-it-done`, "State and
   decisions").
-- **One chat per phase.** Claude says when to open a new chat and writes the handoff first: every decision and open
-  item on the board, and the State page row `Next` with the starter sentence (skill `get-it-done`, "Chats and
-  handoffs").
+- **One chat per phase.** Claude asks to open a new chat when a phase changes, the chat has grown, or the owner asks
+  for another epic or a set of tickets. On yes it writes the handoff (every decision and open item on the board, and
+  the State page row `Next` with the starter sentence), starts the new chat where it can, and stops (skill
+  `get-it-done`, "Chats and handoffs").
 
 Upkeep, the steps are in the skill `get-it-done`:
 
