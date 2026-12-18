@@ -1,6 +1,6 @@
 # claude-skills
 
-A Claude Code plugin marketplace. It holds one plugin so far.
+A Claude Code plugin marketplace with two plugins: `get-it-done` and `karpathy-guidelines`.
 
 ## get-it-done
 
@@ -14,27 +14,22 @@ It brings:
 - the command `/get-it-done:new-project`, which sets up a new repo: `CLAUDE.md`, version 0.1, changelog, version
   test, specs, `.claude/settings.json`, the board and the brief.
 
-It depends on the plugin `andrej-karpathy-skills` from
-[forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) (MIT). Without it,
-get-it-done does not load.
+It depends on `karpathy-guidelines` from this marketplace, which installs with it.
 
 ### Install on claude.ai (cloud sessions)
 
-1. Add the marketplace `forrestchang/andrej-karpathy-skills` and install `andrej-karpathy-skills`.
-2. Add the marketplace `ThorstenWeberGER/claude-skills` and install `get-it-done`.
-
-New cloud sessions load both. A repo's `.claude/settings.json` does not install plugins in cloud sessions.
+Add the marketplace `ThorstenWeberGER/claude-skills` and install `get-it-done`. New cloud sessions load it. A repo's
+`.claude/settings.json` does not install plugins in cloud sessions.
 
 ### Install in Claude Code on a laptop
 
 ```
-/plugin marketplace add forrestchang/andrej-karpathy-skills
 /plugin marketplace add ThorstenWeberGER/claude-skills
 /plugin install get-it-done@claude-skills
 ```
 
-A repo set up with `/get-it-done:new-project` lists both marketplaces in `.claude/settings.json`, so Claude Code
-offers the plugin to everyone who opens it.
+A repo set up with `/get-it-done:new-project` lists this marketplace in `.claude/settings.json`, so Claude Code offers
+the plugin to everyone who opens it.
 
 ### Other skills it uses at some steps
 
@@ -49,6 +44,11 @@ Each ships as a plugin from its own GitHub repo; install it when the step needs 
 | Mock, build | impeccable | pbakaus/impeccable |
 | Build | humanizer | blader/humanizer |
 
+## karpathy-guidelines
+
+An unchanged copy of the skill from [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills),
+MIT. The commit it was copied from is in `karpathy-guidelines/SOURCE.md`, its licence in `karpathy-guidelines/LICENSE`.
+
 ## Licence
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE), except `karpathy-guidelines/` (MIT, forrestchang).

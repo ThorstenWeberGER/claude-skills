@@ -80,7 +80,7 @@ Draw the screen first, so the owner corrects the plan, not the code.
 
 ### Skills by step
 
-Load the skill at the step that needs it. `karpathy-guidelines` comes with this plugin as a dependency. The
+Load the skill at the step that needs it. `karpathy-guidelines` comes with this plugin as a dependency from the same marketplace. The
 other skills come as plugins from their own GitHub marketplaces; install the one a step needs when it is missing.
 
 | Step | Skills | Used for |

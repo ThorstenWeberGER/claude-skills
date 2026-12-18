@@ -1,10 +1,10 @@
 {
   "extraKnownMarketplaces": {
     "claude-skills": {
-      "source": { "source": "github", "repo": "ThorstenWeberGER/claude-skills" }
-    },
-    "karpathy-skills": {
-      "source": { "source": "github", "repo": "forrestchang/andrej-karpathy-skills" }
+      "source": {
+        "source": "github",
+        "repo": "ThorstenWeberGER/claude-skills"
+      }
     }
   },
   "enabledPlugins": {

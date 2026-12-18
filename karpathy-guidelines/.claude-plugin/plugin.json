@@ -1,0 +1,8 @@
+{
+  "name": "karpathy-guidelines",
+  "version": "1.0.0",
+  "description": "Behavioral guidelines to reduce common LLM coding mistakes. A copy of forrestchang/andrej-karpathy-skills at commit 2c60614.",
+  "author": { "name": "forrestchang" },
+  "license": "MIT",
+  "repository": "https://github.com/forrestchang/andrej-karpathy-skills"
+}
