@@ -28,7 +28,7 @@ model and the effort when you start one.
 - **Every brief carries what the agent would read first, and asks for few turns.** Paste in the spec sections, and
   for a review the diff. The agent reads every other file in one turn, as parallel calls, and runs all tests in one
   command. The agent types hold this rule; a `general-purpose` agent gets it in the brief.
-- **Measure what agents cost.** `python3 ${CLAUDE_PLUGIN_ROOT}/skills/get-it-done/agent_costs.py --match "review agent"` prints
+- **Measure what agents cost.** `python3 <skill folder>/agent_costs.py --match "review agent"` (the folder `SKILL.md` names) prints
   time, turns, setup size and list-price cost per agent run of the newest session.
 - **Builder and reviewer are never the same agent.** The builder check is always a fresh agent that did not write
   the spec.
@@ -46,7 +46,7 @@ A review agent checks one or more tickets against their `Done when` and `Review 
 
 What Claude puts in each brief, and what it does between them. An agent knows only its brief.
 
-- **Builder brief.** The base commit and a local branch `t<n>-build` in its own worktree. One ticket, or a batch of
+- **Builder brief.** The base commit and a local branch `t<n>-build` in its own worktree, at `.worktrees/t<n>` in the repo. One ticket, or a batch of
   tickets that share files, in queue order with one commit each. The spec section pasted in, and the files and functions to start from. Tests first, each failing on today's code, under a `# Ticket <n>`
   heading. Which tests to run: as in "Picking the tests of what changed", plus the version test; the full suite only if it
   changed shared code. The

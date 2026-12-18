@@ -81,7 +81,17 @@ Draw the screen first, so the owner corrects the plan, not the code.
 ### Skills by step
 
 Load the skill at the step that needs it. `karpathy-guidelines` is part of this plugin. The
-other skills come as plugins from their own GitHub marketplaces; install the one a step needs when it is missing.
+other skills ship as plugins in their own GitHub repos. If a step's skill is not loaded, clone its repo read-only
+outside the project (`git clone --depth 1`) and read its `SKILL.md`:
+
+| Skill | File in its repo |
+|---|---|
+| `grilling` | mattpocock/skills: `skills/productivity/grilling/SKILL.md` |
+| `brainstorming`, `writing-plans` | obra/superpowers: `skills/<name>/SKILL.md` |
+| `user-flow-diagram`, `wireframe-spec` | owl-listener/designer-skills: `prototyping-testing/skills/<name>/SKILL.md` |
+| `state-machine` | owl-listener/designer-skills: `interaction-design/skills/state-machine/SKILL.md` |
+| `impeccable` | pbakaus/impeccable: `plugin/skills/impeccable/SKILL.md` |
+| `humanizer` | blader/humanizer: `skills/humanizer/SKILL.md` |
 
 | Step | Skills | Used for |
 |---|---|---|
