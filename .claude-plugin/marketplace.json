@@ -1,0 +1,11 @@
+{
+  "name": "claude-skills",
+  "owner": { "name": "ThorstenWeberGER" },
+  "plugins": [
+    {
+      "name": "get-it-done",
+      "source": "./get-it-done",
+      "description": "Take work from idea to Done: plan, keep tickets on a board, build and review with agents."
+    }
+  ]
+}
