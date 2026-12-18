@@ -7,7 +7,8 @@ owner's go. Claude creates a repo only when the owner asks.
 ## 1. Ask first
 
 One message with the questions the conversation has not answered yet. Each answer fills a placeholder in
-`templates/CLAUDE.md`. Every `templates/` path below is in this plugin: `${CLAUDE_PLUGIN_ROOT}/skills/get-it-done/templates/`.
+`templates/CLAUDE.md`. A placeholder with a hint, `{{NAME: hint}}`, is replaced whole, braces and hint included; when
+the answer is "none", delete its line. Every `templates/` path below is in this plugin: `${CLAUDE_PLUGIN_ROOT}/skills/get-it-done/templates/`.
 
 | Question | Fills |
 |---|---|
@@ -30,7 +31,7 @@ One message with the questions the conversation has not answered yet. Each answe
   plugin on, so everyone who opens the repo in Claude Code on a laptop is offered it. A claude.ai cloud session ignores
   this file and loads plugins from the person's account: there, each person adds the marketplace once.
 - **Copy no skill and no agent.** They come from the plugin: the skill, the three agent types
-  (`get-it-done:ticket-builder`, `get-it-done:ticket-checker`, `get-it-done:ticket-reviewer`) and, as a dependency,
+  (`get-it-done:ticket-builder`, `get-it-done:ticket-checker`, `get-it-done:ticket-reviewer`) and the skill
   `karpathy-guidelines`. The owner's reply-style skill, if named, comes from where the owner keeps it.
 - **The skill stays the same in every repo.** The repo's own facts (the board, its rules, its commands) go in
   `CLAUDE.md`, never into a skill.
@@ -45,6 +46,7 @@ One message with the questions the conversation has not answered yet. Each answe
 | `templates/test_version.py` | `tests/test_version.py` | Nothing in Python. Another language: the same two checks in its test tool. |
 | `templates/specs.md` | `docs/specs.md` | Nothing; tickets come with the first epic. |
 | `templates/settings.json` | `.claude/settings.json` | Nothing. Merge it into the file if one exists. |
+| `templates/gitignore` | `.gitignore` | Add the language's build and cache folders if it is not Python. |
 
 - **A rule that does not fit gets changed, not dropped.** For example a repo without worktrees: say where builders
   work instead. Tell the owner each change.
@@ -54,7 +56,7 @@ One message with the questions the conversation has not answered yet. Each answe
 ## 5. The board
 
 - **Create it** as in board.md "Creating a new board", titled "<App> tickets".
-- **Write `templates/board-skeleton.json` in one `db_write`,** with `{{APP}}` and `{{URL}}` (the board's link)
+- **Write `templates/board-skeleton.json` in one batch write,** with `{{APP}}` and `{{URL}}` (the board's link)
   filled in, and `{{DATE}}` and `{{BRANCH}}`. It holds the kanban with its six folders, the `Brief` page, the `Epics`
   page with its folders Open, Closed and Won't do and the empty priority matrix ("Epics on the board"), and the page
   `State and decisions` with the first state rows and the rules as the first decision ("State and decisions").

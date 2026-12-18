@@ -1,7 +1,7 @@
 {
  "ops": [
   {
-   "op": "merge",
+   "op": "set",
    "path": "board/meta",
    "data": {
     "v": 1,
@@ -9,7 +9,7 @@
    }
   },
   {
-   "op": "merge",
+   "op": "set",
    "path": "board/pages",
    "data": {
     "pages": {

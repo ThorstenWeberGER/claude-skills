@@ -12,7 +12,7 @@ Pages nest through the `parent` field in the board's `board/pages` document.
 | `Backlog`, `Doing`, `Review`, `Blocked`, `Done`, `Won't do` | `Tickets` | One folder page per column: a title and one line, for example "Tickets being built now, one page each. Their cards are in the Doing column on [@Tickets](…)." |
 | `T<n> · <title>` | the folder of its column | The ticket's spec and discussion |
 | `Brief` | none | A product board only: the one-page product brief (see "Planning new work") |
-| `Epics` | `Tickets` | The priority matrix of the open epics; created with the first epic |
+| `Epics` | `Tickets` | The priority matrix of the open epics; created at the setup |
 | `Open`, `Closed`, `Won't do` | `Epics` | One folder page per epic status: a title and one line |
 | `E<n> · <title>` | the folder of its status | The epic's frame, its tickets and its discussion |
 | `State and decisions` | none | First in the page list, created at the setup: what runs where today and the decisions not to reopen (see "State and decisions") |
@@ -21,9 +21,9 @@ The page list mirrors the kanban: a ticket page sits in the folder of the column
 
 ## Creating a new board
 
-1. **Find the type.** Call the artifact server's `guide` with the intent, then `list_types`, and pick the Whiteboard type. Call `describe_type` to confirm the element fields and how pages work.
-2. **Create the artifact** with `create_from_type`, titled after the project, for example "<Project> tickets".
-3. **Write the skeleton in one `db_write`:** [`templates/board-skeleton.json`](templates/board-skeleton.json), with
+1. **Find the Whiteboard type.** With the Artifact tool: `quickstart`, or `list` with scope `types`. On an artifact server with its own tools: `guide`, `list_types`, `describe_type`. Read the type's instructions for the element fields and how pages work.
+2. **Create the artifact** from the type's `type_url` (or `create_from_type`), titled after the project, for example "<Project> tickets".
+3. **Write the skeleton in one batch write** (`ArtifactData` with action `batch`, or `db_write`); every op is a `set`, since the documents are new: [`templates/board-skeleton.json`](templates/board-skeleton.json), with
    `{{APP}}` and `{{URL}}` filled in. It holds:
    - `board/pages`: `Tickets` (no parent), then `Backlog`, `Doing`, `Review`, `Blocked`, `Done`, `Won't do` with parent `Tickets`, `at` in that order.
    - On `Tickets`: the title, the description and the six column sections, as in "The kanban page".

@@ -101,7 +101,8 @@ once per batch; everything else runs only the tests of what changed.
 
 ### Running in parallel
 
-- **The full suite always runs in parallel,** one worker per core (pytest: `-n auto`, from `pytest-xdist`).
+- **The full suite runs in parallel,** one worker per core (pytest: `-n auto`, from `pytest-xdist`). Without the plugin
+  installed it runs serial; say so in the report.
 - **Small runs stay serial.** Starting the workers costs seconds: in one project, one test file of 31 tests took 0.5 s
   serial and 2.7 s in parallel. Go parallel once a run takes more than about a minute.
 - **Debug serial.** Run the one failing test alone and stop at the first failure (pytest: `-x`), so the output reads.
@@ -124,9 +125,9 @@ once per batch; everything else runs only the tests of what changed.
 ### Versions
 
 - **The version stays below 1.0** until the owner calls the product market ready. Each ticket that changes what the
-  app does or shows raises it by one step: 0.21, 0.22, and after 0.29 comes 0.30. Docs or tests alone keep it.
+  app does or shows raises the number after the dot by one, as a whole number: 0.9, 0.10, 0.11. Docs or tests alone keep it.
 - **Once per ticket.** A fix inside the same ticket keeps the ticket's version and corrects its changelog entry if
-  needed. The tag goes on the ticket's last code commit.
+  needed. The tag goes on the commit that sets the version.
 - **Version, changelog and tag together.** `VERSION` holds the number. `CHANGELOG.md` gets an entry on top,
   `## 0.NN · YYYY-MM-DD`, with 1 to 5 bullets in business words that say what the user can do now. The tag is
-  `<app>-v0.NN`. If the session may not push tags, give the owner the commit hash and the commands.
+  `<tag prefix>-v0.NN`, the prefix from the repo's `CLAUDE.md`. If the session may not push tags, give the owner the commit hash and the commands.
