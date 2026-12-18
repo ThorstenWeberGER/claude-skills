@@ -31,7 +31,7 @@ the answer is "none", delete its line. Every `templates/` path below is in this 
   plugin on, so everyone who opens the repo in Claude Code on a laptop is offered it. A claude.ai cloud session ignores
   this file and loads plugins from the person's account: there, each person adds the marketplace once.
 - **Copy no skill and no agent.** They come from the plugin: the skill, the three agent types
-  (`get-it-done:ticket-builder`, `get-it-done:ticket-checker`, `get-it-done:ticket-reviewer`) and, as a dependency,
+  (`get-it-done:ticket-builder`, `get-it-done:ticket-checker`, `get-it-done:ticket-reviewer`) and the skill
   `karpathy-guidelines`. The owner's reply-style skill, if named, comes from where the owner keeps it.
 - **The skill stays the same in every repo.** The repo's own facts (the board, its rules, its commands) go in
   `CLAUDE.md`, never into a skill.

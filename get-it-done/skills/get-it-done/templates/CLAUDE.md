@@ -7,7 +7,7 @@ Rules for all work in this repo. The owner decides scope, the go on new work and
 ## Always on
 
 - **`get-it-done`** for planning, the board and delivery: tickets, agents, tests, versions.
-- **`karpathy-guidelines`** before you write, review or refactor code.
+- **`get-it-done:karpathy-guidelines`** before you write, review or refactor code.
 - {{REPLY_SKILL: the owner's reply-style skill, for example "`plain-replies` for every reply". Delete this line if none.}}
 
 ## Hard rules

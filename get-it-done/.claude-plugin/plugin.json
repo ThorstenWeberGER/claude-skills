@@ -13,8 +13,5 @@
     "tickets",
     "agents",
     "delivery"
-  ],
-  "dependencies": [
-    "karpathy-guidelines"
   ]
 }
