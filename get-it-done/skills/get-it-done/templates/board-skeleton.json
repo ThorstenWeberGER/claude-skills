@@ -1,0 +1,634 @@
+{
+ "ops": [
+  {
+   "op": "merge",
+   "path": "board/meta",
+   "data": {
+    "v": 1,
+    "title": "{{APP}} tickets"
+   }
+  },
+  {
+   "op": "merge",
+   "path": "board/pages",
+   "data": {
+    "pages": {
+     "p1": {
+      "name": "Tickets",
+      "at": 1,
+      "parent": null
+     },
+     "p2": {
+      "name": "Brief",
+      "at": 2,
+      "parent": null
+     },
+     "p3": {
+      "name": "Backlog",
+      "at": 3,
+      "parent": "p1"
+     },
+     "p4": {
+      "name": "Doing",
+      "at": 4,
+      "parent": "p1"
+     },
+     "p5": {
+      "name": "Review",
+      "at": 5,
+      "parent": "p1"
+     },
+     "p6": {
+      "name": "Blocked",
+      "at": 6,
+      "parent": "p1"
+     },
+     "p7": {
+      "name": "Done",
+      "at": 7,
+      "parent": "p1"
+     },
+     "p8": {
+      "name": "Epics",
+      "at": 9,
+      "parent": "p1"
+     },
+     "p9": {
+      "name": "Won't do",
+      "at": 8,
+      "parent": "p1"
+     },
+     "p10": {
+      "name": "Open",
+      "at": 10,
+      "parent": "p8"
+     },
+     "p11": {
+      "name": "Closed",
+      "at": 11,
+      "parent": "p8"
+     },
+     "p12": {
+      "name": "Won't do",
+      "at": 12,
+      "parent": "p8"
+     },
+     "p13": {
+      "name": "State and decisions",
+      "at": 0.5,
+      "parent": null
+     }
+    }
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e1",
+   "data": {
+    "page": "p1",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "{{APP}}: tickets for Claude Code"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e2",
+   "data": {
+    "page": "p1",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 1400,
+    "text": "No tickets yet. Each card is a ticket: click its title to open its spec and the discussion. The column is the status; when a card moves, the Status row on its page changes in the same step. In the page list, each ticket page sits in the folder of its column: Backlog, Doing, Review, Blocked, Done or Won't do. Comment on a ticket page to send a question or a change to Claude."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e3",
+   "data": {
+    "page": "p1",
+    "type": "container",
+    "x": 0,
+    "y": 200,
+    "w": 268,
+    "h": 644,
+    "text": "Backlog"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e4",
+   "data": {
+    "page": "p1",
+    "type": "container",
+    "x": 292,
+    "y": 200,
+    "w": 268,
+    "h": 644,
+    "text": "Doing"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e5",
+   "data": {
+    "page": "p1",
+    "type": "container",
+    "x": 584,
+    "y": 200,
+    "w": 268,
+    "h": 644,
+    "text": "Review"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e6",
+   "data": {
+    "page": "p1",
+    "type": "container",
+    "x": 876,
+    "y": 200,
+    "w": 268,
+    "h": 644,
+    "text": "Blocked"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e7",
+   "data": {
+    "page": "p1",
+    "type": "container",
+    "x": 1168,
+    "y": 200,
+    "w": 512,
+    "h": 644,
+    "text": "Done"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e8",
+   "data": {
+    "page": "p3",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "Backlog"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e9",
+   "data": {
+    "page": "p3",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "The ordered queue of specced tickets, one page each: the top one starts next once what it needs is Done. Their cards are in the Backlog column on [@Tickets]({{URL}}#page-p1)."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e10",
+   "data": {
+    "page": "p4",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "Doing"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e11",
+   "data": {
+    "page": "p4",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "Tickets being built now, one page each. Their cards are in the Doing column on [@Tickets]({{URL}}#page-p1)."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e12",
+   "data": {
+    "page": "p5",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "Review"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e13",
+   "data": {
+    "page": "p5",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "Tickets that a review agent checks now, one page each. Their cards are in the Review column on [@Tickets]({{URL}}#page-p1)."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e14",
+   "data": {
+    "page": "p6",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "Blocked"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e15",
+   "data": {
+    "page": "p6",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "Tickets that cannot go on until someone acts, for example the owner answers a question, one page each. Their cards are in the Blocked column on [@Tickets]({{URL}}#page-p1)."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e16",
+   "data": {
+    "page": "p7",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "Done"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e17",
+   "data": {
+    "page": "p7",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "The finished tickets, one page each. Their cards stay in the Done column on [@Tickets]({{URL}}#page-p1)."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e18",
+   "data": {
+    "page": "p8",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "Epics"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e19",
+   "data": {
+    "page": "p8",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "The epics, one page each: why, goals, non-goals and the tickets that build them. The folder is the status: Open (Framing or Running), Closed, Won't do. The matrix below sets the priority of the open epics. Their tickets are on [@Tickets]({{URL}}#page-p1)."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e20",
+   "data": {
+    "page": "p2",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "Brief"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e21",
+   "data": {
+    "page": "p2",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "The one-page brief comes here, written with the owner: the problem and who has it, why now, one measure of success, what is out, the riskiest unknown, the first usable slice, and Later. The owner gives the go on it in the comments."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e22",
+   "data": {
+    "page": "p1",
+    "type": "container",
+    "x": 1704,
+    "y": 200,
+    "w": 268,
+    "h": 644,
+    "text": "Won't do"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e23",
+   "data": {
+    "page": "p9",
+    "size": "title",
+    "text": "Won't do",
+    "type": "text",
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e24",
+   "data": {
+    "page": "p9",
+    "size": "body",
+    "type": "text",
+    "wrap": 900,
+    "x": 0,
+    "y": 76,
+    "text": "Findings Claude decided not to fix because their risk is low, one page each with the reason and the rule that names the exception. Their cards stay in the Won't do column on [@Tickets]({{URL}}#page-p1). Move one back to Backlog to have it built."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e25",
+   "data": {
+    "page": "p10",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "Open epics"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e26",
+   "data": {
+    "page": "p10",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "Epics in Framing or Running, one page each. Their priority is the matrix on [@Epics]({{URL}}#page-p8)."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e27",
+   "data": {
+    "page": "p11",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "Closed epics"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e28",
+   "data": {
+    "page": "p11",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "Epics whose last ticket is Done and that the owner accepted, one page each, with the walk through their goals in the comment log. They leave the matrix on [@Epics]({{URL}}#page-p8)."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e29",
+   "data": {
+    "page": "p12",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "Won't do epics"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e30",
+   "data": {
+    "page": "p12",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "Epics the owner dropped, one page each, with the reason and what it takes to bring one back. They leave the matrix on [@Epics]({{URL}}#page-p8). Move a page back to Open to reopen it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e31",
+   "data": {
+    "page": "p8",
+    "type": "container",
+    "x": 120,
+    "y": 200,
+    "w": 360,
+    "h": 260,
+    "text": "Plan next · high value, large effort"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e32",
+   "data": {
+    "page": "p8",
+    "type": "container",
+    "x": 504,
+    "y": 200,
+    "w": 360,
+    "h": 260,
+    "text": "Do first · high value, small effort"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e33",
+   "data": {
+    "page": "p8",
+    "type": "container",
+    "x": 120,
+    "y": 484,
+    "w": 360,
+    "h": 260,
+    "text": "Drop · low value, large effort"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e34",
+   "data": {
+    "page": "p8",
+    "type": "container",
+    "x": 504,
+    "y": 484,
+    "w": 360,
+    "h": 260,
+    "text": "Quick win · low value, small effort"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e35",
+   "data": {
+    "page": "p8",
+    "type": "text",
+    "x": 0,
+    "y": 420,
+    "size": "body",
+    "wrap": 100,
+    "text": "↑ Business value"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e36",
+   "data": {
+    "page": "p8",
+    "type": "text",
+    "x": 120,
+    "y": 760,
+    "size": "body",
+    "wrap": 744,
+    "text": "Effort in tickets: large ← → small"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e37",
+   "data": {
+    "page": "p8",
+    "type": "text",
+    "x": 920,
+    "y": 200,
+    "size": "body",
+    "wrap": 420,
+    "text": "**How to use the matrix**\n- **One card per open epic.** Click its title to open the epic page. The second line is its status.\n- **Drag a card to set its priority.** Value is what the epic is worth to the business; effort is its build time in tickets. Cost in money counts as value.\n- **The order is the position.** Do first from top to bottom, then Plan next, then Quick win. Drop means: move the epic to Won't do.\n- **Claude reads the order** when it would frame or cut the next epic, and logs each move on the epic page.\n- **Closed and Won't do epics leave the matrix.**"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e38",
+   "data": {
+    "page": "p13",
+    "type": "text",
+    "x": 0,
+    "y": 0,
+    "size": "title",
+    "text": "State and decisions"
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e39",
+   "data": {
+    "page": "p13",
+    "type": "text",
+    "x": 0,
+    "y": 76,
+    "size": "body",
+    "wrap": 900,
+    "text": "Read this first in a new session: what runs where today, and the decisions not to reopen. Each line carries its date; Claude updates the page in the same step as the change. All open work is on [@Tickets]({{URL}}#page-p1)."
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e40",
+   "data": {
+    "page": "p13",
+    "type": "table",
+    "x": 0,
+    "y": 160,
+    "cols": {
+     "c1": {
+      "at": 1,
+      "w": 160
+     },
+     "c2": {
+      "at": 2,
+      "w": 700
+     }
+    },
+    "rows": {
+     "r1": {
+      "at": 1,
+      "c1": "What",
+      "c2": "State on {{DATE}}"
+     },
+     "r2": {
+      "at": 2,
+      "c1": "{{APP}}",
+      "c2": "Version 0.1 on {{BRANCH}}, set up with the skill get-it-done."
+     },
+     "r3": {
+      "at": 3,
+      "c1": "Board",
+      "c2": "Set up. The brief waits for the owner's go; no tickets yet."
+     },
+     "r4": {
+      "at": 4,
+      "c1": "Next",
+      "c2": "The owner gives the go on the brief in this chat. Then a new chat frames the first epic: \"Use get-it-done. Read State and decisions first: {{URL}}#page-p13. Then frame the first epic, starting from the Brief page.\""
+     }
+    }
+   }
+  },
+  {
+   "op": "set",
+   "path": "elements/e41",
+   "data": {
+    "page": "p13",
+    "type": "text",
+    "x": 920,
+    "y": 160,
+    "size": "body",
+    "wrap": 520,
+    "text": "**Decided, do not reopen**\n- The rules in CLAUDE.md, written at the setup (owner, {{DATE}})."
+   }
+  }
+ ]
+}
