@@ -31,7 +31,7 @@ They hold in every session, wherever it runs.
 - Whiteboard "{{APP}} tickets": {{BOARD_URL}}
 - Tickets page `{{P_TICKETS}}`. Folders: Backlog `{{P_BACKLOG}}`, Doing `{{P_DOING}}`, Review `{{P_REVIEW}}`,
   Blocked `{{P_BLOCKED}}`, Done `{{P_DONE}}`, Won't do `{{P_WONTDO}}`, Epics `{{P_EPICS}}` with
-  its folders Open, Closed and Won't do. Brief `{{P_BRIEF}}`.
+  its folders Open `{{P_EPICS_OPEN}}`, Closed `{{P_EPICS_CLOSED}}` and Won't do `{{P_EPICS_WONTDO}}`. Brief `{{P_BRIEF}}`.
 - Repo mirror: `docs/specs.md`, the ticket table at the top.
 - **All open work is on the board,** also the owner's own steps (owner cards). No separate plan or next-steps file.
 - **State and decisions `{{P_STATE}}`: read it first** in a new session, before the first answer about the project. It
@@ -58,8 +58,9 @@ The version is in `VERSION`, one line, for example `0.21`.
 
 - **Below 1.0 until the product is market ready.** Only the owner decides that. Never propose or set 1.0 on your own.
 - **One small step per ticket.** Each ticket that changes what the app does or shows raises the number after the dot
-  by one: 0.21, 0.22. After 0.29 comes 0.30. A large change is still one step.
-- **Once per ticket, not per commit.** A ticket with three commits gets one new version, in its last code commit. A
+  by one, as a whole number: 0.1, 0.2 … 0.9, 0.10, 0.11. Compare versions by that number, not as decimals. A large
+  change is still one step.
+- **Once per ticket, not per commit.** A ticket with three commits gets one new version, in one commit after its code (skill `get-it-done`, "Merge"). A
   fix inside the same ticket keeps that version.
 - **Docs or tests alone keep the version.**
 
@@ -68,7 +69,7 @@ With every new version, in the same commit:
 1. `VERSION`: the new number.
 2. `CHANGELOG.md`: a new entry on top, `## 0.NN · YYYY-MM-DD`, with 1 to 5 bullets in business words. Each bullet
    names what the user can do now or what works better, not the activity.
-3. Git tag `{{TAG_PREFIX}}-v0.NN` on that commit, pushed after the branch. If the session may not push tags, do not
+3. Git tag `{{TAG_PREFIX}}-v0.NN` on that version commit, pushed after the branch. If the session may not push tags, do not
    work around it: give the owner the commit hash and the commands.
 
 Name the new version in the final report to the owner. `tests/test_version.py` checks that `VERSION` and the newest
