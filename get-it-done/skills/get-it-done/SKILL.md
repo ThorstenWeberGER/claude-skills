@@ -7,6 +7,9 @@ description: Take work from idea to Done. Plan a product, epic or ticket, keep t
 
 One flow from idea to Done: plan the work at its size, keep it on the board, build it with agents, test it, review it, fix it.
 
+**This skill's folder is `${CLAUDE_PLUGIN_ROOT}/skills/get-it-done`.** Every file this skill names (`board.md`,
+`templates/`, `agent_costs.py` and the rest) is there. Use that full path: the variable is not set in the shell.
+
 For people, the same flow on one page: [`explainer.html`](explainer.html) in this folder, a flow diagram with every
 step, who does it, the agents and the skills. Open it in a browser. When a rule in this skill changes, change the page
 with it.

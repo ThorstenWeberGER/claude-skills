@@ -8,7 +8,7 @@ owner's go. Claude creates a repo only when the owner asks.
 
 One message with the questions the conversation has not answered yet. Each answer fills a placeholder in
 `templates/CLAUDE.md`. A placeholder with a hint, `{{NAME: hint}}`, is replaced whole, braces and hint included; when
-the answer is "none", delete its line. Every `templates/` path below is in this plugin: `${CLAUDE_PLUGIN_ROOT}/skills/get-it-done/templates/`.
+the answer is "none", delete its line. Every `templates/` path below is in the skill's folder, which `SKILL.md` names.
 
 | Question | Fills |
 |---|---|
