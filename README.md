@@ -28,7 +28,7 @@ Claude keeps the project's memory on the board, not in the chat. Three things ma
 
 - **A "State and decisions" page.** It says what is true today: the version, the branches, what runs where. It also lists the decisions not to reopen, each with who decided and when. Every new chat reads this page first.
 - **A page for each ticket.** It holds the ticket's status, its definition, the decisions made about it and a dated log of what happened.
-- **A handoff at the end of each chat.** Claude writes what the next chat should do into the State page, with a starter sentence you paste into the new chat.
+- **A handoff at the end of each chat.** When a phase changes, or you ask for another epic or a set of tickets, Claude asks to open a new chat. On yes it writes what the next chat should do into the State page, with a starter sentence. In Claude Code on the web it starts the new chat with that sentence itself. Elsewhere you paste the sentence into a new chat.
 
 The code repository keeps a copy of the ticket status in a file. The board always wins if the two differ.
 
