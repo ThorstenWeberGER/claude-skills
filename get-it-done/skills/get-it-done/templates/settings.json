@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-skills": {
+      "source": {
+        "source": "github",
+        "repo": "ThorstenWeberGER/claude-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "get-it-done@claude-skills": true
+  }
+}

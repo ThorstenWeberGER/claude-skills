@@ -1,11 +1,21 @@
 {
   "name": "claude-skills",
-  "owner": { "name": "ThorstenWeberGER" },
+  "owner": {
+    "name": "ThorstenWeberGER"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by ThorstenWeberGER."
+  },
   "plugins": [
     {
       "name": "get-it-done",
       "source": "./get-it-done",
       "description": "Take work from idea to Done: plan, keep tickets on a board, build and review with agents."
+    },
+    {
+      "name": "karpathy-guidelines",
+      "source": "./karpathy-guidelines",
+      "description": "Behavioral guidelines to reduce common LLM coding mistakes (copy of forrestchang/andrej-karpathy-skills, MIT)."
     }
   ]
 }
