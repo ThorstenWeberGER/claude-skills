@@ -133,7 +133,7 @@ seven steps and stops after each: ideas, full drafts, an editor review, a ChatGP
 and the commit.
 
 It runs only inside a repo laid out like the author's `linked-in-posts` repo: a carousel builder in `source/build.py`, a
-design system and a `clear-writing` skill with an editor prompt. To install it, see [Install](#install).
+design system and a `clear-writing` skill with an editor prompt. To install it, see [Install](#install). A one-page explainer of its steps is in `linkedin-posts/skills/new-post/explainer.html`. Open it in a browser.
 
 ## Banner
 

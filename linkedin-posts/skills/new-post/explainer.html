@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From your work to a LinkedIn post</title>
+<meta name="claude:search" content="An explainer of a Claude Code command that turns work into LinkedIn posts with PDF carousels. A red flow diagram shows seven steps in two lanes, from ideas and drafts through an editor review, a ChatGPT round and a fact check to the carousel and the commit; below it, each step lists who does it and what comes out. Also called a content workflow or a writing pipeline guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f4ece6);--soft:light-dark(#5a5450,#b9aca4);--red:#ff4a1c;--rule:light-dark(#111,#f4ece6);--line:light-dark(#e2dcd8,#3a2d27);--tint:light-dark(#fff1ec,#2a1610)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,58px);max-width:14ch}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:8px}
+h3{font-size:26px}
+p{margin:0 0 10px;max-width:68ch}
+.lede{font-size:18px;max-width:52ch;margin-top:14px}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.rules{list-style:none;margin:0;padding:0;border-top:3px solid var(--rule)}
+.rules li{padding:8px 0;border-bottom:1px solid var(--line)}
+.rules b{font-weight:600}
+.mass{background:var(--red);color:#111;padding-block:28px 22px}
+.scroll{overflow-x:auto}
+.flow{display:block;width:100%;min-width:680px;height:auto;max-width:1240px;margin:0 auto}
+.flow text{font-family:"Instrument Sans",system-ui,sans-serif;fill:#111}
+.flow .t{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:20px}
+.flow .w{font-size:15px}
+.flow .lane{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:17px;fill:#111}
+.flow .lab{font-size:15px;font-weight:600}
+.flow a rect{fill:#fff;transition:fill .15s}
+.flow a:hover rect,.flow a:focus rect{fill:#ffe1d8}
+.flow a:focus{outline:none}
+.flow a:focus rect{stroke:#111;stroke-width:2}
+.cap{max-width:1240px;margin:10px auto 0;font-size:14px}
+.steps{border-top:3px solid var(--rule)}
+.step{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) minmax(0,300px);gap:8px 32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.step .who{font-weight:600;margin-top:6px}
+.step ul{margin:0;padding-left:18px}
+.step li{margin-bottom:4px}
+.side{font-size:14px;color:var(--soft)}
+.side b{color:var(--ink);font-weight:600}
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border:1px solid var(--ink);border-radius:20px;margin:2px 4px 2px 0;color:var(--ink)}
+.go{background:var(--red);border-color:var(--red);color:#111}
+.sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:3px solid var(--rule);margin-top:12px}
+.sizes div{padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}
+.sizes b{display:block;font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-size:24px;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{border-bottom:3px solid var(--rule);font-weight:600}
+td:first-child{font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 48px}
+.cols{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:14px 0}
+.cols div{border-top:6px solid var(--ink);padding:8px 8px 4px 0;font-size:14px}
+.cols div b{display:block;font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-size:22px}
+.cols .hot{border-top-color:var(--red)}
+.loop{display:block;width:100%;height:auto;max-width:640px;color:var(--ink)}
+.loop text{font-family:"Instrument Sans",system-ui,sans-serif;font-size:13px;fill:currentColor}
+.loop .t{font-weight:600;font-size:14px}
+.tint{background:var(--tint)}
+.time{list-style:none;margin:12px 0 0;padding:0;border-left:3px solid var(--red)}
+.time li{padding:6px 0 10px 18px;position:relative}
+.time li::before{content:"";position:absolute;left:-8px;top:13px;width:13px;height:13px;border-radius:50%;background:var(--red)}
+.time b{font-weight:600}
+.note{font-size:14px;color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin-top:18px}
+.links a{color:var(--ink)}
+footer{font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+@media(max-width:900px){.top,.two{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sizes{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:400;color:var(--soft)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){.flow a rect{transition:none}}
+code{font-size:14px;overflow-wrap:anywhere}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap top">
+    <div>
+      <h1>From your work to a LinkedIn post</h1>
+      <p class="lede">One command, seven steps. Claude writes, two editors improve the text, and you decide after every step. At the end the post, its PDF carousel and a commit are ready.</p>
+    </div>
+    <ul class="rules">
+      <li><b>You answer after every step.</b> Claude never moves on without your answer.</li>
+      <li><b>Only facts from your material.</b> No invented numbers, dates or results.</li>
+      <li><b>Your returned text stays word for word.</b> Claude changes it only where you say so.</li>
+      <li><b>It runs in your linked-in-posts repo.</b> It needs the repo's carousel builder, design system and writing skill.</li>
+    </ul>
+  </div>
+</header>
+
+<section class="mass" aria-label="The flow">
+  <div class="scroll">
+  <figure style="margin:0 max(3vw,16px)">
+  <svg class="flow" viewBox="0 0 960 300" role="img" aria-label="The flow in two lanes. Write: start with the command, ideas, drafts, editor review. Finish: ChatGPT round, fact check, carousel, store. You answer after every step.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
+    </defs>
+    <text class="lane" x="24" y="22">Write</text>
+    <text class="lane" x="24" y="196">Finish</text>
+    <g stroke="#111" stroke-width="2" fill="none">
+      <line x1="224" y1="64" x2="262" y2="64" marker-end="url(#ar)"/>
+      <line x1="464" y1="64" x2="502" y2="64" marker-end="url(#ar)"/>
+      <line x1="704" y1="64" x2="742" y2="64" marker-end="url(#ar)"/>
+      <path d="M844 94 V140 H124 V178" marker-end="url(#ar)"/>
+      <line x1="224" y1="238" x2="262" y2="238" marker-end="url(#ar)"/>
+      <line x1="464" y1="238" x2="502" y2="238" marker-end="url(#ar)"/>
+      <line x1="704" y1="238" x2="742" y2="238" marker-end="url(#ar)"/>
+    </g>
+    <rect x="320" y="125" width="320" height="28" fill="#ff4a1c"/>
+    <text class="lab" x="480" y="144" text-anchor="middle">You answer after every step</text>
+    <g>
+      <a href="#s-start"><rect x="24" y="34" width="200" height="60" rx="4"/><text class="t" x="36" y="60">Start</text><text class="w" x="36" y="82">You type the command</text></a>
+      <a href="#s-ideas"><rect x="264" y="34" width="200" height="60" rx="4"/><text class="t" x="276" y="60">1 Ideas</text><text class="w" x="276" y="82">Writer agent, you pick</text></a>
+      <a href="#s-drafts"><rect x="504" y="34" width="200" height="60" rx="4"/><text class="t" x="516" y="60">2 Drafts</text><text class="w" x="516" y="82">Claude, in your voice</text></a>
+      <a href="#s-editor"><rect x="744" y="34" width="200" height="60" rx="4"/><text class="t" x="756" y="60">3 Editor review</text><text class="w" x="756" y="82">Editor agent, you pick</text></a>
+      <a href="#s-chatgpt"><rect x="24" y="208" width="200" height="60" rx="4"/><text class="t" x="36" y="234">4 ChatGPT round</text><text class="w" x="36" y="256">You, outside Claude</text></a>
+      <a href="#s-facts"><rect x="264" y="208" width="200" height="60" rx="4"/><text class="t" x="276" y="234">5 Fact check</text><text class="w" x="276" y="256">Claude asks, you answer</text></a>
+      <a href="#s-carousel"><rect x="504" y="208" width="200" height="60" rx="4"/><text class="t" x="516" y="234">6 Carousel</text><text class="w" x="516" y="256">Claude builds the PDF</text></a>
+      <a href="#s-store"><rect x="744" y="208" width="200" height="60" rx="4"/><text class="t" x="756" y="234">7 Store</text><text class="w" x="756" y="256">Claude commits, pushes</text></a>
+    </g>
+  </svg>
+  </figure>
+  </div>
+  <p class="cap" style="padding:0 max(5vw,16px)">Every post runs through the same steps. Click a step to jump to it.</p>
+</section>
+
+<main>
+<section class="band" id="steps">
+  <div class="wrap">
+    <h2>Each step, in order</h2>
+    <p>What happens, who does it, and what you get.</p>
+    <div class="steps">
+
+      <div class="step" id="s-start">
+        <div><h3>Start</h3><div class="who">You</div></div>
+        <ul>
+          <li>In Claude Code, with the linked-in-posts repo open, type <code>/linkedin-posts:new-post</code> and three things: the source material, the number of posts, and anything that must be in it.</li>
+          <li>Claude checks that the repo has the carousel builder, the design system and the writing skill. If one is missing, it stops and asks you to open the repo.</li>
+          <li>It asks in one message for anything you left out.</li>
+        </ul>
+        <div class="side"><b>Example:</b> <code>/linkedin-posts:new-post the holdout feature in Eval Studio, 2 posts, none</code></div>
+      </div>
+
+      <div class="step" id="s-ideas">
+        <div><h3>1 Ideas</h3><div class="who">Fresh agent: a newspaper writer and LinkedIn publisher</div></div>
+        <ul>
+          <li>The agent reads your material and proposes 4 ideas, each with a hook line and a 5-line sketch.</li>
+          <li>For each idea it answers what readers ask: what is interesting, why it is cool, what problem it solves, how AI is used, what makes you different, and why you are worth interviewing.</li>
+          <li>It recommends the best ones for the number of posts you asked for. You pick.</li>
+        </ul>
+        <div class="side"><b>Readers:</b> junior analysts and recruiters.</div>
+      </div>
+
+      <div class="step" id="s-drafts">
+        <div><h3>2 Drafts</h3><div class="who">Claude</div></div>
+        <ul>
+          <li>Claude writes each post in full with the clear-writing skill, including its section on your LinkedIn voice.</li>
+          <li>About 1,050 to 1,550 characters. The first two lines are the hook, readable before "see more".</li>
+          <li>One real example per post. It ends with one question to the reader, then at most 3 hashtags.</li>
+          <li>Only facts from the material. "Recently" instead of a time span nobody can prove.</li>
+        </ul>
+        <div class="side"><b>Skill:</b><br><span class="chip">clear-writing</span></div>
+      </div>
+
+      <div class="step" id="s-editor">
+        <div><h3>3 Editor review</h3><div class="who">Fresh editor agent, then you</div></div>
+        <ul>
+          <li>A fresh agent gets your LinkedIn editor prompt, the drafts and your earlier posts.</li>
+          <li>Claude shows you both versions. It passes on every inconsistency the editor flags and every question about a missing moment.</li>
+          <li>Facts the editor suggests are never added. You pick the version to take on.</li>
+        </ul>
+        <div class="side"><b>Uses:</b> your editor prompt, stored with the clear-writing skill in the repo.</div>
+      </div>
+
+      <div class="step" id="s-chatgpt">
+        <div><h3>4 ChatGPT round</h3><div class="who">Claude prepares, you run it</div></div>
+        <ul>
+          <li>Claude gives you one code block to copy: your editor prompt, with the posts you picked pasted in, each with its title. Nothing else in the prompt changes.</li>
+          <li>You paste it into ChatGPT, then paste its improved posts back into Claude.</li>
+          <li>Claude waits until you do.</li>
+        </ul>
+        <div class="side"><b>Why a second editor:</b> a different model reads the text with fresh eyes, after Claude's own editor.</div>
+      </div>
+
+      <div class="step" id="s-facts">
+        <div><h3>5 Fact check</h3><div class="who">Claude asks, you answer</div></div>
+        <ul>
+          <li>Your returned text stays word for word.</li>
+          <li>Claude lists every claim and number with where it comes from in the material.</li>
+          <li>Anything not in the material is marked and asked about, for example a new number, result or personal moment. Claude changes the text only where you say so.</li>
+        </ul>
+        <div class="side"><b>Out:</b> the approved text. The carousel and the repo use this version.</div>
+      </div>
+
+      <div class="step" id="s-carousel">
+        <div><h3>6 Carousel</h3><div class="who">Claude</div></div>
+        <ul>
+          <li>3 to 5 pages per post, built with the repo's carousel builder in its design system.</li>
+          <li>Page 1: the hook as headline, a one-line subtitle, "swipe". Middle pages: one idea each. Last page: the lesson and the closing question.</li>
+          <li>A diagram only where the content has a real fact or number.</li>
+          <li>Claude renders every page, checks that no text overflows, and shows you the PDFs in the chat.</li>
+        </ul>
+        <div class="side"><b>Footer on every page:</b> your name and title, and the page count.</div>
+      </div>
+
+      <div class="step" id="s-store">
+        <div><h3>7 Store</h3><div class="who">Claude</div></div>
+        <ul>
+          <li>The approved texts go to the posts folder, the PDFs to the carousels folder, the page texts to the builder.</li>
+          <li>Claude updates the table of posts and the banner with the new title pages and count.</li>
+          <li>It commits and pushes, and gives you a zip with each post text and its PDF.</li>
+        </ul>
+        <div class="side"><b>Out:</b> a post ready to paste, and its PDF to add as a document.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="who">
+  <div class="wrap">
+    <h2>Who does what</h2>
+    <p>A writer agent finds the ideas; two editors improve the text, so no one judges their own writing.</p>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Who</th><th>Steps</th><th>Job</th></tr></thead>
+      <tbody>
+        <tr><td>You</td><td>Start, and after every step</td><td>Give the material, pick ideas and versions, run the ChatGPT round, confirm facts</td></tr>
+        <tr><td>Writer agent</td><td>1</td><td>Finds 4 ideas worth a post and recommends the best</td></tr>
+        <tr><td>Claude</td><td>2, 4 to 7</td><td>Writes in your voice, prepares the prompt, checks facts, builds and stores</td></tr>
+        <tr><td>Editor agent</td><td>3</td><td>Edits the drafts with your editor prompt and flags gaps</td></tr>
+        <tr><td>ChatGPT</td><td>4</td><td>Second edit with the same prompt</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="setup">
+  <div class="wrap two">
+    <div>
+      <h2>What you need</h2>
+      <p>The plugin holds only the steps. Everything it writes with lives in your repo.</p>
+      <p class="note">Install: add linkedin-posts from the marketplace ThorstenWeberGER/claude-skills, on claude.ai for cloud sessions or with /plugin install linkedin-posts@claude-skills on your computer.</p>
+    </div>
+    <ul class="rules">
+      <li><b>source/build.py</b> builds the carousel pages.</li>
+      <li><b>design-system/README.md</b> sets colours, fonts and the symbols before row labels.</li>
+      <li><b>.claude/skills/clear-writing/</b> holds the writing rules, your LinkedIn voice and your editor prompt.</li>
+      <li><b>posts/</b> holds your earlier posts, which the editor reads.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <p>Written from the skill new-post in the plugin linkedin-posts, as of 19 December 2026. The skill wins where this page and it differ.</p>
+    <nav class="links"><a href="#steps">Steps</a><a href="#who">Who does what</a><a href="#setup">What you need</a></nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -10,6 +10,10 @@ disable-model-invocation: true
 Turn the author's work into LinkedIn posts with PDF carousels. Work in seven steps. Stop after each step and wait
 for the author's answer. Never move on without it.
 
+For people, the same flow on one page: [`explainer.html`](explainer.html) in this folder, also the artifact "From your work to a LinkedIn post"
+(https://claude.ai/artifact/T8G1NRNavpz15TGH7dStQG). When a step in this skill
+changes, change the page with it.
+
 ## Before step 1
 
 - **Check the repo.** This skill runs in the author's `linked-in-posts` repo. It needs `source/build.py`,
