@@ -1,13 +1,13 @@
 ---
 name: clear-writing
-description: Write and edit short texts for readers outside the field, so they read as human, clear and worth finishing. Use for LinkedIn posts, carousel pages, README intros and explainers, when drafting or revising. Holds the author's LinkedIn editor prompt and an editor-agent review before a text is final; reads the author's voice from the repo.
+description: Write and edit short texts for readers outside the field, so they read as human, clear and worth finishing. Use for LinkedIn posts, carousel pages, README intros and explainers, when drafting or revising. Holds the author's LinkedIn editor prompt and an editor-agent review before a text is final; holds the author's LinkedIn voice.
 ---
 
 # Clear writing
 
 The reader is outside the field: a junior analyst, a recruiter, a manager. The goal: they understand every sentence on the first read and want to read on.
 
-For a LinkedIn post, also follow the author's voice in `style/voice.md` of the repo the posts live in, and run the review in section 4 with the author's editor prompt. If the repo has no voice file, ask the author for two or three earlier posts and match them.
+For a LinkedIn post, also follow the author's voice in [`voice.md`](voice.md) in this folder, and run the review in section 4 with the author's editor prompt.
 
 ## 1. Before you write
 
@@ -73,7 +73,7 @@ Short brief for other texts:
 - Does every sentence carry a fact or a message? If one can go without loss, cut it.
 - Is every fact in the source? Is every number exact?
 - Read the first two lines alone: would you click "see more"?
-- For LinkedIn: does it sound like the author in `style/voice.md`, and does its structure differ from the last post?
+- For LinkedIn: does it sound like the author in `voice.md`, and does its structure differ from the last post?
 - Does any line match a pattern in section 3?
 
 ## Sources

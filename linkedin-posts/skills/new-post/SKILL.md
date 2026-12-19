@@ -17,7 +17,7 @@ changes, change the page with it.
 ## Before step 1
 
 - **Check the repo.** This skill runs in the author's posts repo. It needs `source/pages.py` (the carousel pages),
-  `style/voice.md` (the author's voice) and `posts/` (the earlier posts).
+  and `posts/` (the earlier posts).
   If one is missing, stop and ask the author to open that repo.
 - **Read the three fields from the arguments:** $ARGUMENTS
   - Source material: a link, a file or a short description of what the author built or learned.
@@ -35,7 +35,7 @@ interviewing.
    proposes 4 ideas worth a post, each with a hook line and a 5-line sketch. Recommend the best ones for the number of
    posts asked for.
 2. **Write the posts in full.** Load the skill `linkedin-posts:clear-writing` and follow it, with the author's
-   voice in `style/voice.md`. Also:
+   voice in that skill's `voice.md`. Also:
    - About 1,050 to 1,550 characters. The first two lines are the hook, readable before "see more".
    - Only facts from the material. No invented numbers, dates or results. Say "recently", not a time span you cannot
      prove.

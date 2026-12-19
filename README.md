@@ -134,11 +134,11 @@ results.
 | Part | What it does for you |
 |---|---|
 | Command `/linkedin-posts:new-post` | Seven steps with a stop after each: ideas, full drafts, an editor review, a ChatGPT round, a fact check, the carousel and the commit |
-| Skill `clear-writing` | Writing rules for readers outside the field, patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
+| Skill `clear-writing` | Writing rules for readers outside the field, the author's LinkedIn voice, patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
 | Skill `carousel` | The Night Desk Coral design system and the builder: 1080 × 1350 px PDF pages from a pages file |
 
-Your posts repo needs three things: `style/voice.md` (how you write), `source/pages.py` (the carousel pages, your name
-and title) and `posts/` (your earlier posts). To install the plugin, see [Install](#install). A one-page explainer of
+Your posts repo needs two things: `source/pages.py` (the carousel pages, your name and title) and `posts/` (your
+earlier posts). The author's voice profile ships with `clear-writing` in `voice.md`; replace it to write in yours. To install the plugin, see [Install](#install). A one-page explainer of
 the steps is in `linkedin-posts/skills/new-post/explainer.html`. Open it in a browser.
 
 ## Banner

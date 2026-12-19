@@ -1,6 +1,6 @@
 {
   "name": "linkedin-posts",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Turn your work into LinkedIn posts with PDF carousels: the new-post command, the clear-writing skill with an editor prompt, and the carousel skill with the Night Desk Coral design system and builder.",
   "author": {
     "name": "ThorstenWeberGER"
