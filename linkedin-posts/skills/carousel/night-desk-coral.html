@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Night Desk Coral, design system</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+body { margin: 0; }
+.k { font-size: 13px; letter-spacing: 0.08em; color: #8A8C82; }
+.sw { display: flex; flex-direction: column; gap: 6px; }
+.sw div { height: 64px; }
+.sw b { font-size: 14px; }
+.sw span { font-size: 11px; color: #8A8C82; }
+.tile { background: #1B1E19; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; height: 150px; box-sizing: border-box; }
+.tile .n { font-size: 12px; color: #8A8C82; }
+.sym { display: grid; grid-template-columns: 34px 1fr; font-size: 13px; line-height: 1.75; }
+.sym span:nth-child(odd) { font-weight: 600; color: #A9AB9F; }
+</style>
+</head>
+<body>
+<div style="width: 1600px; height: 1060px; box-sizing: border-box; padding: 52px 64px; background: #0F110E; color: #ECEAE2; font-family: 'JetBrains Mono', monospace; display: flex; gap: 64px">
+
+<div style="flex: 1; display: flex; flex-direction: column; gap: 24px">
+  <div style="display: flex; flex-direction: column; gap: 8px; border-bottom: 1px solid #8A8C82; padding-bottom: 16px">
+    <div class="k">DESIGN SYSTEM / LINKEDIN IMAGES AND CAROUSELS</div>
+    <h1 style="margin: 0; font-family: 'Fraunces', serif; font-size: 60px; font-weight: 600; line-height: 1">Night Desk <span style="color: #FF8A65">Coral</span></h1>
+    <p style="margin: 0; font-family: 'Fraunces', serif; font-size: 21px; max-width: 800px; line-height: 1.35">A newspaper column set inside a code editor. Bright lime carries the message of each headline. Warm coral marks one or two supporting words. Terminal symbols give the rows a rhythm.</p>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 10px">
+    <div class="k">COLOURS</div>
+    <div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px">
+      <div class="sw"><div style="background: #0F110E; border: 1px solid #8A8C82"></div><b>Ground</b><span>#0F110E · page</span></div>
+      <div class="sw"><div style="background: #ECEAE2"></div><b>Paper white</b><span>#ECEAE2 · text</span></div>
+      <div class="sw"><div style="background: #C8F03C"></div><b>Lime</b><span>#C8F03C · headline</span></div>
+      <div class="sw"><div style="background: #FF8A65"></div><b>Coral</b><span>#FF8A65 · content</span></div>
+      <div class="sw"><div style="background: #B0563C"></div><b>Coral dark</b><span>#B0563C · bars, cards</span></div>
+      <div class="sw"><div style="background: #8A8C82"></div><b>Ash</b><span>#8A8C82 · notes</span></div>
+      <div class="sw"><div style="background: #1B1E19; border: 1px solid #2C3029"></div><b>Panel</b><span>#1B1E19 · boxes</span></div>
+    </div>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 10px">
+    <div class="k">COLOUR ORDER</div>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
+      <div class="tile"><span class="n">1 · TITLE PAGE ONLY</span>
+        <span style="font-family: 'Fraunces', serif; font-size: 29px; font-weight: 600; line-height: 1.1">to say it's <span style="background: #C8F03C; color: #0F110E; padding: 0 6px">finished</span>.</span>
+        <span class="n">lime block, stops the scroll</span></div>
+      <div class="tile"><span class="n">2 · EVERY HEADLINE</span>
+        <span style="font-family: 'Fraunces', serif; font-size: 29px; font-weight: 600; line-height: 1.1">So I <span style="color: #C8F03C">split the roles</span>.</span>
+        <span class="n">lime words, the message</span></div>
+      <div class="tile"><span class="n">3 · CONTENT, 1 TO 2 PER PAGE</span>
+        <span style="font-family: 'Fraunces', serif; font-size: 20px; line-height: 1.3">Before every answer, the AI <span style="color: #FF8A65">re-reads the whole chat</span>.</span>
+        <span class="n">coral words, the support</span></div>
+    </div>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 10px">
+    <div class="k">SYMBOLS AND DIAGRAMS · JETBRAINS MONO, FRAUNCES</div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 20px; align-items: start">
+      <div class="sym"><span>?</span><span>check</span><span>{}</span><span>build</span><span>✓✓</span><span>review</span><span style="color: #FF8A65">▸</span><span style="color: #FF8A65">decide (highlighted)</span><span>#</span><span>plan, feature</span><span>×</span><span>reset</span></div>
+      <div class="sym"><span>◆</span><span>state</span><span>-&gt;</span><span>handoff</span><span>$</span><span>start</span><span>!</span><span>fix now</span><span>&gt;&gt;</span><span>sort</span><span>…</span><span>wait</span></div>
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <div style="display: flex; align-items: center; gap: 5px; font-size: 12px; text-align: center">
+          <div style="flex: 1; border: 1px solid #5C5F56; padding: 6px 2px">{}<br>build</div><span style="color: #8A8C82">-&gt;</span>
+          <div style="flex: 1; border: 1px solid #FF8A65; padding: 6px 2px">✓✓<br>review<span style="color: #FF8A65"> ×</span></div><span style="color: #8A8C82">-&gt;</span>
+          <div style="flex: 1; border: 1px solid #5C5F56; padding: 6px 2px">!<br>fix</div><span style="color: #8A8C82">-&gt;</span>
+          <div style="flex: 1; border: 1px solid #ECEAE2; padding: 6px 2px">▸<br>done</div>
+        </div>
+        <div style="display: flex; height: 30px; gap: 3px"><div style="flex: 99; background: #B0563C; font-size: 12px; font-weight: 600; display: flex; align-items: center; padding: 0 10px">re-read &gt;99%</div><div style="width: 5px; background: #ECEAE2"></div></div>
+        <span style="font-size: 11px; color: #8A8C82">flow and bar: only where the content has a real fact or number</span>
+      </div>
+    </div>
+    <div style="display: flex; gap: 28px; font-family: 'Fraunces', serif; font-size: 17px; line-height: 1.4; margin-top: 6px">
+      <span><b>Rule:</b> lime for the message, coral for the support, white for the rest.</span>
+      <span><b>Never:</b> lime in the content, more than two coral spots per page, stock icons.</span>
+    </div>
+  </div>
+</div>
+
+<div style="width: 540px; display: flex; flex-direction: column; gap: 12px">
+  <div class="k">CAROUSEL PAGE · 1080 × 1350, SHOWN AT HALF SIZE</div>
+  <div style="width: 540px; height: 675px; box-sizing: border-box; border: 1px solid #2C3029; background: #0F110E; padding: 44px 44px 36px; display: flex; flex-direction: column">
+    <div style="display: flex; justify-content: space-between; font-size: 13px; color: #8A8C82"><span>// field notes · no. 02</span><span>THE MEASUREMENT</span></div>
+    <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 24px">
+      <h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 600; font-size: 40px; line-height: 1.05">My chats got slow and expensive. <span style="color: #C8F03C">So I measured them.</span></h2>
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <span style="font-size: 12px; color: #8A8C82">what the AI processed, per answer</span>
+        <div style="display: flex; height: 48px; gap: 2px"><div style="flex: 99; background: #B0563C; display: flex; align-items: center; padding: 0 12px; font-size: 14px; font-weight: 600">chat history, re-read &nbsp;&gt;99%</div><div style="width: 5px; background: #ECEAE2"></div></div>
+        <div style="display: flex; justify-content: flex-end; gap: 6px; font-size: 13px"><span style="color: #8A8C82">new work</span><span>&lt;1%</span></div>
+      </div>
+      <p style="margin: 0; font-family: 'Fraunces', serif; font-size: 20px; line-height: 1.35">Before every answer, the AI <span style="color: #FF8A65">re-reads the whole chat</span>. The new work itself was a rounding error.</p>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #3A3D36; padding-top: 11px; font-size: 11px; color: #8A8C82">
+      <span><span style="font-family: 'Fraunces', serif; font-size: 14px; color: #ECEAE2">Thorsten Weber</span> &nbsp;·&nbsp; Analytics Engineer</span><span>02 / 05</span>
+    </div>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

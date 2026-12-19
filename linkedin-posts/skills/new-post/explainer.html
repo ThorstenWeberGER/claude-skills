@@ -90,7 +90,7 @@ code{font-size:14px;overflow-wrap:anywhere}
       <li><b>You answer after every step.</b> Claude never moves on without your answer.</li>
       <li><b>Only facts from your material.</b> No invented numbers, dates or results.</li>
       <li><b>Your returned text stays word for word.</b> Claude changes it only where you say so.</li>
-      <li><b>It runs in your linked-in-posts repo.</b> It needs the repo's carousel builder, design system and writing skill.</li>
+      <li><b>Tools in the plugin, results in your repo.</b> The plugin brings the writing rules, the editor prompt, the design system and the carousel builder. Your repo keeps your posts, PDFs, page texts and voice.</li>
     </ul>
   </div>
 </header>
@@ -141,8 +141,8 @@ code{font-size:14px;overflow-wrap:anywhere}
       <div class="step" id="s-start">
         <div><h3>Start</h3><div class="who">You</div></div>
         <ul>
-          <li>In Claude Code, with the linked-in-posts repo open, type <code>/linkedin-posts:new-post</code> and three things: the source material, the number of posts, and anything that must be in it.</li>
-          <li>Claude checks that the repo has the carousel builder, the design system and the writing skill. If one is missing, it stops and asks you to open the repo.</li>
+          <li>In Claude Code, with your posts repo open, type <code>/linkedin-posts:new-post</code> and three things: the source material, the number of posts, and anything that must be in it.</li>
+          <li>Claude checks that the repo has your carousel pages, your voice file and your earlier posts. If one is missing, it stops and asks you to open the repo.</li>
           <li>It asks in one message for anything you left out.</li>
         </ul>
         <div class="side"><b>Example:</b> <code>/linkedin-posts:new-post the holdout feature in Eval Studio, 2 posts, none</code></div>
@@ -161,7 +161,7 @@ code{font-size:14px;overflow-wrap:anywhere}
       <div class="step" id="s-drafts">
         <div><h3>2 Drafts</h3><div class="who">Claude</div></div>
         <ul>
-          <li>Claude writes each post in full with the clear-writing skill, including its section on your LinkedIn voice.</li>
+          <li>Claude writes each post in full with the clear-writing skill and your voice file from the repo.</li>
           <li>About 1,050 to 1,550 characters. The first two lines are the hook, readable before "see more".</li>
           <li>One real example per post. It ends with one question to the reader, then at most 3 hashtags.</li>
           <li>Only facts from the material. "Recently" instead of a time span nobody can prove.</li>
@@ -176,7 +176,7 @@ code{font-size:14px;overflow-wrap:anywhere}
           <li>Claude shows you both versions. It passes on every inconsistency the editor flags and every question about a missing moment.</li>
           <li>Facts the editor suggests are never added. You pick the version to take on.</li>
         </ul>
-        <div class="side"><b>Uses:</b> your editor prompt, stored with the clear-writing skill in the repo.</div>
+        <div class="side"><b>Uses:</b> your editor prompt, stored with the clear-writing skill in the plugin.</div>
       </div>
 
       <div class="step" id="s-chatgpt">
@@ -202,7 +202,7 @@ code{font-size:14px;overflow-wrap:anywhere}
       <div class="step" id="s-carousel">
         <div><h3>6 Carousel</h3><div class="who">Claude</div></div>
         <ul>
-          <li>3 to 5 pages per post, built with the repo's carousel builder in its design system.</li>
+          <li>3 to 5 pages per post, built with the plugin's carousel skill in the Night Desk Coral style.</li>
           <li>Page 1: the hook as headline, a one-line subtitle, "swipe". Middle pages: one idea each. Last page: the lesson and the closing question.</li>
           <li>A diagram only where the content has a real fact or number.</li>
           <li>Claude renders every page, checks that no text overflows, and shows you the PDFs in the chat.</li>
@@ -213,7 +213,7 @@ code{font-size:14px;overflow-wrap:anywhere}
       <div class="step" id="s-store">
         <div><h3>7 Store</h3><div class="who">Claude</div></div>
         <ul>
-          <li>The approved texts go to the posts folder, the PDFs to the carousels folder, the page texts to the builder.</li>
+          <li>The approved texts go to the posts folder, the PDFs to the carousels folder, the page texts to the pages file.</li>
           <li>Claude updates the table of posts and the banner with the new title pages and count.</li>
           <li>It commits and pushes, and gives you a zip with each post text and its PDF.</li>
         </ul>
@@ -247,14 +247,14 @@ code{font-size:14px;overflow-wrap:anywhere}
   <div class="wrap two">
     <div>
       <h2>What you need</h2>
-      <p>The plugin holds only the steps. Everything it writes with lives in your repo.</p>
+      <p>The plugin holds the steps and the tools. Your repo holds what is yours: your voice, your page texts and your results.</p>
       <p class="note">Install: add linkedin-posts from the marketplace ThorstenWeberGER/claude-skills, on claude.ai for cloud sessions or with /plugin install linkedin-posts@claude-skills on your computer.</p>
     </div>
     <ul class="rules">
-      <li><b>source/build.py</b> builds the carousel pages.</li>
-      <li><b>design-system/README.md</b> sets colours, fonts and the symbols before row labels.</li>
-      <li><b>.claude/skills/clear-writing/</b> holds the writing rules, your LinkedIn voice and your editor prompt.</li>
+      <li><b>style/voice.md</b> describes how you write: your habits, examples and the structures of earlier posts.</li>
+      <li><b>source/pages.py</b> holds the carousel page texts, your name and title for the footer.</li>
       <li><b>posts/</b> holds your earlier posts, which the editor reads.</li>
+      <li><b>carousels/</b> receives the PDFs.</li>
     </ul>
   </div>
 </section>

@@ -128,12 +128,18 @@ At some steps Claude uses skills from other authors. They are not part of this p
 
 ## Second plugin: linkedin-posts
 
-`linkedin-posts` turns your work into LinkedIn posts with PDF carousels. Its command `/linkedin-posts:new-post` runs
-seven steps and stops after each: ideas, full drafts, an editor review, a ChatGPT round, a fact check, the carousel
-and the commit.
+`linkedin-posts` turns your work into LinkedIn posts with PDF carousels. It holds the tools; your own repo holds the
+results.
 
-It runs only inside a repo laid out like the author's `linked-in-posts` repo: a carousel builder in `source/build.py`, a
-design system and a `clear-writing` skill with an editor prompt. To install it, see [Install](#install). A one-page explainer of its steps is in `linkedin-posts/skills/new-post/explainer.html`. Open it in a browser.
+| Part | What it does for you |
+|---|---|
+| Command `/linkedin-posts:new-post` | Seven steps with a stop after each: ideas, full drafts, an editor review, a ChatGPT round, a fact check, the carousel and the commit |
+| Skill `clear-writing` | Writing rules for readers outside the field, patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
+| Skill `carousel` | The Night Desk Coral design system and the builder: 1080 × 1350 px PDF pages from a pages file |
+
+Your posts repo needs three things: `style/voice.md` (how you write), `source/pages.py` (the carousel pages, your name
+and title) and `posts/` (your earlier posts). To install the plugin, see [Install](#install). A one-page explainer of
+the steps is in `linkedin-posts/skills/new-post/explainer.html`. Open it in a browser.
 
 ## Banner
 
