@@ -6,6 +6,14 @@ A Claude Code plugin that turns your work into LinkedIn posts with PDF carousels
 
 You give it the material: something you built, tested or learned. Claude finds the ideas, writes the posts in your voice, has two editors improve them, checks every fact against your material, builds the carousel and commits the result. You decide after every step.
 
+## Why I built it
+
+I love building and creating, and I love sharing insights and teaching. What I'm bad at is writing posts that are interesting and informative enough to reach people on social media.
+
+Yet I think social media is the modern way to pass on knowledge. And most posts I see read like textbooks.
+
+I want to make a difference by telling real stories from data engineering life. This plugin helps me do that.
+
 ## How a post gets made
 
 One command runs seven steps. Claude stops after each and waits for your answer.
