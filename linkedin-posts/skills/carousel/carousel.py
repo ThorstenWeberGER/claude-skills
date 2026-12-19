@@ -108,6 +108,10 @@ def build(pages_file, out_dir):
     pages = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(pages)
     out_dir.mkdir(exist_ok=True)
+    names = {fname for fname, _, _ in pages.POSTS}
+    for old in out_dir.glob("*.html"):  # a renamed post leaves its old page behind; render.js would print it again
+        if old.stem not in names:
+            old.unlink()
     label = getattr(pages, "SERIES", "field notes")
     for series, (fname, title, slides) in enumerate(pages.POSTS, start=1):
         html = HEAD.format(title=title, lime=LIME)
