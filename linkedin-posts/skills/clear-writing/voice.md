@@ -35,3 +35,5 @@ Derived from the author's own final versions of posts A to D (December 2026). Th
 | I, voice profile | Experiment and discovery | Two-beat hook | Bullets: three habits | Reflective question |
 
 The two-benefits block is used once, in post D. Don't use it again soon.
+
+**Signature lines:** deliberate lines that may recur across posts. The story check doesn't count them as repeats. None yet; add a line here when the author confirms it is a signature.

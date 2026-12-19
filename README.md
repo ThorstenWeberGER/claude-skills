@@ -12,7 +12,7 @@ Runs small app projects on a Jira-like board, with Claude doing the work. You pl
 
 [![linkedin-posts: from your work to a LinkedIn post](docs/linkedin-posts-banner.png)](linkedin-posts/README.md)
 
-Turns your work into LinkedIn posts with PDF carousels. Seven steps with a stop after each: ideas with a storyline, drafts with a story check, an editor review, a ChatGPT round, a fact check, the carousel and the commit. **[Read more](linkedin-posts/README.md)**
+Turns your work into LinkedIn posts with PDF carousels. Seven steps with a stop after each: ideas with a storyline, drafts with a story check, an editor review, a ChatGPT round, a fact check, the carousel and the commit. A second command reviews posts you already have. **[Read more](linkedin-posts/README.md)**
 
 ## Install
 
@@ -46,4 +46,4 @@ Each plugin's banner is `docs/<plugin>-banner.png`. To change one, edit `docs/<p
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). One exception: `get-it-done/skills/karpathy-guidelines/` is an unchanged copy of the skill by forrestchang, from [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills), also MIT. Its source and licence sit next to it.
+MIT, see [LICENSE](LICENSE). One exception: `get-it-done/skills/karpathy-guidelines/` is an unchanged copy of the skill by forrestchang, from [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills), also MIT. Its source and licence sit next to it. `linkedin-posts/skills/story-check/references/` adapts parts of two public skills, story-review by haowjy (Apache-2.0) and story-analysis by jwynia (MIT); see `linkedin-posts/skills/story-check/NOTICE.md`.

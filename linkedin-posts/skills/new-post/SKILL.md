@@ -10,6 +10,8 @@ disable-model-invocation: true
 Turn the author's work into LinkedIn posts with PDF carousels. Work in seven steps. Stop after each step and wait
 for the author's answer. Never move on without it.
 
+To review posts that already exist, use `/linkedin-posts:review-posts` instead.
+
 For people, the same flow on one page: [`explainer.html`](explainer.html) in this folder, also the artifact "From your work to a LinkedIn post"
 (https://claude.ai/artifact/T8G1NRNavpz15TGH7dStQG). When a step in this skill
 changes, change the page with it.
@@ -48,9 +50,9 @@ interviewing.
      prove.
    - One real example per post. End with one question to the reader, then at most 3 hashtags.
 
-   Then run the story check, section 4 of the clear-writing skill: a fresh agent ranks what is wrong with each
-   storyline. Show its report next to the drafts and ask the author its questions. Make only the moves the author
-   approves.
+   Then load the skill `linkedin-posts:story-check` and run it on the drafts: a fresh agent ranks what is wrong with
+   each storyline. Verify its findings, show the report next to the drafts and ask the author its questions. Make
+   only the moves the author approves.
 3. **Editor review.** Run section 5 of the clear-writing skill: a fresh editor agent gets the author's LinkedIn editor
    prompt (`linkedin-editor-prompt.md` in that skill's folder) with the drafts and the earlier posts in `posts/`. Show the author both versions. Pass on every inconsistency it flags and every question about missing
    moments; never add facts it suggests. The author picks the version to take on.
@@ -63,12 +65,13 @@ interviewing.
    back.
 5. **Check the facts.** Keep the returned text word for word. List every claim and number in it with where it comes
    from in the material. Mark anything that is not in the material, for example a new number, result or personal
-   moment, and ask the author about it. Change the text only where the author says so.
+   moment, and ask the author about it. Change the text only where the author says so. An opinion of the author
+   stays only as theirs ("I think …"), with the author as its source in the post file.
 6. **Carousel.** Build it from the text the author approved in step 5: 3 to 5 pages per post. Load the skill
    `linkedin-posts:carousel` and follow it: its style, a new entry in `POSTS` in `source/pages.py`, build and render.
    Check for overflow. Then run the check against the text in the carousel skill: a fresh agent compares the pages
-   with the approved text. Fix what it finds; ask the author first if a fix changes what a page says. Then show the
-   PDFs in the chat.
+   with the approved text. Fix what it finds, render and run the check once more; at most two rounds. Ask the author
+   first if a fix changes what a page says. Then show the PDFs in the chat.
 7. **Store.** Add the post texts to `posts/` (the version approved in step 5), the PDFs to `carousels/` and the page
    text to `source/pages.py`. Update the table in `README.md`. Add the new title pages and the new count to the
    banner (`source/hero.html`, see "Update the banner" in `README.md`). Commit and push to `main`. Also give the

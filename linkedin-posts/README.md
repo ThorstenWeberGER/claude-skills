@@ -43,10 +43,20 @@ A one-page explainer of the flow is in [`skills/new-post/explainer.html`](skills
 | Part | What it does for you |
 |---|---|
 | Command `/linkedin-posts:new-post` | Runs the seven steps with a stop after each |
-| Skill `clear-writing` | Writing rules for readers outside the field, the author's LinkedIn voice, patterns that sound machine-made, a story check that ranks storyline problems, and an editor review with a LinkedIn editor prompt |
+| Command `/linkedin-posts:review-posts` | Reviews posts and carousels you already have: story check, carousel check, your decision, then the changes, a new render and a commit |
+| Skill `story-check` | A fresh agent ranks what is wrong with each storyline and rewrites nothing; Claude verifies the findings and splits them into moves and questions for you. With an editorial method and analysis checks adapted from two public skills |
+| Skill `clear-writing` | Writing rules for readers outside the field, the author's LinkedIn voice, patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
 | Skill `carousel` | The Night Desk Coral design system, the builder for 1080 × 1350 px PDF pages from a pages file, and a check of the pages against the post text |
 
 The voice profile in `skills/clear-writing/voice.md` is the author's. To write in your own voice, replace it.
+
+## Review posts you already have
+
+```
+/linkedin-posts:review-posts [which posts: A-G, file names, or all]
+```
+
+Claude runs the story check and the carousel check, verifies every finding against your files, and reports per post: the main problem, the moves that need no new fact, and its questions for you. After your answer it changes the texts, renders the carousels, checks them again and commits. A post already on LinkedIn doesn't change by itself: Claude gives you the new text to edit it there.
 
 ## Install
 
@@ -71,8 +81,8 @@ The carousel builder needs Python 3 and Node with Playwright and Chromium. Fonts
 
 ## Credits
 
-The story check adapts ideas from two public skills: story-review in [haowjy/creative-writing-skills](https://github.com/haowjy/creative-writing-skills) (Apache-2.0) and story-analysis in [jwynia/agent-skills](https://github.com/jwynia/agent-skills) (MIT). The questions are rewritten for short posts.
+The skill `story-check` adapts parts of two public skills, rewritten for short posts: story-review in [haowjy/creative-writing-skills](https://github.com/haowjy/creative-writing-skills) (Apache-2.0) and story-analysis in [jwynia/agent-skills](https://github.com/jwynia/agent-skills) (MIT). Their licences and the list of changes are in [`skills/story-check/NOTICE.md`](skills/story-check/NOTICE.md).
 
 ## Licence
 
-MIT, see [LICENSE](../LICENSE).
+MIT, see [LICENSE](../LICENSE). The adapted files in `skills/story-check/references/` keep their own licences, see its `NOTICE.md`.

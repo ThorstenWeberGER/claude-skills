@@ -1,6 +1,6 @@
 ---
 name: clear-writing
-description: Write and edit short texts for readers outside the field, so they read as human, clear and worth finishing. Use for LinkedIn posts, carousel pages, README intros and explainers, when drafting or revising. Holds a story check that ranks what is wrong with a draft's storyline, the author's LinkedIn editor prompt with an editor-agent review, and the author's LinkedIn voice.
+description: Write and edit short texts for readers outside the field, so they read as human, clear and worth finishing. Use for LinkedIn posts, carousel pages, README intros and explainers, when drafting or revising. Points to the story check, holds the author's LinkedIn editor prompt with an editor-agent review, and the author's LinkedIn voice.
 ---
 
 # Clear writing
@@ -52,15 +52,8 @@ For a LinkedIn post, also follow the author's voice in [`voice.md`](voice.md) in
 
 ## 4. Story check
 
-Run this after the first draft, before the editor review. It ranks what is wrong with the storyline and rewrites nothing. The editor review then works on the sentences.
-
-1. **Start a fresh agent.** It needs no tools. Give it the drafts, each post's briefing (central message, structure, readers), the structure table of earlier posts in [`voice.md`](voice.md), and the brief below.
-2. **Pass its report to the author,** next to the drafts. Add your proposed move to each issue. A missing fact or moment goes to the author as a question, never filled in.
-3. **Make only the moves the author approves,** then go on to the editor review.
-
-Brief:
-
-> You check the storyline of short posts. Diagnose only: no rewrites, no replacement sentences. For each post answer: (1) Promise: what do the first two lines promise, and does the ending pay that or a different point? (2) Message: state it in one sentence. Does it match the briefing's central message? (3) Moment: does the post show one real moment, or only summarise a process? (4) Stakes: what goes wrong for the reader without this, and is that in the text? (5) Open question: does the hook raise a question the post never answers? (6) Order: could a block move without loss? Does one delay the payoff? (7) Series: does it repeat a line, motif or idea from an earlier post? Report per post in at most about 150 words: the dominant problem in one line; the top 3 issues ranked by what they cost the reader, each with a move (cut, move, expand or reframe); a missing fact or moment only as a question for the author; one thing that works. Never suggest a feeling, number, quote or scene that is not in the text. Each post stands alone: don't ask for a hook into the next post.
+Run this after the first draft, before the editor review: load the skill `linkedin-posts:story-check` and follow it.
+A fresh agent ranks what is wrong with each storyline and rewrites nothing. Make only the moves the author approves.
 
 ## 5. Editor review
 
@@ -92,4 +85,3 @@ Short brief for other texts:
 
 - The author's writing rules and the editor review of the first three posts (December 2026).
 - The author's LinkedIn editor prompt, stored unchanged in `linkedin-editor-prompt.md`.
-- The story check adapts ideas from two public skills: story-review in haowjy/creative-writing-skills (Apache-2.0) and story-analysis in jwynia/agent-skills (MIT). The questions are rewritten for short posts; no text is copied.
