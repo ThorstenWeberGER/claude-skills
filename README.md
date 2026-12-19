@@ -121,6 +121,16 @@ At some steps Claude uses skills from other authors. They are not part of this p
 | Design screens | impeccable | pbakaus/impeccable | Apache-2.0 |
 | Write texts | humanizer | blader/humanizer | MIT |
 
+## Second plugin: linkedin-posts
+
+`linkedin-posts` turns your work into LinkedIn posts with PDF carousels. Its command `/linkedin-posts:new-post` runs
+seven steps and stops after each: ideas, full drafts, an editor review, a ChatGPT round, a fact check, the carousel
+and the commit.
+
+It runs only inside a repo laid out like the author's `linked-in-posts` repo: a carousel builder in `source/build.py`, a
+design system and a `clear-writing` skill with an editor prompt. Install it like get-it-done, with
+`linkedin-posts@claude-skills`.
+
 ## Banner
 
 The banner at the top is `docs/hero-banner.png`. To change it, edit `docs/hero-banner.html` and run `python docs/render_banner.py`. That script needs Playwright.

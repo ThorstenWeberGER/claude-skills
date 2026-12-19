@@ -11,6 +11,11 @@
       "name": "get-it-done",
       "source": "./get-it-done",
       "description": "Take work from idea to Done: plan, keep tickets on a board, build and review with agents."
+    },
+    {
+      "name": "linkedin-posts",
+      "source": "./linkedin-posts",
+      "description": "Turn your work into LinkedIn posts with PDF carousels, with an editor review and a ChatGPT round."
     }
   ]
 }
