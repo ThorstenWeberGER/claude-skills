@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>From your work to a LinkedIn post</title>
-<meta name="claude:search" content="An explainer of a Claude Code command that turns work into LinkedIn posts with PDF carousels. A red flow diagram shows seven steps in two lanes, from ideas and drafts through an editor review, a ChatGPT round and a fact check to the carousel and the commit; below it, each step lists who does it and what comes out. Also called a content workflow or a writing pipeline guide.">
+<meta name="claude:search" content="An explainer of a Claude Code command that turns work into LinkedIn posts with PDF carousels. A red flow diagram shows seven steps in two lanes, from ideas and drafts through an editor review, a ChatGPT round and a fact check to the carousel and the commit; below it, each step lists who does it and what comes out. A second part shows how the review command checks posts that already exist, one question at a time. Also called a content workflow or a writing pipeline guide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap">
 <style>
@@ -88,7 +88,7 @@ code{font-size:14px;overflow-wrap:anywhere}
     </div>
     <ul class="rules">
       <li><b>You answer after every step.</b> Claude never moves on without your answer.</li>
-      <li><b>Only facts from your material.</b> No invented numbers, dates or results.</li>
+      <li><b>Only facts from your material.</b> No invented numbers, dates or results. Claude looks in your files first and asks you only what they don't answer.</li>
       <li><b>Your returned text stays word for word.</b> Claude changes it only where you say so.</li>
       <li><b>Tools in the plugin, results in your repo.</b> The plugin brings the writing rules, your voice, the editor prompt, the design system and the carousel builder. Your repo keeps your posts, PDFs and page texts.</li>
     </ul>
@@ -166,6 +166,7 @@ code{font-size:14px;overflow-wrap:anywhere}
           <li>One real example per post. It ends with one question to the reader, then at most 3 hashtags.</li>
           <li>Only facts from the material. "Recently" instead of a time span nobody can prove.</li>
           <li>A fresh agent checks each storyline and rewrites nothing: does the ending pay what the hook promised, is there one real moment, what is at stake. It reports the biggest problem and the top 3 issues, ranked. You decide which moves Claude makes.</li>
+          <li>Before a question about a missing moment or result reaches you, Claude searches your project files for the answer and offers what it finds, with its source. You pick.</li>
         </ul>
         <div class="side"><b>Skill:</b><br><span class="chip">clear-writing</span></div>
       </div>
@@ -196,6 +197,7 @@ code{font-size:14px;overflow-wrap:anywhere}
           <li>Your returned text stays word for word.</li>
           <li>Claude lists every claim and number with where it comes from in the material.</li>
           <li>Anything not in the material is marked and asked about, for example a new number, result or personal moment. Claude changes the text only where you say so.</li>
+          <li>A figure from your company's own data, such as orders or revenue, goes in only if you pick it knowing it is internal.</li>
         </ul>
         <div class="side"><b>Out:</b> the approved text. The carousel and the repo use this version.</div>
       </div>
@@ -206,7 +208,7 @@ code{font-size:14px;overflow-wrap:anywhere}
           <li>3 to 5 pages per post, built with the plugin's carousel skill in the Night Desk Coral style.</li>
           <li>Page 1: the hook as headline, a one-line subtitle, "swipe". Middle pages: one idea each. Last page: the lesson and the closing question.</li>
           <li>A diagram only where the content has a real fact or number.</li>
-          <li>Claude renders every page and checks that no text overflows. A fresh agent then compares the pages with the approved text: same order, every callback set up, labels and highlights right, no fact the text doesn't hold. Claude fixes what it finds and shows you the PDFs.</li>
+          <li>Claude renders every page and checks that no text overflows. A fresh agent then compares the pages with the approved text: same order, every callback set up, labels and highlights right, no fact the text doesn't hold. Claude fixes what it finds and sends the pages back to the same agent once more, with what it kept on purpose. At most two rounds. Then it shows you the PDFs.</li>
         </ul>
         <div class="side"><b>Footer on every page:</b> your name and title, and the page count.</div>
       </div>
@@ -246,6 +248,29 @@ code{font-size:14px;overflow-wrap:anywhere}
   </div>
 </section>
 
+<section class="band" id="review">
+  <div class="wrap">
+    <h2>Review posts you already have</h2>
+    <p>Type <code>/linkedin-posts:review-posts</code> and the posts, for example <code>A-G</code> or <code>all</code>. Eight steps. Claude stops after the report and then asks one question at a time.</p>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Step</th><th>Who</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td>1 Story check</td><td>One fresh agent for all posts</td><td>Ranks what is wrong with each storyline, including repeats across the series. Rewrites nothing.</td></tr>
+        <tr><td>2 Carousel check</td><td>One fresh agent per 4 posts, in parallel</td><td>Compares the pages with the text: order, setup, labels, highlights, facts, qualifiers.</td></tr>
+        <tr><td>3 Verify</td><td>Claude</td><td>Checks every finding against your files and drops what is wrong. Checks every claim in the texts against its source. Looks up the answers to its questions in your project files.</td></tr>
+        <tr><td>4 Report, then questions</td><td>Claude, then you</td><td>Per post: the main problem, the moves that need no new fact, the questions, the top carousel fixes. Then one question at a time, each with up to three options, the recommended one first, and the facts found with their source.</td></tr>
+        <tr><td>5 Change the texts</td><td>Claude</td><td>Makes the change after each answer. Writes your answers with the date into the post's editor notes.</td></tr>
+        <tr><td>6 Voice profile</td><td>Claude</td><td>Checks that every quote in your voice profile still matches the edited posts word for word, and fixes the profile if not.</td></tr>
+        <tr><td>7 Carousels</td><td>Claude, then the check agent</td><td>Changes the pages, renders, checks for overflow, then a second check round with the same agent.</td></tr>
+        <tr><td>8 Store</td><td>Claude</td><td>Updates the page lists, commits, pushes and shows you the changed PDFs.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note" style="margin-top:12px">Example from a real review: a post asked "what changed?" without an answer. Claude found the biggest change in the project's evaluation notes and offered it as option 1, so the author only had to pick it. A post already on LinkedIn doesn't change by itself: Claude gives you the new text to edit it there.</p>
+  </div>
+</section>
+
 <section class="band" id="setup">
   <div class="wrap two">
     <div>
@@ -257,7 +282,7 @@ code{font-size:14px;overflow-wrap:anywhere}
       <li><b>source/pages.py</b> holds the carousel page texts, your name and title for the footer.</li>
       <li><b>posts/</b> holds your earlier posts, which the editor reads.</li>
       <li><b>carousels/</b> receives the PDFs.</li>
-      <li><b>Posts you already have:</b> <code>/linkedin-posts:review-posts</code> runs the story check and the carousel check on them.</li>
+      <li><b>Posts you already have:</b> <code>/linkedin-posts:review-posts</code> reviews them, see <a href="#review">Review posts you already have</a>.</li>
     </ul>
   </div>
 </section>
@@ -265,8 +290,8 @@ code{font-size:14px;overflow-wrap:anywhere}
 
 <footer class="band">
   <div class="wrap">
-    <p>Written from the skill new-post in the plugin linkedin-posts, as of 19 December 2026. The skill wins where this page and it differ.</p>
-    <nav class="links"><a href="#steps">Steps</a><a href="#who">Who does what</a><a href="#setup">What you need</a></nav>
+    <p>Written from the skills new-post and review-posts in the plugin linkedin-posts, version 0.4.1, as of 19 December 2026. The skills win where this page and they differ.</p>
+    <nav class="links"><a href="#steps">Steps</a><a href="#who">Who does what</a><a href="#review">Review posts</a><a href="#setup">What you need</a></nav>
   </div>
 </footer>
 </body>

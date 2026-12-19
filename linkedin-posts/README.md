@@ -36,7 +36,7 @@ flowchart LR
 - **Carousel:** 3 to 5 pages per post in the Night Desk Coral style, rendered to PDF and checked for overflow. A fresh agent compares the pages with the approved text: order, setups, labels, highlights and facts.
 - **Store:** texts, PDFs and page texts go into your repo, committed and pushed, plus a zip to download.
 
-A one-page explainer of the flow is in [`skills/new-post/explainer.html`](skills/new-post/explainer.html). Open it in a browser.
+A one-page explainer of both commands, new-post and review-posts, is in [`explainer.html`](explainer.html). Open it in a browser.
 
 ## What you get
 

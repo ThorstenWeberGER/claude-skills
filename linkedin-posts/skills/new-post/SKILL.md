@@ -12,7 +12,7 @@ for the author's answer. Never move on without it.
 
 To review posts that already exist, use `/linkedin-posts:review-posts` instead.
 
-For people, the same flow on one page: [`explainer.html`](explainer.html) in this folder, also the artifact "From your work to a LinkedIn post"
+For people, the same flow on one page: [`explainer.html`](../../explainer.html) in the plugin folder, next to its README, also the artifact "From your work to a LinkedIn post"
 (https://claude.ai/artifact/T8G1NRNavpz15TGH7dStQG). When a step in this skill
 changes, change the page with it.
 

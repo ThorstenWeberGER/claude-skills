@@ -9,6 +9,8 @@ disable-model-invocation: true
 
 Review posts that are already written, with their carousels. Stop after the report in step 4 and wait for the author's answer.
 
+For people, this flow is on one page: [`explainer.html`](../../explainer.html) in the plugin folder, section "Review posts you already have". When a step here changes, change the page with it.
+
 ## Before you start
 
 - **Check the repo.** It needs `posts/`, `source/pages.py` and `carousels/`. If one is missing, ask the author to
