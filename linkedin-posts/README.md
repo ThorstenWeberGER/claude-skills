@@ -1,0 +1,66 @@
+![linkedin-posts: a Claude Code plugin. From your work to a LinkedIn post. The problem: writing about your work takes hours, and AI drafts sound like AI. The benefits: you decide after every step, two editors improve the text, an agent and then ChatGPT, and every fact is checked against your material. Command: /linkedin-posts:new-post. On the right, seven steps with a stop after each: ideas by a writer agent, drafts in your voice, an editor agent, a ChatGPT round you run, a fact check, the carousel as PDF pages, and store with commit and push; below it the output, a post text and a PDF carousel of 3 to 5 pages at 1080 x 1350 px, ready to paste](../docs/linkedin-posts-banner.png)
+
+# linkedin-posts
+
+A Claude Code plugin that turns your work into LinkedIn posts with PDF carousels.
+
+You give it the material: something you built, tested or learned. Claude finds the ideas, writes the posts in your voice, has two editors improve them, checks every fact against your material, builds the carousel and commits the result. You decide after every step.
+
+## How a post gets made
+
+One command runs seven steps. Claude stops after each and waits for your answer.
+
+```mermaid
+flowchart LR
+    A["1 Ideas<br/>writer agent"] --> B["2 Drafts<br/>in your voice"]
+    B --> C["3 Editor review<br/>editor agent"]
+    C --> D["4 ChatGPT round<br/>you run it"]
+    D --> E["5 Fact check<br/>claims vs. source"]
+    E --> F["6 Carousel<br/>PDF pages"]
+    F --> G["7 Store<br/>commit and push"]
+```
+
+- **Ideas:** a fresh agent, an expert newspaper writer, proposes 4 ideas with hooks and recommends the best.
+- **Drafts:** Claude writes each post with the skill `clear-writing` and the author's voice profile.
+- **Editor review:** a fresh agent edits the drafts with a LinkedIn editor prompt. You pick the version to take on.
+- **ChatGPT round:** Claude gives you the full prompt with the posts in it. You run it in ChatGPT and paste the result back.
+- **Fact check:** your returned text stays word for word. Claude lists every claim with its source and asks about anything new.
+- **Carousel:** 3 to 5 pages per post in the Night Desk Coral style, rendered to PDF and checked for overflow.
+- **Store:** texts, PDFs and page texts go into your repo, committed and pushed, plus a zip to download.
+
+A one-page explainer of the flow is in [`skills/new-post/explainer.html`](skills/new-post/explainer.html). Open it in a browser.
+
+## What you get
+
+| Part | What it does for you |
+|---|---|
+| Command `/linkedin-posts:new-post` | Runs the seven steps with a stop after each |
+| Skill `clear-writing` | Writing rules for readers outside the field, the author's LinkedIn voice, patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
+| Skill `carousel` | The Night Desk Coral design system and the builder: 1080 × 1350 px PDF pages from a pages file |
+
+The voice profile in `skills/clear-writing/voice.md` is the author's. To write in your own voice, replace it.
+
+## Install
+
+- **On claude.ai,** for cloud sessions: open your plugin settings, add the marketplace `ThorstenWeberGER/claude-skills`
+  with "Sync automatically" on, then add **linkedin-posts**.
+- **On your computer:** run `/plugin marketplace add ThorstenWeberGER/claude-skills`, then
+  `/plugin install linkedin-posts@claude-skills`, and restart Claude Code.
+
+To update later: `/plugin marketplace update claude-skills`, then `/plugin update linkedin-posts@claude-skills`.
+
+## Start a post
+
+Open the repo that holds your posts. It needs `source/pages.py` (the carousel pages, your name and title for the footer) and `posts/` (your earlier posts). Then run:
+
+```
+/linkedin-posts:new-post [source material], [number of posts], [anything that must be in it]
+```
+
+For example: `/linkedin-posts:new-post the holdout feature in my eval tool, 2 posts, none`.
+
+The carousel builder needs Python 3 and Node with Playwright and Chromium. Fonts load from Google Fonts, so the build needs internet.
+
+## Licence
+
+MIT, see [LICENSE](../LICENSE).
