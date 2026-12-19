@@ -118,11 +118,11 @@ code{font-size:14px;overflow-wrap:anywhere}
     <g>
       <a href="#s-start"><rect x="24" y="34" width="200" height="60" rx="4"/><text class="t" x="36" y="60">Start</text><text class="w" x="36" y="82">You type the command</text></a>
       <a href="#s-ideas"><rect x="264" y="34" width="200" height="60" rx="4"/><text class="t" x="276" y="60">1 Ideas</text><text class="w" x="276" y="82">Writer agent, you pick</text></a>
-      <a href="#s-drafts"><rect x="504" y="34" width="200" height="60" rx="4"/><text class="t" x="516" y="60">2 Drafts</text><text class="w" x="516" y="82">Claude, in your voice</text></a>
+      <a href="#s-drafts"><rect x="504" y="34" width="200" height="60" rx="4"/><text class="t" x="516" y="60">2 Drafts</text><text class="w" x="516" y="82">Claude, then story check</text></a>
       <a href="#s-editor"><rect x="744" y="34" width="200" height="60" rx="4"/><text class="t" x="756" y="60">3 Editor review</text><text class="w" x="756" y="82">Editor agent, you pick</text></a>
       <a href="#s-chatgpt"><rect x="24" y="208" width="200" height="60" rx="4"/><text class="t" x="36" y="234">4 ChatGPT round</text><text class="w" x="36" y="256">You, outside Claude</text></a>
       <a href="#s-facts"><rect x="264" y="208" width="200" height="60" rx="4"/><text class="t" x="276" y="234">5 Fact check</text><text class="w" x="276" y="256">Claude asks, you answer</text></a>
-      <a href="#s-carousel"><rect x="504" y="208" width="200" height="60" rx="4"/><text class="t" x="516" y="234">6 Carousel</text><text class="w" x="516" y="256">Claude builds the PDF</text></a>
+      <a href="#s-carousel"><rect x="504" y="208" width="200" height="60" rx="4"/><text class="t" x="516" y="234">6 Carousel</text><text class="w" x="516" y="256">PDF, checked vs. text</text></a>
       <a href="#s-store"><rect x="744" y="208" width="200" height="60" rx="4"/><text class="t" x="756" y="234">7 Store</text><text class="w" x="756" y="256">Claude commits, pushes</text></a>
     </g>
   </svg>
@@ -151,20 +151,21 @@ code{font-size:14px;overflow-wrap:anywhere}
       <div class="step" id="s-ideas">
         <div><h3>1 Ideas</h3><div class="who">Fresh agent: a newspaper writer and LinkedIn publisher</div></div>
         <ul>
-          <li>The agent reads your material and proposes 4 ideas, each with a hook line and a 5-line sketch.</li>
+          <li>The agent reads your material and proposes 4 ideas, each with a hook line and a storyline: the message in one sentence, the tension, the strongest fact, the beats in order, and a structure the last post did not use.</li>
           <li>For each idea it answers what readers ask: what is interesting, why it is cool, what problem it solves, how AI is used, what makes you different, and why you are worth interviewing.</li>
-          <li>It recommends the best ones for the number of posts you asked for. You pick.</li>
+          <li>It ranks the ideas by the strength of their story: a real moment and a clear tension beat a description of a process. It recommends the best ones for the number of posts you asked for. You pick.</li>
         </ul>
         <div class="side"><b>Readers:</b> junior analysts and recruiters.</div>
       </div>
 
       <div class="step" id="s-drafts">
-        <div><h3>2 Drafts</h3><div class="who">Claude</div></div>
+        <div><h3>2 Drafts</h3><div class="who">Claude, then a fresh story-check agent</div></div>
         <ul>
           <li>Claude writes each post in full with the clear-writing skill and its profile of your voice.</li>
           <li>About 1,050 to 1,550 characters. The first two lines are the hook, readable before "see more".</li>
           <li>One real example per post. It ends with one question to the reader, then at most 3 hashtags.</li>
           <li>Only facts from the material. "Recently" instead of a time span nobody can prove.</li>
+          <li>A fresh agent checks each storyline and rewrites nothing: does the ending pay what the hook promised, is there one real moment, what is at stake. It reports the biggest problem and the top 3 issues, ranked. You decide which moves Claude makes.</li>
         </ul>
         <div class="side"><b>Skill:</b><br><span class="chip">clear-writing</span></div>
       </div>
@@ -200,12 +201,12 @@ code{font-size:14px;overflow-wrap:anywhere}
       </div>
 
       <div class="step" id="s-carousel">
-        <div><h3>6 Carousel</h3><div class="who">Claude</div></div>
+        <div><h3>6 Carousel</h3><div class="who">Claude, then a fresh check agent</div></div>
         <ul>
           <li>3 to 5 pages per post, built with the plugin's carousel skill in the Night Desk Coral style.</li>
           <li>Page 1: the hook as headline, a one-line subtitle, "swipe". Middle pages: one idea each. Last page: the lesson and the closing question.</li>
           <li>A diagram only where the content has a real fact or number.</li>
-          <li>Claude renders every page, checks that no text overflows, and shows you the PDFs in the chat.</li>
+          <li>Claude renders every page and checks that no text overflows. A fresh agent then compares the pages with the approved text: same order, every callback set up, labels and highlights right, no fact the text doesn't hold. Claude fixes what it finds and shows you the PDFs.</li>
         </ul>
         <div class="side"><b>Footer on every page:</b> your name and title, and the page count.</div>
       </div>
@@ -227,7 +228,7 @@ code{font-size:14px;overflow-wrap:anywhere}
 <section class="band tint" id="who">
   <div class="wrap">
     <h2>Who does what</h2>
-    <p>A writer agent finds the ideas; two editors improve the text, so no one judges their own writing.</p>
+    <p>A writer agent finds the ideas; check agents and two editors review the work, so no one judges their own writing.</p>
     <div class="scroll">
     <table class="stack">
       <thead><tr><th>Who</th><th>Steps</th><th>Job</th></tr></thead>
@@ -235,8 +236,10 @@ code{font-size:14px;overflow-wrap:anywhere}
         <tr><td>You</td><td>Start, and after every step</td><td>Give the material, pick ideas and versions, run the ChatGPT round, confirm facts</td></tr>
         <tr><td>Writer agent</td><td>1</td><td>Finds 4 ideas worth a post and recommends the best</td></tr>
         <tr><td>Claude</td><td>2, 4 to 7</td><td>Writes in your voice, prepares the prompt, checks facts, builds and stores</td></tr>
+        <tr><td>Story-check agent</td><td>2</td><td>Ranks what is wrong with each storyline, rewrites nothing</td></tr>
         <tr><td>Editor agent</td><td>3</td><td>Edits the drafts with your editor prompt and flags gaps</td></tr>
         <tr><td>ChatGPT</td><td>4</td><td>Second edit with the same prompt</td></tr>
+        <tr><td>Carousel-check agent</td><td>6</td><td>Compares the pages with the approved text</td></tr>
       </tbody>
     </table>
     </div>

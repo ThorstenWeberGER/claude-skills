@@ -12,7 +12,7 @@ Runs small app projects on a Jira-like board, with Claude doing the work. You pl
 
 [![linkedin-posts: from your work to a LinkedIn post](docs/linkedin-posts-banner.png)](linkedin-posts/README.md)
 
-Turns your work into LinkedIn posts with PDF carousels. Seven steps with a stop after each: ideas, drafts, an editor review, a ChatGPT round, a fact check, the carousel and the commit. **[Read more](linkedin-posts/README.md)**
+Turns your work into LinkedIn posts with PDF carousels. Seven steps with a stop after each: ideas with a storyline, drafts with a story check, an editor review, a ChatGPT round, a fact check, the carousel and the commit. **[Read more](linkedin-posts/README.md)**
 
 ## Install
 

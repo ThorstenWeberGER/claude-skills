@@ -1,6 +1,6 @@
 ---
 name: new-post
-description: Turn the author's work into LinkedIn posts with PDF carousels, in seven steps with a stop after each. Ideas, full drafts, an editor review, a ChatGPT round, a fact check, the carousel and the commit. Run it in the author's posts repo.
+description: Turn the author's work into LinkedIn posts with PDF carousels, in seven steps with a stop after each. Ideas with a storyline, full drafts with a story check, an editor review, a ChatGPT round, a fact check, the carousel and the commit. Run it in the author's posts repo.
 argument-hint: "[source material] [number of posts] [must include]"
 disable-model-invocation: true
 ---
@@ -32,15 +32,26 @@ interviewing.
 ## The seven steps
 
 1. **Ideas.** Start a fresh agent who is an expert newspaper writer and LinkedIn publisher. It reads the material and
-   proposes 4 ideas worth a post, each with a hook line and a 5-line sketch. Recommend the best ones for the number of
-   posts asked for.
+   proposes 4 ideas worth a post, each with a hook line and a storyline:
+   - the message in one sentence;
+   - the tension: what is surprising, or what goes wrong without it;
+   - the strongest fact, and a real moment if the material has one;
+   - the beats in order, as a 5-line sketch;
+   - a structure from the table in `voice.md` of the skill `linkedin-posts:clear-writing` that the last post did not use.
+
+   Rank the ideas by the strength of their story: a real moment and a clear tension beat a description of a process.
+   Recommend the best ones for the number of posts asked for.
 2. **Write the posts in full.** Load the skill `linkedin-posts:clear-writing` and follow it, with the author's
    voice in that skill's `voice.md`. Also:
    - About 1,050 to 1,550 characters. The first two lines are the hook, readable before "see more".
    - Only facts from the material. No invented numbers, dates or results. Say "recently", not a time span you cannot
      prove.
    - One real example per post. End with one question to the reader, then at most 3 hashtags.
-3. **Editor review.** Run section 4 of the clear-writing skill: a fresh editor agent gets the author's LinkedIn editor
+
+   Then run the story check, section 4 of the clear-writing skill: a fresh agent ranks what is wrong with each
+   storyline. Show its report next to the drafts and ask the author its questions. Make only the moves the author
+   approves.
+3. **Editor review.** Run section 5 of the clear-writing skill: a fresh editor agent gets the author's LinkedIn editor
    prompt (`linkedin-editor-prompt.md` in that skill's folder) with the drafts and the earlier posts in `posts/`. Show the author both versions. Pass on every inconsistency it flags and every question about missing
    moments; never add facts it suggests. The author picks the version to take on.
 4. **ChatGPT round.** Give the author the complete prompt for ChatGPT in one code block, ready to copy:
@@ -55,7 +66,9 @@ interviewing.
    moment, and ask the author about it. Change the text only where the author says so.
 6. **Carousel.** Build it from the text the author approved in step 5: 3 to 5 pages per post. Load the skill
    `linkedin-posts:carousel` and follow it: its style, a new entry in `POSTS` in `source/pages.py`, build and render.
-   Check for overflow, and show the PDFs in the chat.
+   Check for overflow. Then run the check against the text in the carousel skill: a fresh agent compares the pages
+   with the approved text. Fix what it finds; ask the author first if a fix changes what a page says. Then show the
+   PDFs in the chat.
 7. **Store.** Add the post texts to `posts/` (the version approved in step 5), the PDFs to `carousels/` and the page
    text to `source/pages.py`. Update the table in `README.md`. Add the new title pages and the new count to the
    banner (`source/hero.html`, see "Update the banner" in `README.md`). Commit and push to `main`. Also give the

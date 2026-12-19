@@ -20,20 +20,20 @@ One command runs seven steps. Claude stops after each and waits for your answer.
 
 ```mermaid
 flowchart LR
-    A["1 Ideas<br/>writer agent"] --> B["2 Drafts<br/>in your voice"]
+    A["1 Ideas<br/>with a storyline"] --> B["2 Drafts<br/>+ story check"]
     B --> C["3 Editor review<br/>editor agent"]
     C --> D["4 ChatGPT round<br/>you run it"]
     D --> E["5 Fact check<br/>claims vs. source"]
-    E --> F["6 Carousel<br/>PDF pages"]
+    E --> F["6 Carousel<br/>checked vs. text"]
     F --> G["7 Store<br/>commit and push"]
 ```
 
-- **Ideas:** a fresh agent, an expert newspaper writer, proposes 4 ideas with hooks and recommends the best.
-- **Drafts:** Claude writes each post with the skill `clear-writing` and the author's voice profile.
+- **Ideas:** a fresh agent, an expert newspaper writer, proposes 4 ideas, each with a hook and a storyline: message, tension, strongest fact, beats in order. It ranks them by the strength of their story and recommends the best.
+- **Drafts:** Claude writes each post with the skill `clear-writing` and the author's voice profile. Then a fresh agent runs a story check: it ranks what is wrong with each storyline and rewrites nothing. You decide which moves to make.
 - **Editor review:** a fresh agent edits the drafts with a LinkedIn editor prompt. You pick the version to take on.
 - **ChatGPT round:** Claude gives you the full prompt with the posts in it. You run it in ChatGPT and paste the result back.
 - **Fact check:** your returned text stays word for word. Claude lists every claim with its source and asks about anything new.
-- **Carousel:** 3 to 5 pages per post in the Night Desk Coral style, rendered to PDF and checked for overflow.
+- **Carousel:** 3 to 5 pages per post in the Night Desk Coral style, rendered to PDF and checked for overflow. A fresh agent compares the pages with the approved text: order, setups, labels, highlights and facts.
 - **Store:** texts, PDFs and page texts go into your repo, committed and pushed, plus a zip to download.
 
 A one-page explainer of the flow is in [`skills/new-post/explainer.html`](skills/new-post/explainer.html). Open it in a browser.
@@ -43,8 +43,8 @@ A one-page explainer of the flow is in [`skills/new-post/explainer.html`](skills
 | Part | What it does for you |
 |---|---|
 | Command `/linkedin-posts:new-post` | Runs the seven steps with a stop after each |
-| Skill `clear-writing` | Writing rules for readers outside the field, the author's LinkedIn voice, patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
-| Skill `carousel` | The Night Desk Coral design system and the builder: 1080 × 1350 px PDF pages from a pages file |
+| Skill `clear-writing` | Writing rules for readers outside the field, the author's LinkedIn voice, patterns that sound machine-made, a story check that ranks storyline problems, and an editor review with a LinkedIn editor prompt |
+| Skill `carousel` | The Night Desk Coral design system, the builder for 1080 × 1350 px PDF pages from a pages file, and a check of the pages against the post text |
 
 The voice profile in `skills/clear-writing/voice.md` is the author's. To write in your own voice, replace it.
 
@@ -68,6 +68,10 @@ Open the repo that holds your posts. It needs `source/pages.py` (the carousel pa
 For example: `/linkedin-posts:new-post the holdout feature in my eval tool, 2 posts, none`.
 
 The carousel builder needs Python 3 and Node with Playwright and Chromium. Fonts load from Google Fonts, so the build needs internet.
+
+## Credits
+
+The story check adapts ideas from two public skills: story-review in [haowjy/creative-writing-skills](https://github.com/haowjy/creative-writing-skills) (Apache-2.0) and story-analysis in [jwynia/agent-skills](https://github.com/jwynia/agent-skills) (MIT). The questions are rewritten for short posts.
 
 ## Licence
 
