@@ -4,6 +4,8 @@
 
 A Claude Code plugin that runs small app projects on a Jira-like board, with Claude doing the work.
 
+This repo is a plugin marketplace with two plugins: **get-it-done**, described on this page, and **linkedin-posts**, which turns your work into LinkedIn posts with carousels (see [Second plugin: linkedin-posts](#second-plugin-linkedin-posts)).
+
 You plan, review and discuss every ticket on a Claude Whiteboard. Claude writes the tickets, builds them, tests them and keeps the board current. You need no Jira and no other tool.
 
 ## Why I built it
@@ -24,11 +26,12 @@ get-it-done is free to use under the MIT licence.
 
 ## How Claude keeps the state
 
-Claude keeps the project's memory on the board, not in the chat. Three things make that work.
+Claude keeps the project's memory on the board, not in the chat. Four things make that work.
 
 - **A "State and decisions" page.** It says what is true today: the version, the branches, what runs where. It also lists the decisions not to reopen, each with who decided and when. Every new chat reads this page first.
 - **A page for each ticket.** It holds the ticket's status, its definition, the decisions made about it and a dated log of what happened.
-- **A handoff at the end of each chat.** When a phase changes, or you ask for another epic or a set of tickets, Claude asks to open a new chat. On yes it writes what the next chat should do into the State page, with a starter sentence. In Claude Code on the web it starts the new chat with that sentence itself. Elsewhere you paste the sentence into a new chat.
+- **An Epics page.** Each epic, a feature of several tickets, has its own page: why, goals, non-goals and the tickets that build it. Its folder is its status: Open, Closed or Won't do. A priority matrix on the Epics page sorts the open epics by business value and effort.
+- **A handoff at the end of each chat.** When a phase changes, when the chat has grown (five tickets Done, or the chat was summarised once), or when you ask for another epic or a set of tickets, Claude asks to open a new chat. On yes it writes what the next chat should do into the State page, with a starter sentence. In Claude Code on the web it starts the new chat with that sentence itself. Elsewhere you paste the sentence into a new chat.
 
 The code repository keeps a copy of the ticket status in a file. The board always wins if the two differ.
 
@@ -72,7 +75,7 @@ A one-page explainer of the whole flow is in `get-it-done/skills/get-it-done/exp
 
 ## Install
 
-You install the plugin once. After that, every new project uses it.
+You install a plugin once. After that, every new project uses it.
 
 ### On claude.ai
 
@@ -80,7 +83,7 @@ Use this for Claude Code sessions in the cloud.
 
 1. Open your plugin settings on claude.ai.
 2. Add the marketplace `ThorstenWeberGER/claude-skills`. Leave "Sync automatically" on.
-3. Add **Get it done**. It then shows "Added".
+3. Add **Get it done**, and **linkedin-posts** if you want it. Each then shows "Added".
 
 New cloud sessions load the plugin from your account.
 
@@ -94,6 +97,8 @@ Use this for Claude Code on your own machine.
    /plugin marketplace add ThorstenWeberGER/claude-skills
    /plugin install get-it-done@claude-skills
    ```
+
+   For linkedin-posts, also run `/plugin install linkedin-posts@claude-skills`.
 
 2. Restart Claude Code.
 
@@ -128,8 +133,7 @@ seven steps and stops after each: ideas, full drafts, an editor review, a ChatGP
 and the commit.
 
 It runs only inside a repo laid out like the author's `linked-in-posts` repo: a carousel builder in `source/build.py`, a
-design system and a `clear-writing` skill with an editor prompt. Install it like get-it-done, with
-`linkedin-posts@claude-skills`.
+design system and a `clear-writing` skill with an editor prompt. To install it, see [Install](#install).
 
 ## Banner
 
