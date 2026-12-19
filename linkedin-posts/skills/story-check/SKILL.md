@@ -42,8 +42,19 @@ The agent's report is a draft. Claude checks it before the author sees it.
   - **Moves that need no new fact:** cut, move, reframe, or a bridge line built from facts in the post. Claude writes
     the new wording and marks each new sentence as Claude's, for the author to approve.
   - **Questions for the author:** a missing moment, result or number. Never fill one in.
+- **Look first, then ask.** Before a question goes to the author, search the project's own docs, notes and repo for
+  the answer. Offer what you find as options, each with its source, and let the author pick. Ask open only what no
+  source answers. Example: the hook asks "what changed?", and the evaluation notes list each change and its effect.
+- **Check every claim against its source.** Each number and claim in the post text needs a source: the post file's
+  source facts, the project files or the author. A claim the sources don't back is a question for the author, even
+  when the story check found nothing. Example: the text says "some questions stay hidden", and the files show 0 of
+  32 marked.
+- **Flag internal figures.** A number from the company's own data, such as orders or revenue, goes in only if the
+  author picks it knowing it is internal. Rounded rates are safer than raw counts.
 - **Record the author's answers** in the post file's "Editor notes", with the date. A "no, that never happened" is an
-  answer too: the post stays without it, and later checks don't ask again.
+  answer too: the post stays without it, and later checks don't ask again. Write "the author", never a pronoun. If
+  the post file holds only the text, put the notes in a file next to it: `<post file name>-notes.md`, section
+  "Editor notes".
 - **An opinion of the author** goes in only as theirs ("I think …"), with the author named as its source in the
   post file.
 - **Two checks can disagree,** for example on which word carries the highlight. Keep the earlier choice and tell the

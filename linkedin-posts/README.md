@@ -56,7 +56,7 @@ The voice profile in `skills/clear-writing/voice.md` is the author's. To write i
 /linkedin-posts:review-posts [which posts: A-G, file names, or all]
 ```
 
-Claude runs the story check and the carousel check, verifies every finding against your files, and reports per post: the main problem, the moves that need no new fact, and its questions for you. After your answer it changes the texts, renders the carousels, checks them again and commits. A post already on LinkedIn doesn't change by itself: Claude gives you the new text to edit it there.
+Claude runs the story check and the carousel check, verifies every finding against your files, and reports per post: the main problem, the moves that need no new fact, and its questions for you. It looks up what your project files already answer, so you mostly pick a fact rather than search for one, and it asks one question at a time. After each answer it changes the text. Then it keeps your voice profile's quotes in step, renders the carousels, checks them again and commits. A post already on LinkedIn doesn't change by itself: Claude gives you the new text to edit it there.
 
 ## Install
 
