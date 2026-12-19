@@ -219,6 +219,7 @@ code{font-size:14px;overflow-wrap:anywhere}
           <li>The approved texts go to the posts folder, the PDFs to the carousels folder, the page texts to the pages file.</li>
           <li>Claude updates the table of posts and the banner with the new title pages and count.</li>
           <li>It commits and pushes, and gives you a zip with each post text and its PDF.</li>
+          <li>Then the schedule skill gives the new posts their dates, and each file gets its date in front of its name, for example <code>20270105_post-a-quality-control.md</code>.</li>
         </ul>
         <div class="side"><b>Out:</b> a post ready to paste, and its PDF to add as a document.</div>
       </div>
@@ -282,6 +283,7 @@ code{font-size:14px;overflow-wrap:anywhere}
       <li><b>source/pages.py</b> holds the carousel page texts, your name and title for the footer.</li>
       <li><b>posts/</b> holds your earlier posts, which the editor reads.</li>
       <li><b>carousels/</b> receives the PDFs.</li>
+      <li><b>SCHEDULE.md</b> holds the posting order and dates, written by <code>/linkedin-posts:schedule-posts</code>. It sets the order from what the posts say about each other and asks you once for the cadence.</li>
       <li><b>Posts you already have:</b> <code>/linkedin-posts:review-posts</code> reviews them, see <a href="#review">Review posts you already have</a>.</li>
     </ul>
   </div>
@@ -290,7 +292,7 @@ code{font-size:14px;overflow-wrap:anywhere}
 
 <footer class="band">
   <div class="wrap">
-    <p>Written from the skills new-post and review-posts in the plugin linkedin-posts, version 0.4.1, as of 19 December 2026. The skills win where this page and they differ.</p>
+    <p>Written from the skills new-post, review-posts and schedule-posts in the plugin linkedin-posts, version 0.5.0, as of 19 December 2026. The skills win where this page and they differ.</p>
     <nav class="links"><a href="#steps">Steps</a><a href="#who">Who does what</a><a href="#review">Review posts</a><a href="#setup">What you need</a></nav>
   </div>
 </footer>

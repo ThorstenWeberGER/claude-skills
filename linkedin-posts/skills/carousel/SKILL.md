@@ -44,6 +44,9 @@ After the overflow check, start a fresh agent with no tools. Give it the approve
 
 > Compare the carousel pages with the post text. Report each problem with the page number and a fix. (1) Order: do the pages follow the order of the text? Name every difference. (2) Setup: does every callback on a page, for example a word the closing question picks up, have its setup on an earlier page, for someone who only swipes? (3) Labels: does each top-right label make sense on its own ("LESSON 1" needs a lesson 2)? Does any page pointer in the text point to the right page? (4) Highlights: is lime on the headline's message, and coral on at most two supporting words that matter, not on a side number? (5) Facts: is every number, quote and claim on a page in the post text? (6) Qualifiers: does a page drop a word that limits a claim, such as "I see", "some" or "I think"? Report "none found" for a check that passes. Most important problem first, at most about 150 words per post.
 
+The first item of each entry in `POSTS` is the file name of its PDF. Keep it the same as the post file's name, date
+prefix included (`linkedin-posts:schedule-posts` sets it).
+
 Fix what it finds, render again and run the check once more: a second round finds what the first fixes reveal. Send
 round two to the same agent, with the fixes you made and the points you kept on purpose, so it reports only what is
 new. Stop after two rounds. If a fix changes what a page says, ask the author first. If two rounds disagree, keep the earlier

@@ -36,7 +36,7 @@ flowchart LR
 - **Carousel:** 3 to 5 pages per post in the Night Desk Coral style, rendered to PDF and checked for overflow. A fresh agent compares the pages with the approved text: order, setups, labels, highlights and facts.
 - **Store:** texts, PDFs and page texts go into your repo, committed and pushed, plus a zip to download.
 
-A one-page explainer of both commands, new-post and review-posts, is in [`explainer.html`](explainer.html). Open it in a browser.
+A one-page explainer of new-post, review-posts and schedule-posts is in [`explainer.html`](explainer.html). Open it in a browser.
 
 ## What you get
 
@@ -44,6 +44,7 @@ A one-page explainer of both commands, new-post and review-posts, is in [`explai
 |---|---|
 | Command `/linkedin-posts:new-post` | Runs the seven steps with a stop after each |
 | Command `/linkedin-posts:review-posts` | Reviews posts and carousels you already have: story check, carousel check, your decision, then the changes, a new render and a commit |
+| Skill `schedule-posts` | Sets the order of your posts from what they say about each other, asks for the cadence, writes `SCHEDULE.md` and names each post, notes file and carousel after its date (`20270105_...`) |
 | Skill `story-check` | A fresh agent ranks what is wrong with each storyline and rewrites nothing; Claude verifies the findings and splits them into moves and questions for you. With an editorial method and analysis checks adapted from two public skills |
 | Skill `clear-writing` | Writing rules for readers outside the field, the author's LinkedIn voice, patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
 | Skill `carousel` | The Night Desk Coral design system, the builder for 1080 × 1350 px PDF pages from a pages file, and a check of the pages against the post text |
@@ -57,6 +58,14 @@ The voice profile in `skills/clear-writing/voice.md` is the author's. To write i
 ```
 
 Claude runs the story check and the carousel check, verifies every finding against your files, and reports per post: the main problem, the moves that need no new fact, and its questions for you. It looks up what your project files already answer, so you mostly pick a fact rather than search for one, and it asks one question at a time. After each answer it changes the text. Then it keeps your voice profile's quotes in step, renders the carousels, checks them again and commits. A post already on LinkedIn doesn't change by itself: Claude gives you the new text to edit it there.
+
+## Plan when posts go live
+
+```
+/linkedin-posts:schedule-posts [which posts]
+```
+
+Claude sets the order from what the posts say about each other, for example "the board from my last post". It asks you once for the cadence and writes `SCHEDULE.md` with the dates, the document titles, the first comments and a log. Each post, its notes and its carousel get the date in front of their name, for example `20270105_post-a-quality-control.md`, so the folder sorts in posting order. New posts from `/linkedin-posts:new-post` run through it at the end. When a date moves, Claude renames the files with it.
 
 ## Install
 

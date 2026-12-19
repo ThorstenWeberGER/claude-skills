@@ -15,8 +15,10 @@ For people, this flow is on one page: [`explainer.html`](../../explainer.html) i
 
 - **Check the repo.** It needs `posts/`, `source/pages.py` and `carousels/`. If one is missing, ask the author to
   open the posts repo.
-- **Pick the posts:** $ARGUMENTS. "all" means every post in `posts/`. Where a post has an older and a newer file,
-  for example `post-a-...md` and `post-a-...-v2.md`, take the newest.
+- **Pick the posts:** $ARGUMENTS. "all" means every post in `posts/`. Where a post has several files, take the
+  newest: a file with a date prefix (`20270105_post-a-....md`, see `linkedin-posts:schedule-posts`), else the
+  `-v2` file. A file without a date next to a dated one is an older draft. A post with a date in the past may be
+  live already: check the log in `SCHEDULE.md`.
 
 ## The steps
 
