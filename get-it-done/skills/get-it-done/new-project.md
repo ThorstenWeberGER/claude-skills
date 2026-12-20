@@ -66,7 +66,7 @@ the answer is "none", delete its line. Every `templates/` path below is in the s
 ## 6. The brief
 
 - **Write it with the owner,** in rounds as in planning.md "Asking in rounds", with the parts of "A new product": the problem and who has it,
-  why now, one measure of success, what is out, the riskiest unknown, the first usable slice, and "Later" with one
+  why now, one measure of success (the finish line, planning.md "A finish line per phase"), what is out, the riskiest unknown, the first usable slice, and "Later" with one
   line per later epic.
 - **Put it in two places:** `docs/brief.md` and the board's `Brief` page.
 - **The owner gives the go on the brief.** No epic is framed before it.

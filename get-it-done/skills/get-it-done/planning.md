@@ -20,7 +20,8 @@ several tickets) with an epic page, and a single ticket goes straight onto the b
 - **Set it up with [`new-project.md`](new-project.md).** Run as `/get-it-done:new-project`, it turns this plugin on for the repo,
   writes the repo's `CLAUDE.md` from `templates/` (board upkeep, version, tests, gate, agents), `VERSION` at 0.1,
   `CHANGELOG.md` and a version test, and builds the board and the brief.
-- **A one-page brief comes first.** The problem and who has it, why now, one measure of success, what is out, the
+- **A one-page brief comes first.** The problem and who has it, why now, one measure of success (the finish line, as in
+  "A finish line per phase"), what is out, the
   riskiest unknown and the first usable slice. Claude writes it with the owner, as in "Asking in rounds". It is the
   board's `Brief` page and `docs/brief.md` in the repo. The owner gives the go on the brief.
 - **A test ticket first if an unknown could kill the product.** It is time-boxed, and its output is a finding in the
@@ -29,6 +30,25 @@ several tickets) with an epic page, and a single ticket goes straight onto the b
   further out go stale.
 - **The first usable slice is drawn before it is cut.** A screen map and wireframes of its screens, as in step 1
   below, so the owner sees what the product does before any code exists.
+
+### A finish line per phase
+
+- **Each phase gets one finish line:** one sentence that says what must be true, and by when, for the phase to have
+  done its job. It is the brief's measure of success and the phase's stop rule. An epic's `Done when` is narrower.
+- **It meets four criteria.**
+  1. A result, not a feature: "I send good applications faster", not "the app drafts letters".
+  2. Checked with yes or no: a number and a date. A date can count from an event, such as "8 weeks after the first
+     draft", when the start is not known yet.
+  3. Within the product's reach. What the product cannot control, such as a hiring decision, is tracked, not targeted.
+  4. It says when to stop building.
+- **Claude drafts it, the owner decides.** Claude explains the four criteria with one weak and one good example,
+  then proposes one sentence that meets all four, with one line of reason for each number. It asks it as one question
+  that "yes" accepts. When the owner's wording misses a criterion, Claude names the criterion and offers a fix.
+- **On its date:** met means building stops and the product only runs; missed means fixing what exists, not adding
+  features. The next phase gets its own brief and finish line.
+- **Example.** Weak: "The app finds jobs and drafts my letters" (a feature, no number, no date). Good: "Within 8 weeks
+  of my first app draft, I have sent 10 applications built from app drafts, and at least 6 needed only light or no
+  edits."
 
 ### Asking in rounds
 
