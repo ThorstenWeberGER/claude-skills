@@ -9,6 +9,9 @@ Rules for all work in this repo. The owner decides scope, the go on new work and
 - **`get-it-done`** for planning, the board and delivery: tickets, agents, tests, versions.
 - **`get-it-done:karpathy-guidelines`** before you write, review or refactor code.
 - {{REPLY_SKILL: the owner's reply-style skill, for example "`plain-replies` for every reply". Delete this line if none.}}
+- **Ask the owner in rounds:** at most 5 questions, only ones answerable now, each with a recommendation "yes"
+  accepts. No epic before the go on the brief.
+- {{COACH_SKILL: the skill that coaches the owner step by step, as "`how-to` only coaches owner cards, never a ticket Claude Code builds." Delete this line if none.}}
 
 ## Hard rules
 

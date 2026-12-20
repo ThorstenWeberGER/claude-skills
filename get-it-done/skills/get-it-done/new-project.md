@@ -18,6 +18,7 @@ the answer is "none", delete its line. Every `templates/` path below is in the s
 | The branch work goes to | `{{BRANCH}}` |
 | Hard rules: systems only the owner touches and where, data never shown, who approves a deploy, files never committed | `{{HARD_RULES}}` |
 | The owner's reply-style skill, if any | `{{REPLY_SKILL}}` |
+| A skill that coaches the owner step by step, if any | `{{COACH_SKILL}}` |
 
 ## 2. The repo
 
