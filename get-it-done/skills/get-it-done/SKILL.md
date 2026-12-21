@@ -27,7 +27,7 @@ This file holds the rules for every session. Read the other files at the step th
 | File | Sections | Read it when |
 |---|---|---|
 | this file | Moving a ticket, Starting a ticket, Sorting fixes by risk, When a ticket is blocked, State and decisions, Chats and handoffs, Writing rules for the board, Where the board is | Always |
-| [board.md](board.md) | Page structure, Creating a new board, The kanban page, A ticket page, Adding a ticket, Discussion on a ticket, Owner cards | You create a board, add a ticket or an owner card, or place a card |
+| [board.md](board.md) | Page structure, Creating a new board, The kanban page, A ticket page, Adding a ticket, Discussion on a ticket, Owner cards | You create a board, add or edit a ticket page or an owner card, or place a card |
 | [planning.md](planning.md) | Planning new work: A new product, A finish line per phase, Asking in rounds, A new epic in four steps, Wireframes and mocks, Skills by step, Epics on the board | You plan a product, an epic or a ticket with open decisions |
 | [delivery.md](delivery.md) | Agents, Review agent duties, Running the agents, Tests and versions | You brief a builder, a builder check or a review agent, run tests, or set a version |
 | [new-project.md](new-project.md) | The setup of a new repo | The owner starts a new product |

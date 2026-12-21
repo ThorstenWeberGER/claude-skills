@@ -61,12 +61,13 @@ The six folder lines:
 | Element | Position | Settings |
 |---|---|---|
 | `Back to [@Tickets](<artifact url>#page-<tickets id>)` | (0, 0) | `size: "body"` |
-| Title `Ticket <n> spec: <title>` | (0, 48) | `size: "large"`, `wrap: 420` |
+| Title `**Ticket <n> spec: <title>**` | (0, 48) | `size: "body"`, bold, `wrap: 420` |
 | Table: Status, Needs, Decided or Open question | (0, 130) | two columns, `cols: {c1: {at: 1, w: 130}, c2: {at: 2, w: 290}}` |
 | Spec text | (0, 280) | `size: "body"`, `wrap: 420` |
 | `Comments` | (520, 130) | `size: "large"` |
 | Comment log text | (520, 180) | `size: "body"`, `wrap: 420` |
 
+- **The title stays small and short.** Never `size: "large"` for a ticket title: a long title runs into the table below. It may use at most two lines; shorten it if it needs more. The page sizes: page titles (Backlog, Doing, Review, Done) `title`, the ticket title `body` bold, the `Comments` heading `large`, spec and comments `body` with `wrap: 420`.
 - **The spec text has five parts.** `**Why**`, `**Decided**`, `**Build**`, `**Done when**`, `**Review focus**`. Short sentences, business words. What each part must hold, the check before the go, a skeleton and an example: [`templates/ticket.md`](templates/ticket.md).
 - **Review focus: what the Done-when lines do not name.** 3 to 5 states or inputs the ticket touches that no `Done when` line mentions, most likely first, each with what a user would expect. For example "while a round still runs: the setup waits" or "a change of the view file alone: the texts of a change". Each line gets a test in the build. "None found" means you checked.
 - **The comment log is one text element.** Each entry is a paragraph: `17 Dec 2026, Review agent: <finding>`. New entries go at the end.
