@@ -34,6 +34,7 @@ Derived from the author's own final versions of posts A to D (December 2026). Th
 | H, clear-writing | Personal problem, solution and safeguards | Personal admission | None | Personal question |
 | I, voice profile | Experiment and discovery | Two-beat hook | Bullets: three habits | Reflective question |
 | J, AI in the margin | Everyday comparison, own tool and a small test | Imagined scene with dialogue | None | Practical question |
+| K, untested rule | Own mistake, disproof and correction | Confession | None | Personal question |
 
 The two-benefits block is used once, in post D. Don't use it again soon.
 
