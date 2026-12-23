@@ -73,7 +73,8 @@ interviewing.
    with the approved text. Fix what it finds, render and run the check once more; at most two rounds. Ask the author
    first if a fix changes what a page says. Then show the PDFs in the chat.
 7. **Store.** Add the post texts to `posts/` (the version approved in step 5), the PDFs to `carousels/` and the page
-   text to `source/pages.py`. Update the table in `README.md`. Add the new title pages and the new count to the
+   text to `source/pages.py`. Leave the posts out of `README.md`: `SCHEDULE.md` is the only
+   list of posts. Add the new title pages and the new count to the
    banner (`source/hero.html`, see "Update the banner" in `README.md`). Commit and push to `main`. Also give the
    author a zip with each post text and its PDF. Then load `linkedin-posts:schedule-posts`: it gives the new posts
    their dates and their date-prefixed file names.

@@ -65,7 +65,7 @@ Claude runs the story check and the carousel check, verifies every finding again
 /linkedin-posts:schedule-posts [which posts]
 ```
 
-Claude sets the order from what the posts say about each other, for example "the board from my last post". It asks you once for the cadence and writes `SCHEDULE.md` with the dates, the document titles, the first comments and a log. Each post, its notes and its carousel get the date in front of their name, for example `20270105_post-a-quality-control.md`, so the folder sorts in posting order. New posts from `/linkedin-posts:new-post` run through it at the end. If you want, it sets a reminder for each posting day: a push notification at the time you choose, with the file to copy, the PDF, the first comment and the next post. When a date moves, Claude renames the files and moves the reminders with it.
+Claude sets the order from what the posts say about each other, for example "the board from my last post". It asks you once for the cadence and writes `SCHEDULE.md` with the dates, a Sent box per post, the document titles, the first comments and a log. Each post, its notes and its carousel get the date in front of their name, for example `20270105_post-a-quality-control.md`, so the folder sorts in posting order. New posts from `/linkedin-posts:new-post` run through it at the end. If you want, it sets a reminder for each posting day: a push notification at the time you choose, with the file to copy, the PDF, the first comment and the next post. When a date moves, Claude renames the files and moves the reminders with it.
 
 ## Install
 

@@ -28,7 +28,7 @@ The posts decide most of the order themselves. Read every post text that gets a 
 - **A post that introduces the author, the team or the tool** goes before the posts that build on it.
 - **A post already live** keeps its date.
 
-Give each rule with the quote that sets it. Where nothing fixes the order, keep the order the README table lists.
+Give each rule with the quote that sets it. Where nothing fixes the order, keep the order of `SCHEDULE.md`, then the order the posts were written in.
 
 ## 2. Ask for the cadence
 
@@ -46,16 +46,18 @@ gives one. If the author already named a cadence, skip the question.
 In the repo root. Keep the rows of posts already live.
 
 - **One line on top:** the cadence, the first and the last date.
-- **The table:** #, date with weekday, post (letter and short title), text file, carousel file with its document
+- **The table:** Sent (☐ until the post is live, then ☑), #, date with weekday, post (letter and short title), text file, carousel file with its document
   title (the title in `source/pages.py`, `POSTS`), and the first comment. The first comment comes from the post
   file, for example "Put the link to the repo … in the first comment"; otherwise "none".
+- **What the boxes mean:** one line under the table: ☐ not posted yet, ☑ live on LinkedIn.
 - **Why this order:** one bullet per rule from step 1.
 - **If a date slips:** move every later post by the same number of slots and keep the order.
 - **On the day:** copy the text (from the post file's "Post text" part where it has one), add the PDF as a document
-  with its title, post the first comment, tick the post's "Check before posting" list first.
+  with its title, post the first comment, tick the post's "Check before posting" list first, and change ☐ to ☑ once it is live.
 - **A log:** one row per post with "Posted on" and "Link", empty until it goes live.
 
-Link `SCHEDULE.md` from the README's "How to post" section.
+Link `SCHEDULE.md` from the README's "How to post" section. It is the only list of posts: the README holds no post table,
+no dates and no count, because they go out of date.
 
 ## 4. Name the files
 
@@ -93,8 +95,8 @@ One reminder per scheduled post, on its posting day, so the author knows what to
   "LinkedIn post A · Tue 5 Jan", so the author finds it in the list.
 - **The prompt holds the whole reminder,** because the fresh session knows nothing else. It starts with "Do not run
   tools. Reply with only this reminder." Then: the post and its date, the text file to copy, the PDF and its
-  document title, the first comment or "none", the open "Check before posting" items, "log the link in
-  SCHEDULE.md", and the next post with its date.
+  document title, the first comment or "none", the open "Check before posting" items, "tick the box and log the
+  link in SCHEDULE.md", and the next post with its date.
 - **Write one line into SCHEDULE.md** under the table: how many reminders, the time and zone, the name pattern, and
   "if a date moves, ask Claude to move the reminder too".
 - **No scheduling tool in this session** (for example Claude Code on a laptop without the cloud tools): say so,
@@ -112,7 +114,7 @@ items of the scheduled posts.
   `rename.py` with the new dates and update `SCHEDULE.md`. Move each shifted reminder to its new day and rename it
   (find it by name in the list of scheduled tasks). Also fix the "next post" line in the reminder before each moved
   post.
-- **A post goes live:** write the date and the link into the log. If it went live on another day than planned,
+- **A post goes live:** change its ☐ to ☑ in the table and write the date and the link into the log. If it went live on another day than planned,
   correct the date in the table and in the file names with `rename.py`. If it went live before its reminder fired,
   delete that reminder.
 - **New posts later:** they get the next free slots after the last scheduled post, unless a rule from step 1 puts
