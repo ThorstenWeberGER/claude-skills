@@ -16,6 +16,11 @@
       "name": "linkedin-posts",
       "source": "./linkedin-posts",
       "description": "Turn your work into LinkedIn posts with PDF carousels, with an editor review and a ChatGPT round."
+    },
+    {
+      "name": "improve-skill-in-rounds",
+      "source": "./improve-skill-in-rounds",
+      "description": "Improve an existing Claude skill with tests instead of opinion, in measured rounds."
     }
   ]
 }
