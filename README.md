@@ -18,7 +18,7 @@ Turns your work into LinkedIn posts with PDF carousels. Seven steps with a stop 
 
 [![improve-skill-in-rounds: better skills, tested, not guessed](docs/improve-skill-in-rounds-banner.png)](improve-skill-in-rounds/README.md)
 
-Improves an existing Claude skill with tests instead of opinion. Claude tests it on realistic requests, has the results graded blind, changes at most three things and repeats until the goal is reached. **[Read more](improve-skill-in-rounds/README.md)**
+Improves an existing Claude skill with tests instead of opinion. Claude tests it on realistic requests, has a separate agent grade the results, fixes the cause of each failure and repeats until the goal is reached. **[Read more](improve-skill-in-rounds/README.md)**
 
 ## Install
 
