@@ -14,6 +14,12 @@ Runs small app projects on a Jira-like board, with Claude doing the work. You pl
 
 Turns your work into LinkedIn posts with PDF carousels. Seven steps with a stop after each: ideas with a storyline, drafts with a story check, an editor review, a ChatGPT round, a fact check, the carousel and the commit. A second command reviews posts you already have, a third plans when they go live and names the files after the date. **[Read more](linkedin-posts/README.md)**
 
+## improve-skill-in-rounds
+
+[![improve-skill-in-rounds: better skills, tested, not guessed](docs/improve-skill-in-rounds-banner.png)](improve-skill-in-rounds/README.md)
+
+Improves an existing Claude skill with tests instead of opinion. Claude tests it on realistic requests, has the results graded blind, changes at most three things and repeats until the goal is reached. **[Read more](improve-skill-in-rounds/README.md)**
+
 ## Install
 
 Add this repo as a marketplace once, then install the plugins you want.
@@ -24,7 +30,7 @@ Use this for Claude Code sessions in the cloud.
 
 1. Open your plugin settings on claude.ai.
 2. Add the marketplace `ThorstenWeberGER/claude-skills`. Leave "Sync automatically" on.
-3. Add **Get it done**, **linkedin-posts** or both. Each then shows "Added".
+3. Add the plugins you want: **Get it done**, **linkedin-posts**, **improve-skill-in-rounds**. Each then shows "Added".
 
 New cloud sessions load the plugins from your account.
 
@@ -36,6 +42,7 @@ Use this for Claude Code on your own machine.
 /plugin marketplace add ThorstenWeberGER/claude-skills
 /plugin install get-it-done@claude-skills
 /plugin install linkedin-posts@claude-skills
+/plugin install improve-skill-in-rounds@claude-skills
 ```
 
 Then restart Claude Code. To update later, run `/plugin marketplace update claude-skills`, then `/plugin update <plugin>@claude-skills`.

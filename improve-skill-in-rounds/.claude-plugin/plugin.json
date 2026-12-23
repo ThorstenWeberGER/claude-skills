@@ -1,0 +1,16 @@
+{
+  "name": "improve-skill-in-rounds",
+  "version": "0.1.0",
+  "description": "Improve an existing Claude skill with tests instead of opinion: realistic requests, simulated users, blind graders and at most three changes per round, until the goal is reached.",
+  "author": {
+    "name": "ThorstenWeberGER"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ThorstenWeberGER/claude-skills",
+  "keywords": [
+    "skills",
+    "evaluation",
+    "testing",
+    "agents"
+  ]
+}

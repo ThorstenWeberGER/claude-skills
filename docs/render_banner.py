@@ -1,6 +1,6 @@
 """Render the plugin banners: docs/<plugin>-banner.html to docs/<plugin>-banner.png.
 
-Run from the repo root or docs/, for both banners or one:
+Run from the repo root or docs/, for all banners or one:
 
     python docs/render_banner.py
     python docs/render_banner.py linkedin-posts
@@ -20,7 +20,7 @@ DOCS = Path(__file__).parent
 WIDTH, HEIGHT, SCALE = 1200, 420, 2
 
 
-PLUGINS = ["get-it-done", "linkedin-posts"]
+PLUGINS = ["get-it-done", "linkedin-posts", "improve-skill-in-rounds"]
 
 
 def main() -> None:
