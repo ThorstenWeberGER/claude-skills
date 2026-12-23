@@ -35,6 +35,7 @@ Derived from the author's own final versions of posts A to D (December 2026). Th
 | I, voice profile | Experiment and discovery | Two-beat hook | Bullets: three habits | Reflective question |
 | J, AI in the margin | Everyday comparison, own tool and a small test | Imagined scene with dialogue | None | Practical question |
 | K, untested rule | Own mistake, disproof and correction | Confession | None | Personal question |
+| L, one word 38 times | Two real rules compared, then a test | Surprising count | None | Reflective question |
 
 The two-benefits block is used once, in post D. Don't use it again soon.
 
