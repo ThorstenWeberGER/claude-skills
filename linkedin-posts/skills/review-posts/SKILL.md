@@ -36,6 +36,8 @@ For people, this flow is on one page: [`explainer.html`](../../explainer.html) i
    - **Then ask one question at a time,** post by post. Each question names the moves you will make anyway, then
      gives up to three options, the recommended one first, with the facts you found and their source. The question
      itself is the last line. Make the change after each answer, before the next question.
+   - **A draft that has not been through ChatGPT yet** goes through steps 4 and 5 of `linkedin-posts:new-post` after these
+     answers: post and carousel design brief in one prompt. Then go on with step 6 here.
 5. **Change the texts.** Make only the moves the author approved. Mark each new sentence as Claude's and show it.
    Write the author's answers into the post file's "Editor notes", with the date. Keep each post at about 1,050 to
    1,550 characters.

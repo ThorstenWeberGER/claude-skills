@@ -1,6 +1,6 @@
 ---
 name: new-post
-description: Turn the author's work into LinkedIn posts with PDF carousels, in seven steps with a stop after each. Ideas with a storyline, full drafts with a story check, an editor review, a ChatGPT round, a fact check, the carousel and the commit. Run it in the author's posts repo.
+description: Turn the author's work into LinkedIn posts with PDF carousels, in seven steps with a stop after each. Ideas with a storyline, full drafts with a story check, an editor review, a ChatGPT round for the post and the carousel design brief, a fact check, the carousel and the commit. Run it in the author's posts repo.
 argument-hint: "[source material] [number of posts] [must include]"
 disable-model-invocation: true
 ---
@@ -56,21 +56,29 @@ interviewing.
 3. **Editor review.** Run section 5 of the clear-writing skill: a fresh editor agent gets the author's LinkedIn editor
    prompt (`linkedin-editor-prompt.md` in that skill's folder) with the drafts and the earlier posts in `posts/`. Show the author both versions. Pass on every inconsistency it flags and every question about missing
    moments; never add facts it suggests. The author picks the version to take on.
-4. **ChatGPT round.** Give the author the complete prompt for ChatGPT in one code block, ready to copy:
+4. **ChatGPT round, post and carousel together.** First write a design brief for each post's carousel, 3 to 5 pages, as
+   `design-brief.md` in the folder of the skill `linkedin-posts:carousel` says. It holds the final wording of every page
+   and the decisions the author has made. Then give the author the complete prompt for ChatGPT in one code block, ready
+   to copy:
    - Take the editor prompt file (in the skill `linkedin-posts:clear-writing`) from the line "Act as an experienced LinkedIn editor." to the end.
    - Replace `[PASTE POSTS HERE]` with the posts the author picked in step 3, each with its title.
-   - Change nothing else in the prompt.
+   - Right after the posts, add the review prompt from section 2 of `design-brief.md`, with the design briefs in place of
+     `[PASTE DESIGN BRIEFS HERE]`.
+   - Change nothing else in the two prompts. Fence the block with four backticks.
 
-   Then say: "Paste this into ChatGPT, then paste its improved posts back here." Wait until the author pastes them
-   back.
-5. **Check the facts.** Keep the returned text word for word. List every claim and number in it with where it comes
+   Then say: "Paste this into ChatGPT, then paste its final posts and its final design briefs back here." Wait until the
+   author pastes them back. If only the post comes back, ask once for the design brief.
+5. **Check the facts,** in the post and in the design brief. Keep the returned text word for word. List every claim and number in it with where it comes
    from in the material. Mark anything that is not in the material, for example a new number, result or personal
    moment, and ask the author about it. Change the text only where the author says so. An opinion of the author
    stays only as theirs ("I think …"), with the author as its source in the post file.
-6. **Carousel.** Build it from the text the author approved in step 5: 3 to 5 pages per post. Load the skill
+   Then compare the brief with the returned post: they do not contradict each other, a fact that stands only
+   on a page has its source, and every decision still stands. Show the
+   author each difference. The author approves the post and the brief together.
+6. **Carousel.** Build it from the design brief the author approved in step 5, word for word. Load the skill
    `linkedin-posts:carousel` and follow it: its style, a new entry in `POSTS` in `source/pages.py`, build and render.
    Check for overflow. Then run the check against the text in the carousel skill: a fresh agent compares the pages
-   with the approved text. Fix what it finds, render and run the check once more; at most two rounds. Ask the author
+   with the approved post and brief. Fix what it finds, render and run the check once more; at most two rounds. Ask the author
    first if a fix changes what a page says. Then show the PDFs in the chat.
 7. **Store.** Add the post texts to `posts/` (the version approved in step 5), the PDFs to `carousels/` and the page
    text to `source/pages.py`. Leave the posts out of `README.md`: `SCHEDULE.md` is the only

@@ -19,6 +19,12 @@ terminal symbols before row labels, the diagrams and the rules. In short:
 - One or two coral highlights per page, never lime in the content.
 - A flow, bar or kanban diagram only where the content has a real fact or number.
 
+## The design brief
+
+Before a new carousel is built, its wording is settled in a design brief that ChatGPT reviews together with the post. The
+format, the review prompt and what to do with the answer are in [`design-brief.md`](design-brief.md). Build the pages from
+the approved brief word for word.
+
 ## The pages file
 
 `source/pages.py` in the posts repo defines:
