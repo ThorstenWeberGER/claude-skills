@@ -28,12 +28,12 @@ flowchart LR
     F --> G["7 Store<br/>commit and push"]
 ```
 
-- **Ideas:** a fresh agent, an expert newspaper writer, proposes 4 ideas, each with a hook and a storyline: message, tension, strongest fact, beats in order. It ranks them by the strength of their story and recommends the best.
-- **Drafts:** Claude writes each post with the skill `clear-writing` and the author's voice profile. Then a fresh agent runs a story check: it ranks what is wrong with each storyline and rewrites nothing. You decide which moves to make.
+- **Ideas:** a fresh agent, an expert newspaper writer, proposes 4 ideas, each with a hook and a storyline: message, problem, benefit, tension, strongest fact, beats in order. It ranks them by the strength of their story and recommends the best.
+- **Drafts:** Claude lists the problem, the benefit and the key message of every point, and you see that table above the draft. Then it writes each post with the skill `clear-writing` and the author's voice profile. Then a fresh agent runs a story check: it ranks what is wrong with each storyline and rewrites nothing. You decide which moves to make.
 - **Editor review:** a fresh agent edits the drafts with a LinkedIn editor prompt. You pick the version to take on.
 - **ChatGPT round:** Claude writes a design brief for each carousel, with the final wording of every page and the decisions you made. It gives you one prompt with the posts and the briefs. ChatGPT reviews both, and you paste both back.
 - **Fact check:** your returned post and design brief stay word for word. Claude lists every claim with its source, asks about anything new and checks that post and brief do not contradict each other.
-- **Carousel:** 3 to 5 pages per post in the Night Desk Coral style, built from the approved brief, rendered to PDF and checked for overflow. A fresh agent compares the pages with the approved text: order, setups, labels, highlights and facts.
+- **Carousel:** 3 to 5 pages per post in the Night Desk Coral style, built from the approved brief, rendered to PDF and checked for overflow. Every middle page has its benefit as the headline, so the headlines alone tell the story. A fresh agent compares the pages with the approved text: order, benefits, setups, labels, highlights and facts.
 - **Store:** texts, PDFs and page texts go into your repo, committed and pushed, plus a zip to download.
 
 A one-page explainer of new-post, review-posts and schedule-posts is in [`explainer.html`](explainer.html). Open it in a browser.

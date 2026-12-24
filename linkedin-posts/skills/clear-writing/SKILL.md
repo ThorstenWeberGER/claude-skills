@@ -13,12 +13,35 @@ For a LinkedIn post, also follow the author's voice in [`voice.md`](voice.md) in
 
 - **One message per text.** Write it as one sentence first. If you can't, the text isn't ready.
 - **Collect the facts from the source.** Only these go in. Note where each one comes from.
+- **Find the benefit of every point.** Fill in this table before you write a sentence, one row per point (a step, rule,
+  check or page):
+
+  | Point | Problem without it | Benefit for the reader | Key message, as a headline |
+  |---|---|---|---|
+  | Error or warning | Every failed test stops the project, and people stop listening | Only important failures stop the run | Stop the run only for what matters. |
+  | A first debugging step per test | Alerts nobody acts on hide the one that matters | Every alert tells you what to do | Make every alert lead to an action. |
+
+  - **Ask "so what?" until you reach something the reader feels:** time lost, wrong numbers, alerts nobody reads. "Sets
+    the severity" is a function, not a benefit.
+  - **The problem and the benefit need a source:** the material or the author. If neither gives one, ask the author. Never
+    guess why a rule exists. No answer: merge the point into another one or drop it.
+  - **A post that tells one story** may have one row only: what went wrong, and what the reader avoids by knowing it.
+  - **Cut a point without a benefit,** or merge it into the point it supports.
+- **Find the one benefit over all rows.** It is the storyline: the opening shows the problem, every point removes a part of
+  it, the ending shows the result. Example: "7 checks for dbt tests your team can trust" opens with two ways to lose
+  trust and ends with "A red test gets attention. A green test can be trusted."
 
 ## 2. Rules for every text
 
 **Opening**
 - Start with the strongest real moment or number. The first lines must work alone, before "see more".
 - No announcement lines such as "Here's how", "Let me explain" or "A thread".
+
+**Key message first**
+- Each point opens with its key message: the benefit, or the problem it removes. The how comes after it.
+- A topic or a bare question is not a key message. "Who relies on these numbers?" hides the point. "Stop the run only for
+  what matters." says it.
+- Mark an example as an example. "Customers, finance or executives" as one way to set a priority must not read as the rule.
 
 **Sentences**
 - Short sentences, one idea each, active voice.
@@ -75,6 +98,7 @@ Short brief for other texts:
 ## 6. Self-check
 
 - Would the reader understand every sentence on the first read?
+- Does each point open with its benefit or the problem it removes? Does the ending answer the problem in the opening?
 - Does every sentence carry a fact or a message? If one can go without loss, cut it.
 - Is every fact in the source? Is every number exact?
 - Read the first two lines alone: would you click "see more"?
