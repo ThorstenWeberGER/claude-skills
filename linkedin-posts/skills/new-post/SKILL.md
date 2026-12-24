@@ -36,6 +36,7 @@ interviewing.
 1. **Ideas.** Start a fresh agent who is an expert newspaper writer and LinkedIn publisher. It reads the material and
    proposes 4 ideas worth a post, each with a hook line and a storyline:
    - the message in one sentence;
+   - the problem the reader knows, and the one benefit the post gives them;
    - the tension: what is surprising, or what goes wrong without it;
    - the strongest fact, and a real moment if the material has one;
    - the beats in order, as a 5-line sketch;
@@ -44,7 +45,8 @@ interviewing.
    Rank the ideas by the strength of their story: a real moment and a clear tension beat a description of a process.
    Recommend the best ones for the number of posts asked for.
 2. **Write the posts in full.** Load the skill `linkedin-posts:clear-writing` and follow it, with the author's
-   voice in that skill's `voice.md`. Also:
+   voice in that skill's `voice.md`. Start with its benefit table: problem, benefit and key message of every point. Show
+   the table above the draft, so the author corrects a wrong reason before the wording is polished. Also:
    - About 1,050 to 1,550 characters. The first two lines are the hook, readable before "see more".
    - Only facts from the material. No invented numbers, dates or results. Say "recently", not a time span you cannot
      prove.
@@ -57,8 +59,8 @@ interviewing.
    prompt (`linkedin-editor-prompt.md` in that skill's folder) with the drafts and the earlier posts in `posts/`. Show the author both versions. Pass on every inconsistency it flags and every question about missing
    moments; never add facts it suggests. The author picks the version to take on.
 4. **ChatGPT round, post and carousel together.** First write a design brief for each post's carousel, 3 to 5 pages, as
-   `design-brief.md` in the folder of the skill `linkedin-posts:carousel` says. It holds the final wording of every page
-   and the decisions the author has made. Then give the author the complete prompt for ChatGPT in one code block, ready
+   `design-brief.md` in the folder of the skill `linkedin-posts:carousel` says. It holds the storyline, the benefit
+   and the final wording of every page, and the decisions the author has made. Then give the author the complete prompt for ChatGPT in one code block, ready
    to copy:
    - Take the editor prompt file (in the skill `linkedin-posts:clear-writing`) from the line "Act as an experienced LinkedIn editor." to the end.
    - Replace `[PASTE POSTS HERE]` with the posts the author picked in step 3, each with its title.

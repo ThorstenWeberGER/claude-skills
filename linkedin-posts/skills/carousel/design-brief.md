@@ -9,6 +9,8 @@ Write it from the post the author picked in step 3, one brief per post. Follow [
 
 - **Final wording only.** Every word that will stand on a page is in the brief: headlines, labels, panel lines, notes.
   No placeholders, no "something like", no alternatives to choose from.
+- **Benefit first.** Follow "The storyline" in [`SKILL.md`](SKILL.md): the headline of each middle page is its benefit. Fill
+  in the storyline and the problem and benefit of each page before you write its wording.
 - **Same facts as the post.** A fact that stands only on a page needs a source. Name it under "Decisions".
 - **Decisions the author has made** go in as fixed: confirmed facts, corrections, wording and visuals they chose. Add
   what must not come back, for example an outdated status. Write "none" if there are none. A decision of yours is not
@@ -26,11 +28,14 @@ Pages: [number], 1080 x 1350 px, read on a phone
 Style: Night Desk Coral, fixed. Dark background, serif headlines, monospace labels. Lime marks the message of each
 headline, coral marks one or two supporting words per page.
 
+Storyline: [the problem on page 1] -> [the one benefit over all pages] -> [the result on the last page]
+
 Decisions (fixed):
 - [decision or confirmed fact, with who confirmed it or its source]
 
 Page 1 · [top-right label]
-Purpose: [what the reader should take from this page]
+Problem: [what goes wrong without this point]
+Benefit: [what the reader gains; this is the key message]
 Headline: [final wording]  (lime: [words])
 Text: [final wording, line by line]  (coral: [words])
 Visual: [type, every word in it, and what it shows; or "none"]
@@ -44,7 +49,8 @@ Open points:
 ## 2. The review prompt
 
 Copy the text between the two lines unchanged, and put the briefs in place of `[PASTE DESIGN BRIEFS HERE]`. It is the
-author's own carousel review prompt of 24 December 2026, with the parts about one single post taken out.
+author's own carousel review prompt of 24 December 2026, with the parts about one single post taken out and the checks
+for storyline and benefit added.
 
 ---
 
@@ -59,6 +65,7 @@ Act as an experienced editorial designer and technical content editor for data e
 * Preserve my personal voice and technical credibility.
 * Make the content easy to understand, especially for junior data analysts and analytics engineers.
 * Make every page contribute something meaningful to the story.
+* Put the key message first: the headline of each middle page says the benefit, or the problem it removes.
 * Make sure the carousel and your final version of the post do not contradict each other. Pages may hold detail the post leaves out. If you changed the wording of the post, carry the change into the pages.
 
 It should feel like practical experience shared by a data professional, not marketing material.
@@ -72,6 +79,8 @@ It should feel like practical experience shared by a data professional, not mark
 
 ## Check every page for
 
+* Benefit: is it clear why the reader should care, already in the headline?
+* Storyline: do the headlines alone, read in order, tell the story? Does the last page answer the problem on page 1?
 * Clarity of the headline and strength of the central message.
 * Amount of text and readability on a phone.
 * Visual hierarchy.
