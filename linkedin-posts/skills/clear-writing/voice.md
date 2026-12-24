@@ -11,7 +11,7 @@ Derived from the author's own final versions of posts A to D (December 2026). Th
 | Name it after explaining it | First the plain description, then the term. | "The agent loses track of where the work stands. That’s the state problem." |
 | Question and answer | A short question answered at once, for rhythm. | "The result? A third as many auto-compacts" |
 | "We" for the human and the agents | "I" for decisions and lessons, "we" for the joint work. | "We sent the feature back for a fix and added a new test to catch the problem next time." · "I decide what gets built and when it’s done." |
-| Exact figures | Real numbers stay exact; small counts in words. | "version 0.131", "937 automated tests", "a four-person data team" |
+| Exact figures | Real numbers stay exact; small counts in words. | "version 0.131", "937 automated tests", "a six-person data team" |
 | Lists with a lead-in | One list per post at most: bullets for roles or rules, numbers for steps. | "We use three AI roles for every task:" |
 | Earned closing line | A short line that sums up the story, then the question. | "Fifteen green checks. One bug. That’s why the reviewer stays." |
 | Spelling and typography | British spelling, contractions, typographic apostrophes and quotes. | "optimised", "I’ve", “State and decisions” |
