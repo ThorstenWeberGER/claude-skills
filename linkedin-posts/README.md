@@ -28,7 +28,7 @@ flowchart LR
     F --> G["7 Store<br/>commit and push"]
 ```
 
-- **Ideas:** a fresh agent, an expert newspaper writer, proposes 4 ideas, each with a hook and a storyline: message, problem, benefit, tension, strongest fact, beats in order. It ranks them by the strength of their story and recommends the best.
+- **Ideas:** a fresh agent, an expert newspaper writer, proposes 4 ideas, each as one of three types (Experience, Explainer or Built) and each with a hook and a storyline: message, problem, benefit, tension, strongest fact, beats in order. It ranks them by the strength of their story and recommends the best.
 - **Drafts:** Claude lists the problem, the benefit and the key message of every point, and you see that table above the draft. Then it writes each post with the skill `clear-writing` and the author's voice profile. Then a fresh agent runs a story check: it ranks what is wrong with each storyline and rewrites nothing. You decide which moves to make.
 - **Editor review:** a fresh agent edits the drafts with a LinkedIn editor prompt. You pick the version to take on.
 - **ChatGPT round:** Claude writes a design brief for each carousel, with the final wording of every page and the decisions you made. It gives you one prompt with the posts and the briefs. ChatGPT reviews both, and you paste both back.
@@ -46,7 +46,7 @@ A one-page explainer of new-post, review-posts and schedule-posts is in [`explai
 | Command `/linkedin-posts:review-posts` | Reviews posts and carousels you already have: story check, carousel check, your decision, then the changes, a new render and a commit |
 | Skill `schedule-posts` | Sets the order of your posts from what they say about each other, asks for the cadence, writes `SCHEDULE.md` and names each post, notes file and carousel after its date (`20270105_...`), and sets a push reminder for each posting day |
 | Skill `story-check` | A fresh agent ranks what is wrong with each storyline and rewrites nothing; Claude verifies the findings and splits them into moves and questions for you. With an editorial method and analysis checks adapted from two public skills |
-| Skill `clear-writing` | Writing rules for readers outside the field, the author's LinkedIn voice, patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
+| Skill `clear-writing` | Writing rules for readers outside the field, three post types with their patterns and conditions, the author's LinkedIn voice, patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
 | Skill `carousel` | The Night Desk Coral design system, the builder for 1080 × 1350 px PDF pages from a pages file, a design brief that ChatGPT reviews with the post, and a check of the pages against the post text |
 
 The voice profile in `skills/clear-writing/voice.md` is the author's. To write in your own voice, replace it.

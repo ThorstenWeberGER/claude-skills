@@ -1,6 +1,6 @@
 ---
 name: story-check
-description: Check the storyline of LinkedIn posts and rank what is wrong, without rewriting. Runs a fresh agent with eight questions, then sorts its findings into moves and questions for the author. Use after drafting a post, or to review posts that already exist. Includes an editorial method and analysis checks adapted from two public story-review skills.
+description: Check the storyline of LinkedIn posts and rank what is wrong, without rewriting. Runs a fresh agent with nine questions, then sorts its findings into moves and questions for the author. Use after drafting a post, or to review posts that already exist. Includes an editorial method and analysis checks adapted from two public story-review skills.
 ---
 
 # Story check
@@ -20,6 +20,7 @@ and the author decides which moves to make. The editor review works on sentences
    - the post file's "Editor notes", so it doesn't ask again what the author already answered;
    - the structure table and the signature lines in `voice.md` of the skill `linkedin-posts:clear-writing`;
    - the texts of the other posts in the series, for question 7;
+   - the section of the post's type from `post-types.md` of the skill `linkedin-posts:clear-writing`;
    - the brief below.
 2. **For a deeper review,** also give it [`references/editorial-method.md`](references/editorial-method.md) and
    [`references/analysis-checks.md`](references/analysis-checks.md). Use the deep review in `review-posts`, or when
@@ -27,7 +28,7 @@ and the author decides which moves to make. The editor review works on sentences
 
 Brief:
 
-> You check the storyline of short posts. Diagnose only: no rewrites, no replacement sentences. For each post answer: (1) Promise: what do the first two lines promise, and does the ending pay that or a different point? (2) Message: state it in one sentence. Does it match the briefing's central message? (3) Moment: does the post show one real moment, or only summarise a process? (4) Stakes: what goes wrong for the reader without this, and is that in the text? (5) Open question: does the hook raise a question the post never answers? (6) Order: could a block move without loss? Does one delay the payoff? (7) Series: does it repeat a line, motif or idea from an earlier post? A line listed as a signature line in the voice profile is not a repeat. (8) Benefit: list each point (step, rule, check) with the problem it removes and what the reader gains, as the text says it. Name every point where the text gives only the rule. Report per post in at most about 200 words: the dominant problem in one line; the top 3 issues ranked by what they cost the reader, each with a move (cut, move, expand or reframe); a missing fact or moment only as a question for the author; one thing that works. Never suggest a feeling, number, quote or scene that is not in the text. Don't ask a question the editor notes already answer. Each post stands alone: don't ask for a hook into the next post.
+> You check the storyline of short posts. Diagnose only: no rewrites, no replacement sentences. For each post answer: (1) Promise: what do the first two lines promise, and does the ending pay that or a different point? (2) Message: state it in one sentence. Does it match the briefing's central message? (3) Moment: does the post show one real moment, or only summarise a process? (4) Stakes: what goes wrong for the reader without this, and is that in the text? (5) Open question: does the hook raise a question the post never answers? (6) Order: could a block move without loss? Does one delay the payoff? (7) Series: does it repeat a line, motif or idea from an earlier post? A line listed as a signature line in the voice profile is not a repeat. (8) Benefit: list each point (step, rule, check) with the problem it removes and what the reader gains, as the text says it. Name every point where the text gives only the rule. (9) Type: does the post follow the pattern of its type, and which "What must be true" points does the text not show? Report per post in at most about 200 words: the dominant problem in one line; the top 3 issues ranked by what they cost the reader, each with a move (cut, move, expand or reframe); a missing fact or moment only as a question for the author; one thing that works. Never suggest a feeling, number, quote or scene that is not in the text. Don't ask a question the editor notes already answer. Each post stands alone: don't ask for a hook into the next post.
 
 ## Sort the findings
 
