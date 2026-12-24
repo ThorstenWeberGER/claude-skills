@@ -184,8 +184,9 @@ code{font-size:14px;overflow-wrap:anywhere}
       <div class="step" id="s-chatgpt">
         <div><h3>4 ChatGPT round</h3><div class="who">Claude prepares, you run it</div></div>
         <ul>
-          <li>Claude gives you one code block to copy: your editor prompt, with the posts you picked pasted in, each with its title. Nothing else in the prompt changes.</li>
-          <li>You paste it into ChatGPT, then paste its improved posts back into Claude.</li>
+          <li>Claude writes a design brief for each carousel: the final wording of every page, what each visual shows, and the decisions you already made.</li>
+          <li>You get one code block to copy: your editor prompt with the posts you picked, then your carousel review prompt with the briefs.</li>
+          <li>You paste it into ChatGPT, then paste its final posts and final briefs back into Claude.</li>
           <li>Claude waits until you do.</li>
         </ul>
         <div class="side"><b>Why a second editor:</b> a different model reads the text with fresh eyes, after Claude's own editor.</div>
@@ -194,18 +195,19 @@ code{font-size:14px;overflow-wrap:anywhere}
       <div class="step" id="s-facts">
         <div><h3>5 Fact check</h3><div class="who">Claude asks, you answer</div></div>
         <ul>
-          <li>Your returned text stays word for word.</li>
+          <li>Your returned post and design brief stay word for word.</li>
+          <li>Claude checks that the two do not contradict each other and that your decisions still stand. You approve them together.</li>
           <li>Claude lists every claim and number with where it comes from in the material.</li>
           <li>Anything not in the material is marked and asked about, for example a new number, result or personal moment. Claude changes the text only where you say so.</li>
           <li>A figure from your company's own data, such as orders or revenue, goes in only if you pick it knowing it is internal.</li>
         </ul>
-        <div class="side"><b>Out:</b> the approved text. The carousel and the repo use this version.</div>
+        <div class="side"><b>Out:</b> the approved text and design brief. The carousel and the repo use these versions.</div>
       </div>
 
       <div class="step" id="s-carousel">
         <div><h3>6 Carousel</h3><div class="who">Claude, then a fresh check agent</div></div>
         <ul>
-          <li>3 to 5 pages per post, built with the plugin's carousel skill in the Night Desk Coral style.</li>
+          <li>3 to 5 pages per post, built word for word from the approved brief with the plugin's carousel skill in the Night Desk Coral style.</li>
           <li>Page 1: the hook as headline, a one-line subtitle, "swipe". Middle pages: one idea each. Last page: the lesson and the closing question.</li>
           <li>A diagram only where the content has a real fact or number.</li>
           <li>Claude renders every page and checks that no text overflows. A fresh agent then compares the pages with the approved text: same order, every callback set up, labels and highlights right, no fact the text doesn't hold. Claude fixes what it finds and sends the pages back to the same agent once more, with what it kept on purpose. At most two rounds. Then it shows you the PDFs.</li>
@@ -241,7 +243,7 @@ code{font-size:14px;overflow-wrap:anywhere}
         <tr><td>Claude</td><td>2, 4 to 7</td><td>Writes in your voice, prepares the prompt, checks facts, builds and stores</td></tr>
         <tr><td>Story-check agent</td><td>2</td><td>Ranks what is wrong with each storyline, rewrites nothing</td></tr>
         <tr><td>Editor agent</td><td>3</td><td>Edits the drafts with your editor prompt and flags gaps</td></tr>
-        <tr><td>ChatGPT</td><td>4</td><td>Second edit with the same prompt</td></tr>
+        <tr><td>ChatGPT</td><td>4</td><td>Second edit of the post, and a review of the carousel design brief</td></tr>
         <tr><td>Carousel-check agent</td><td>6</td><td>Compares the pages with the approved text</td></tr>
       </tbody>
     </table>
