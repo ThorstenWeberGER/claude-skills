@@ -11,6 +11,8 @@ For a LinkedIn post, also follow the author's voice in [`voice.md`](voice.md) in
 
 ## 1. Before you write
 
+- **For a LinkedIn post, pick the type first:** Experience, Explainer or Built. [`post-types.md`](post-types.md) has the questions that
+  find it, the pattern, what must be true and what to ask the author.
 - **One message per text.** Write it as one sentence first. If you can't, the text isn't ready.
 - **Collect the facts from the source.** Only these go in. Note where each one comes from.
 - **Find the benefit of every point.** Fill in this table before you write a sentence, one row per point (a step, rule,
@@ -25,7 +27,7 @@ For a LinkedIn post, also follow the author's voice in [`voice.md`](voice.md) in
     the severity" is a function, not a benefit.
   - **The problem and the benefit need a source:** the material or the author. If neither gives one, ask the author. Never
     guess why a rule exists. No answer: merge the point into another one or drop it.
-  - **A post that tells one story** may have one row only: what went wrong, and what the reader avoids by knowing it.
+  - **An Experience post** may have one row only: what went wrong, and what the reader avoids by knowing it.
   - **Cut a point without a benefit,** or merge it into the point it supports.
 - **Find the one benefit over all rows.** It is the storyline: the opening shows the problem, every point removes a part of
   it, the ending shows the result. Example: "7 checks for dbt tests your team can trust" opens with two ways to lose
@@ -37,7 +39,7 @@ For a LinkedIn post, also follow the author's voice in [`voice.md`](voice.md) in
 - Start with the strongest real moment or number. The first lines must work alone, before "see more".
 - No announcement lines such as "Here's how", "Let me explain" or "A thread".
 
-**Key message first**
+**Key message first** (for the points of an Explainer or Built post; an Experience post opens with the moment)
 - Each point opens with its key message: the benefit, or the problem it removes. The how comes after it.
 - A topic or a bare question is not a key message. "Who relies on these numbers?" hides the point. "Stop the run only for
   what matters." says it.

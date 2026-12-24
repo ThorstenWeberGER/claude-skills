@@ -35,6 +35,8 @@ interviewing.
 
 1. **Ideas.** Start a fresh agent who is an expert newspaper writer and LinkedIn publisher. It reads the material and
    proposes 4 ideas worth a post, each with a hook line and a storyline:
+   - the type: Experience, Explainer or Built, found with the questions in `post-types.md` of the skill
+     `linkedin-posts:clear-writing`, and which of its "What must be true" points the material does not prove yet;
    - the message in one sentence;
    - the problem the reader knows, and the one benefit the post gives them;
    - the tension: what is surprising, or what goes wrong without it;
@@ -43,9 +45,10 @@ interviewing.
    - a structure from the table in `voice.md` of the skill `linkedin-posts:clear-writing` that the last post did not use.
 
    Rank the ideas by the strength of their story: a real moment and a clear tension beat a description of a process.
-   Recommend the best ones for the number of posts asked for.
+   Recommend the best ones for the number of posts asked for. Then ask the author the open questions of the recommended
+   types. If the core of a type stays open, that post is not written.
 2. **Write the posts in full.** Load the skill `linkedin-posts:clear-writing` and follow it, with the author's
-   voice in that skill's `voice.md`. Start with its benefit table: problem, benefit and key message of every point. Show
+   voice in that skill's `voice.md` and the pattern of the chosen type. Start with its benefit table: problem, benefit and key message of every point. Show
    the table above the draft, so the author corrects a wrong reason before the wording is polished. Also:
    - About 1,050 to 1,550 characters. The first two lines are the hook, readable before "see more".
    - Only facts from the material. No invented numbers, dates or results. Say "recently", not a time span you cannot
