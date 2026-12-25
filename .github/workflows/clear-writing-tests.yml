@@ -1,0 +1,28 @@
+name: clear-writing tests
+
+on:
+  push:
+    paths:
+      - 'clear-writing/**'
+      - 'CLAUDE.md'
+      - '.github/workflows/clear-writing-tests.yml'
+  pull_request:
+    paths:
+      - 'clear-writing/**'
+      - 'CLAUDE.md'
+      - '.github/workflows/clear-writing-tests.yml'
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      # Verifies that check.py's wordlists still match the reference files,
+      # that the documented rules those lists depend on still exist, and that
+      # every fixture produces its expected FAIL count.
+      - name: Run skill test suite
+        run: ./clear-writing/skills/clear-writing/tests/test.sh

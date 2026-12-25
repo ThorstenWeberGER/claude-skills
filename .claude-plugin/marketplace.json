@@ -21,6 +21,11 @@
       "name": "improve-skill-in-rounds",
       "source": "./improve-skill-in-rounds",
       "description": "Improve an existing Claude skill with tests instead of opinion, in measured rounds."
+    },
+    {
+      "name": "clear-writing",
+      "source": "./clear-writing",
+      "description": "Write and edit clear English prose, with a script that checks the rules were applied."
     }
   ]
 }

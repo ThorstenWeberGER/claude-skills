@@ -36,18 +36,18 @@ interviewing.
 1. **Ideas.** Start a fresh agent who is an expert newspaper writer and LinkedIn publisher. It reads the material and
    proposes 4 ideas worth a post, each with a hook line and a storyline:
    - the type: Experience, Explainer or Built, found with the questions in `post-types.md` of the skill
-     `linkedin-posts:clear-writing`, and which of its "What must be true" points the material does not prove yet;
+     `linkedin-posts:post-writing`, and which of its "What must be true" points the material does not prove yet;
    - the message in one sentence;
    - the problem the reader knows, and the one benefit the post gives them;
    - the tension: what is surprising, or what goes wrong without it;
    - the strongest fact, and a real moment if the material has one;
    - the beats in order, as a 5-line sketch;
-   - a structure from the table in `voice.md` of the skill `linkedin-posts:clear-writing` that the last post did not use.
+   - a structure from the table in `voice.md` of the skill `linkedin-posts:post-writing` that the last post did not use.
 
    Rank the ideas by the strength of their story: a real moment and a clear tension beat a description of a process.
    Recommend the best ones for the number of posts asked for. Then ask the author the open questions of the recommended
    types. If the core of a type stays open, that post is not written.
-2. **Write the posts in full.** Load the skill `linkedin-posts:clear-writing` and follow it, with the author's
+2. **Write the posts in full.** Load the skill `linkedin-posts:post-writing` and follow it, with the author's
    voice in that skill's `voice.md` and the pattern of the chosen type. Start with its benefit table: problem, benefit and key message of every point. Show
    the table above the draft, so the author corrects a wrong reason before the wording is polished. Also:
    - About 1,050 to 1,550 characters. The first two lines are the hook, readable before "see more".
@@ -58,14 +58,14 @@ interviewing.
    Then load the skill `linkedin-posts:story-check` and run it on the drafts: a fresh agent ranks what is wrong with
    each storyline. Verify its findings, show the report next to the drafts and ask the author its questions. Make
    only the moves the author approves.
-3. **Editor review.** Run section 5 of the clear-writing skill: a fresh editor agent gets the author's LinkedIn editor
+3. **Editor review.** Run section 5 of the post-writing skill: a fresh editor agent gets the author's LinkedIn editor
    prompt (`linkedin-editor-prompt.md` in that skill's folder) with the drafts and the earlier posts in `posts/`. Show the author both versions. Pass on every inconsistency it flags and every question about missing
    moments; never add facts it suggests. The author picks the version to take on.
 4. **ChatGPT round, post and carousel together.** First write a design brief for each post's carousel, 3 to 5 pages, as
    `design-brief.md` in the folder of the skill `linkedin-posts:carousel` says. It holds the storyline, the benefit
    and the final wording of every page, and the decisions the author has made. Then give the author the complete prompt for ChatGPT in one code block, ready
    to copy:
-   - Take the editor prompt file (in the skill `linkedin-posts:clear-writing`) from the line "Act as an experienced LinkedIn editor." to the end.
+   - Take the editor prompt file (in the skill `linkedin-posts:post-writing`) from the line "Act as an experienced LinkedIn editor." to the end.
    - Replace `[PASTE POSTS HERE]` with the posts the author picked in step 3, each with its title.
    - Right after the posts, add the review prompt from section 2 of `design-brief.md`, with the design briefs in place of
      `[PASTE DESIGN BRIEFS HERE]`.

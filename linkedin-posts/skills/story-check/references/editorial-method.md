@@ -19,7 +19,7 @@ Big before small. A post with a broken promise doesn't need comma notes.
 3. **Stakes:** what can go wrong, and why does it matter to this reader? A risk the reader can't feel creates no
    tension.
 4. **Information:** what does the reader hold as an open question? Is it answered, or left open by accident?
-5. **Voice and lines:** only recurring patterns, never every sentence. The clear-writing editor review does the rest.
+5. **Voice and lines:** only recurring patterns, never every sentence. The post-writing editor review does the rest.
 
 ## The report
 
