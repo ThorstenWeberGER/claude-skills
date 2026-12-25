@@ -22,14 +22,14 @@ terminal symbols before row labels, the diagrams and the rules. In short:
 ## The storyline
 
 Many people see only the carousel, not the post. So the pages tell the whole story on their own. Take the
-problems, benefits and key messages from the table in section 1 of `linkedin-posts:clear-writing`.
+problems, benefits and key messages from the table in section 1 of `linkedin-posts:post-writing`.
 
 - **Page 1 names the topic and the problem.** A reader who knows nothing about the post sees in two seconds what it is about
   ("dbt tests") and why to care. The lime block sits on the words that carry the message. The headline
   carries either the problem or the benefit of the whole post, whichever is stronger, and the lines below it carry the other.
 - **Every middle page: the benefit is the headline.** Use the problem as the headline only where it is clearly sharper. Below it, in this order: the problem without it in one or two
   sentences, the visual, what to do. An Experience post is the exception: its headlines are the events in order (see
-  `post-types.md` in the skill `linkedin-posts:clear-writing`).
+  `post-types.md` in the skill `linkedin-posts:post-writing`).
 - **The last page answers the problem of page 1.** Without a measured result, it states the goal, not a success.
 - **Every top-right label names the topic,** for example "DBT TESTS · CHECK 3 OF 7". A page shared alone still makes sense. If the post has a
   frame, such as four questions, the frame goes here too: "DBT TESTS · QUESTION 2 OF 4".

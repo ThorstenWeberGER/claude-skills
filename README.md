@@ -20,6 +20,12 @@ Turns your work into LinkedIn posts with PDF carousels. Seven steps with a stop 
 
 Improves an existing Claude skill with tests instead of opinion. Claude tests it on realistic requests, has a separate agent grade the results, fixes the cause of each failure and repeats until the goal is reached. **[Read more](improve-skill-in-rounds/README.md)**
 
+## clear-writing
+
+[![clear-writing: a sub-editor for every draft](clear-writing/docs/hero-banner.png)](clear-writing/README.md)
+
+Writes and edits clear English prose: emails, management summaries, client notes, short articles and docs. A script then checks that the rules were applied. For LinkedIn posts, use linkedin-posts. **[Read more](clear-writing/README.md)**
+
 ## Install
 
 Add this repo as a marketplace once, then install the plugins you want.
@@ -30,7 +36,7 @@ Use this for Claude Code sessions in the cloud.
 
 1. Open your plugin settings on claude.ai.
 2. Add the marketplace `ThorstenWeberGER/claude-skills`. Leave "Sync automatically" on.
-3. Add the plugins you want: **Get it done**, **linkedin-posts**, **improve-skill-in-rounds**. Each then shows "Added".
+3. Add the plugins you want: **Get it done**, **linkedin-posts**, **improve-skill-in-rounds**, **clear-writing**. Each then shows "Added".
 
 New cloud sessions load the plugins from your account.
 
@@ -43,14 +49,15 @@ Use this for Claude Code on your own machine.
 /plugin install get-it-done@claude-skills
 /plugin install linkedin-posts@claude-skills
 /plugin install improve-skill-in-rounds@claude-skills
+/plugin install clear-writing@claude-skills
 ```
 
 Then restart Claude Code. To update later, run `/plugin marketplace update claude-skills`, then `/plugin update <plugin>@claude-skills`.
 
 ## Banners
 
-Each plugin's banner is `docs/<plugin>-banner.png`. To change one, edit `docs/<plugin>-banner.html` and run `python docs/render_banner.py <plugin>`. That script needs Playwright.
+Each plugin's banner is `docs/<plugin>-banner.png`, except clear-writing, which keeps its own in `clear-writing/docs/`. To change one, edit `docs/<plugin>-banner.html` and run `python docs/render_banner.py <plugin>`. That script needs Playwright.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). One exception: `get-it-done/skills/karpathy-guidelines/` is an unchanged copy of the skill by forrestchang, from [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills), also MIT. Its source and licence sit next to it. `linkedin-posts/skills/story-check/references/` adapts parts of two public skills, story-review by haowjy (Apache-2.0) and story-analysis by jwynia (MIT); see `linkedin-posts/skills/story-check/NOTICE.md`.
+MIT, see [LICENSE](LICENSE). `clear-writing/` has its own [LICENSE](clear-writing/LICENSE), also MIT, with the notice of blader/humanizer. One exception: `get-it-done/skills/karpathy-guidelines/` is an unchanged copy of the skill by forrestchang, from [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills), also MIT. Its source and licence sit next to it. `linkedin-posts/skills/story-check/references/` adapts parts of two public skills, story-review by haowjy (Apache-2.0) and story-analysis by jwynia (MIT); see `linkedin-posts/skills/story-check/NOTICE.md`.

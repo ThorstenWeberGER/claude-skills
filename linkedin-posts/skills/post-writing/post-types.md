@@ -133,7 +133,7 @@ easier for the user, not what the feature is called.
 
 **Fails when** it opens with "I'm excited to announce", lists features, or shows a tool nobody can see or try.
 
-**The author's examples:** C (kanban board), D (shared whiteboard), H (clear-writing skill), I (voice profile), J (AI in the
+**The author's examples:** C (kanban board), D (shared whiteboard), H (post-writing skill), I (voice profile), J (AI in the
 margin).
 
 ## 5. The mix

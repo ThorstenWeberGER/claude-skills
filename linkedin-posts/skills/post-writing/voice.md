@@ -1,6 +1,6 @@
 # LinkedIn voice: how the author writes
 
-Derived from the author's own final versions of posts A to D (December 2026). The skill clear-writing reads this file for every LinkedIn post. These are the habits that make a draft sound like the author. To write in another voice, replace this file.
+Derived from the author's own final versions of posts A to D (December 2026). The skill post-writing reads this file for every LinkedIn post. These are the habits that make a draft sound like the author. To write in another voice, replace this file.
 
 | Habit | What it looks like | Example from the author |
 |---|---|---|
@@ -31,7 +31,7 @@ Derived from the author's own final versions of posts A to D (December 2026). Th
 | E, eval score | Before and after | Surprising numbers | None | Release discipline |
 | G, asks back | Practical example that challenges an assumption | Paradox | Numbers: four missing details | Memorable principle |
 | F, holdout | Problem, discovery and lesson | Contradiction | None | Challenge to readers |
-| H, clear-writing | Personal problem, solution and safeguards | Personal admission | None | Personal question |
+| H, post-writing | Personal problem, solution and safeguards | Personal admission | None | Personal question |
 | I, voice profile | Experiment and discovery | Two-beat hook | Bullets: three habits | Reflective question |
 | J, AI in the margin | Everyday comparison, own tool and a small test | Imagined scene with dialogue | None | Practical question |
 | K, untested rule | Own mistake, disproof and correction | Confession | None | Personal question |

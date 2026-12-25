@@ -27,13 +27,22 @@ That is why the second half is the point. An earlier version reported its passes
 
 ## Install and run
 
+The skill is a plugin in the marketplace `ThorstenWeberGER/claude-skills`.
+
+- **On claude.ai,** for cloud sessions: open your plugin settings, add the marketplace `ThorstenWeberGER/claude-skills` with "Sync automatically" on, then add **clear-writing**.
+- **On your computer:** run `/plugin marketplace add ThorstenWeberGER/claude-skills`, then `/plugin install clear-writing@claude-skills`, and restart Claude Code.
+
+A plugin cannot carry always-on rules, so the six ground rules in the repo's `CLAUDE.md` (section 1b) need one extra step on your computer:
+
 ```bash
-git clone <this repo> && cd writing-skills
-./install.sh              # symlinks the skill and CLAUDE.md into ~/.claude/
-./install.sh --status     # shows what is linked and whether you are behind upstream
+git clone https://github.com/ThorstenWeberGER/claude-skills && cd claude-skills
+./clear-writing/install.sh              # symlinks CLAUDE.md into ~/.claude/
+./clear-writing/install.sh --status     # shows what is linked and whether you are behind upstream
 ```
 
-Run `./install.sh` from the repo root. It symlinks the skill and the ground rules into `~/.claude/`. Links, not copies, so a `git pull` updates every machine at once. If you already have a `~/.claude/CLAUDE.md`, the installer **refuses to touch it** and tells you to merge by hand, because overwriting it would silently drop rules you rely on. Besides `--status`, it takes `--force`, which replaces an existing `CLAUDE.md` after backing it up with a timestamp, and `--uninstall`, which removes the links.
+It is a link, not a copy, so a `git pull` updates the rules. If you already have a `~/.claude/CLAUDE.md`, the installer **refuses to touch it** and tells you to merge by hand, because overwriting it would silently drop rules you rely on. Besides `--status`, it takes `--force`, which replaces an existing `CLAUDE.md` after backing it up with a timestamp, and `--uninstall`, which removes the link.
+
+**Coming from the old `writing-skills` repo:** install the plugin, then run `./clear-writing/install.sh` once. It removes the old skill link, so the skill does not load twice, and points the rules at this repo.
 
 `install.sh` and `tests/test.sh` are bash scripts. `check.py` needs only the Python standard library.
 
@@ -42,7 +51,7 @@ Once installed, the skill triggers on any request to write, draft, summarise, or
 - **Verify a draft:** `python3 skills/clear-writing/check.py DRAFT.md [flags]`. Exit 0 means no FAILs.
 - **Test the skill itself:** `./skills/clear-writing/tests/test.sh`. Drift test plus 28 assertions.
 
-Paths in this file are relative to the repo root. Paths inside the skill's own files are relative to `skills/clear-writing/`, which is what gets symlinked into `~/.claude/skills/`.
+Paths in this file are relative to the plugin folder `clear-writing/`. Paths inside the skill's own files are relative to `skills/clear-writing/`.
 
 ---
 
@@ -69,7 +78,7 @@ Six rules must hold in every reply, including ones where no writing task was req
 |---|---|---|---|
 | **Always on** | `~/.claude/CLAUDE.md` | The six ground rules below | Context on every turn, which is why it stays at six |
 | **Project** | `<repo>/CLAUDE.md` | Repo conventions, pointer to the skill | Per-project only |
-| **On demand** | `~/.claude/skills/clear-writing/` | The full ~22,000 words | Loaded when writing starts |
+| **On demand** | The plugin `clear-writing@claude-skills` | The full ~22,000 words | Loaded when writing starts |
 
 ### The six rules
 
@@ -135,14 +144,13 @@ None of them whole. The email cap of 125 words over 5 sentences implies a 25-wor
 
 ## 3. Architecture
 
-Two parts of the repo get installed: `install.sh` symlinks `CLAUDE.md` and `skills/clear-writing/` into `~/.claude/`. Everything else stays in the repo.
+The plugin brings the skill. `install.sh` links the ground rules, which live one level up in `../CLAUDE.md`. The test workflow is in `../.github/workflows/`.
 
 ```
 .
 ├── README.md             this manual
-├── CLAUDE.md             the six always-on ground rules (section 1b)
-├── install.sh            symlinks the skill + CLAUDE.md into ~/.claude/
-├── .github/workflows/    CI: runs the skill's test suite on pushes touching it
+├── .claude-plugin/       the plugin's name and version
+├── install.sh            symlinks ../CLAUDE.md into ~/.claude/
 ├── collaterals/          clear-writing-hero.png, an earlier README banner, now unlinked
 ├── docs/
 │   ├── how-to-derive-a-style-guide.md   the transferable method
@@ -154,10 +162,10 @@ Two parts of the repo get installed: `install.sh` symlinks `CLAUDE.md` and `skil
 │   ├── hero-banner.html  its source. render_banner.py renders it to the PNG
 │   ├── render_banner.py
 │   └── superpowers/      the first design spec and build plan, 2026-08-22
-└── skills/clear-writing/ the skill itself. This whole directory is what installs
+└── skills/clear-writing/ the skill itself. The skill reads nothing outside it
 ```
 
-Everything the skill needs at runtime lives under `skills/clear-writing/`, because `install.sh` symlinks that one directory. A file moved above it stops being visible to the installed skill, which is why `docs/` holds only material the skill never reads.
+Everything the skill needs at runtime lives under `skills/clear-writing/`, because the skill reads only its own directory. That is why `docs/` holds only material the skill never reads.
 
 ```
 skills/clear-writing/

@@ -18,9 +18,9 @@ and the author decides which moves to make. The editor review works on sentences
 1. **Start a fresh agent.** It needs no tools. Give it:
    - the post texts, each with its briefing (central message, structure, readers) if the post file has one;
    - the post file's "Editor notes", so it doesn't ask again what the author already answered;
-   - the structure table and the signature lines in `voice.md` of the skill `linkedin-posts:clear-writing`;
+   - the structure table and the signature lines in `voice.md` of the skill `linkedin-posts:post-writing`;
    - the texts of the other posts in the series, for question 7;
-   - the section of the post's type from `post-types.md` of the skill `linkedin-posts:clear-writing`;
+   - the section of the post's type from `post-types.md` of the skill `linkedin-posts:post-writing`;
    - the brief below.
 2. **For a deeper review,** also give it [`references/editorial-method.md`](references/editorial-method.md) and
    [`references/analysis-checks.md`](references/analysis-checks.md). Use the deep review in `review-posts`, or when

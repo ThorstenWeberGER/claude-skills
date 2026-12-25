@@ -3,11 +3,14 @@ name: clear-writing tests
 on:
   push:
     paths:
-      - 'skills/clear-writing/**'
+      - 'clear-writing/**'
+      - 'CLAUDE.md'
       - '.github/workflows/clear-writing-tests.yml'
   pull_request:
     paths:
-      - 'skills/clear-writing/**'
+      - 'clear-writing/**'
+      - 'CLAUDE.md'
+      - '.github/workflows/clear-writing-tests.yml'
   workflow_dispatch:
 
 jobs:
@@ -22,4 +25,4 @@ jobs:
       # that the documented rules those lists depend on still exist, and that
       # every fixture produces its expected FAIL count.
       - name: Run skill test suite
-        run: ./skills/clear-writing/tests/test.sh
+        run: ./clear-writing/skills/clear-writing/tests/test.sh

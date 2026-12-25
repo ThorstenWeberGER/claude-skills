@@ -41,7 +41,7 @@ For people, this flow is on one page: [`explainer.html`](../../explainer.html) i
 5. **Change the texts.** Make only the moves the author approved. Mark each new sentence as Claude's and show it.
    Write the author's answers into the post file's "Editor notes", with the date. Keep each post at about 1,050 to
    1,550 characters.
-6. **Keep the voice profile in step.** If the clear-writing voice profile (`voice.md`) quotes a changed post, check
+6. **Keep the voice profile in step.** If the post-writing voice profile (`voice.md`) quotes a changed post, check
    every quote word for word, its row in the structure table and the spelling rule (British spelling). Replace a
    broken quote with a current line of the same habit. If a post says the quotes are checked, update its record.
 7. **Update the carousels.** Follow the skill `linkedin-posts:carousel`: change the pages, build, render, check for

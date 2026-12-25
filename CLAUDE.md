@@ -1,6 +1,6 @@
 # Ground rules
 
-Six rules that apply to **every** response, including chat replies and commit messages, not only to documents. Each one is here because it failed in practice and failed silently. The full ruleset lives in `skills/clear-writing/` and loads when writing work begins; these six cannot wait for that.
+Six rules that apply to **every** response, including chat replies and commit messages, not only to documents. Each one is here because it failed in practice and failed silently. The full ruleset lives in `clear-writing/skills/clear-writing/` and loads when writing work begins; these six cannot wait for that.
 
 **1. No em dashes.** Not `—`, not `–`, not a spaced hyphen used as one. Use a period, comma, colon, or parentheses. My own writing contains none, so this is a settled preference rather than a style opinion. Run a literal character scan before sending; this rule has been reported as applied while being violated in the same message.
 
@@ -24,8 +24,8 @@ Six rules that apply to **every** response, including chat replies and commit me
 |---|---|---|
 | **Always on** | `~/.claude/CLAUDE.md` | These six rules. Every session, every project |
 | **Project** | `<repo>/CLAUDE.md` | Repo-specific conventions, and a pointer to the skill |
-| **On demand** | `~/.claude/skills/clear-writing/` | The full ~22,000-word ruleset, loaded when writing starts |
+| **On demand** | The plugin `clear-writing@claude-skills` | The full ~22,000-word ruleset, loaded when writing starts |
 
-This file is the canonical copy. `./install.sh` links it into `~/.claude/` so a `git pull` updates every machine at once.
+This file is the canonical copy. `clear-writing/install.sh` links it into `~/.claude/` so a `git pull` updates every machine at once.
 
 Keep it short. Everything here costs context on every single turn, which is the reason only six rules qualify and why the detailed guidance stays in the skill.

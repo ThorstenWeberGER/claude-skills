@@ -1,9 +1,9 @@
 ---
-name: clear-writing
-description: Write and edit short texts for readers outside the field, so they read as human, clear and worth finishing. Use for LinkedIn posts, carousel pages, README intros and explainers, when drafting or revising. Points to the story check, holds the author's LinkedIn editor prompt with an editor-agent review, and the author's LinkedIn voice.
+name: post-writing
+description: Write and edit LinkedIn posts and carousel pages for readers outside the field, so they read as human, clear and worth finishing. Use when drafting or revising a post or carousel page. For emails, summaries, READMEs and other prose, use clear-writing instead. Points to the story check, holds the author's LinkedIn editor prompt with an editor-agent review, and the author's LinkedIn voice.
 ---
 
-# Clear writing
+# Post writing
 
 The reader is outside the field: a junior analyst, a recruiter, a manager. The goal: they understand every sentence on the first read and want to read on.
 

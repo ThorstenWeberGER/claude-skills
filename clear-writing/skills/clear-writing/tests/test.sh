@@ -208,7 +208,7 @@ echo "=== the skill's own files pass every check ==="
 own=0
 for f in SKILL.md CHECKLIST.md references/*.md templates/*.md inputs/*.md \
          evals/README.md tests/fixtures/README.md \
-         ../../README.md ../../CLAUDE.md ../../docs/v2-checklist.md \
+         ../../README.md ../../../CLAUDE.md ../../docs/v2-checklist.md \
          ../../docs/how-to-derive-a-style-guide.md \
          ../../docs/research-styleguide-design.md; do
   n=$(python3 check.py "$f" 2>&1 | grep -oE '^  [0-9]+ FAIL' | grep -oE '[0-9]+')
