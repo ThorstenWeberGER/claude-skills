@@ -85,7 +85,7 @@ Six rules must hold in every reply, including ones where no writing task was req
 Each was selected by one test: did this fail in practice, and did it fail silently? Every one has a named incident behind it in `docs/v2-checklist.md`.
 
 1. **No em dashes.** Not `—`, not `–`, not a spaced hyphen used as one. Run a literal character scan; this rule has been reported as applied while being violated in the same message.
-2. **Jargon tests apply to chat replies, not just to drafts.** Shared, non-substitutable, canonical, referential. "Dogfooding" failed three of four and shipped repeatedly.
+2. **Jargon tests apply to chat replies, not just to drafts.** Shared, non-substitutable, canonical, referential. "Dogfooding" failed three of four and shipped repeatedly. The same rule covers ordinary words: use the word people say most often in daily English. If a word is rare in daily speech, or has a second, more common meaning, take the simpler one. Keep fixed technical names and explain them once.
 3. **Never generalise from one or two samples.** Say "one sample" when it is one. A finding held across two sources and broke on the third three times in this project.
 4. **Report what you ran, not that you applied something, and never narrate your own care.** A command and its output are facts; diligence is not. The sharpest form is virtue by invented contrast: "X rather than Y" where nobody proposed Y. Delete from "rather than" onward. If only the implication of thoughtfulness is lost, cut it.
 5. **Invent no specifics.** No date, number, name, or quotation absent from the source. Use a placeholder and flag it.
