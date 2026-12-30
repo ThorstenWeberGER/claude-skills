@@ -29,6 +29,15 @@ For anything read by a decision-maker who needs the point before the detail.
 7. **When resources can't cover every valid ask, triage instead of flattening.** If not everything is affordable this cycle, say which asks are for now and which are deferred, and why. A numbered list with no stated priority makes the reader redo the triage you already did.
 8. **Don't silently cut genuine uncertainty.** If something is materially unresolved (a correlation that might not be causal, an unassessed risk), compressing it away makes the recommendation look better-supported than it is. Keep it in one clause: "…though this may reflect existing dissatisfaction rather than an independent cause." Cut restatement and detail; never cut an open question that would change the reader's confidence.
 
+### Points in a summary or report
+
+These four rules apply to every summary and report, also to a short one in a chat reply:
+
+1. **Open each point with an outcome, not an activity.** "Fixed the loss of data during mass updates," not "Worked on the mass update job."
+2. **Merge small items into bigger themes, and rank them by business impact.**
+3. **Use business language by default.** Give technical detail only when the reader asks for it.
+4. **Use at most 10 bullets.** Every sentence must carry a fact or a message.
+
 ### The summary block, borrowed from wire copy
 
 Reuters puts a bulleted summary above every article, and it is a well-tuned BLUF device worth stealing for any summary a reader will skim. Measured across four articles: **3-4 bullets, 6-17 words each, median 11.**
