@@ -71,6 +71,9 @@ If you have no file to check (the draft is going straight into chat), write it t
 
 - [ ] **Right format chosen?** Management summary, short article, or plain prose under `foundations.md` alone.
 
+**If summary or report of any length:**
+- [ ] Each point opens with an outcome. Small items are merged, ranked by business impact, in business language, 10 bullets at most (`formats.md`, "Points in a summary or report").
+
 **If management summary:**
 - [ ] First sentence is the conclusion, recommendation, or ask.
 - [ ] **One ask.** If several, numbered. Never a second ask buried in a supporting paragraph.
