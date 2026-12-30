@@ -69,6 +69,22 @@ Comprehension cost here is driven by *lexical unpredictability* and *structural 
 5. **One term per concept, repeated verbatim.** Elegant variation is good style in English and reads as "these are different things" to a second-language reader. Also avoid using one word as both noun and verb nearby: "Update the record. The update job runs hourly. After the next update job, the record shows the new value."
 6. **Unstack negation; state the positive condition.** "Don't assume the flag isn't disabled unless nothing else is failing" → "Check the flag. If the flag is off, turn it on. Do this only if all other checks pass."
 7. **Disambiguate `-ing` headings, and make modality explicit.** "Filtering options" could mean how to filter, or options for filtering, so write "Options for filtering." And "may" collides permission with possibility: prefer *can* (ability), *might* (possibility), *is allowed to* (permission).
+8. **Use the everyday word.** This is `foundations.md` rule 1, applied strictly. These words are correct English, but each one is rare in daily speech or has a more common second meaning. One reader asked about two of them, "name" and "declining", in one document; the rest were found by applying the same two tests to that document. They are swaps to consider, not banned words, so `check.py` does not flag them.
+
+| Instead of | Write |
+|---|---|
+| name (as a verb) | show, list, tell |
+| carry (a value) | contain, have |
+| decline | say no, not accept |
+| origin | source |
+| exclude | leave out |
+| mechanism | way, method |
+| overwrite | replace |
+| permanent | stays |
+| reveal, hint at | show, suggest |
+| typically, by convention | usually |
+
+Keep the word when it is the fixed name of something, such as an "Overwrite" button or a "Decline" option in the product.
 
 ### The conflict you will hit constantly
 

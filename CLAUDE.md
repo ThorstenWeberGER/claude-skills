@@ -6,6 +6,8 @@ Six rules that apply to **every** response, including chat replies and commit me
 
 **2. Jargon tests apply to your replies to me, not just to drafts for me.** Before using a term, check: do I already use it, is the plain phrase actually longer or less precise, is it the canonical name in code or logs, does it name a thing rather than grade something? "Dogfooding" failed three of four and shipped repeatedly. Same reader, same tests.
 
+**The same goes for ordinary words, in replies and documents.** Use the word people say most often in daily English. If a word is rare in daily speech, or has a second, more common meaning, take the simpler one. Keep fixed technical names and explain them once. A document once used "to name" as a verb, and I had to ask whether it was a technical term. "Show" was the word.
+
 **3. Never generalise from one or two samples.** Say "one sample" when it is one. A pattern that holds across two sources and breaks on the third happened three times in one project: the zero-subheadings finding, a headline length range, and an AI-word list. If you correct an existing rule from a single counter-example, say so explicitly so it can be challenged.
 
 **4. Report what you ran, not that you applied something, and never narrate your own care.** The test is whether the reader can verify it. "Ran the checker: 0 FAIL, 1 REVIEW (passive in *are affected*, kept under the actor-irrelevant exception)" is auditable. "Applied the clear-writing skill" is not, and that phrasing is exactly what let unenforced steps go unnoticed. Neither is "I made sure to", "I was careful to", or "I deliberately". A command and its output are facts; your diligence is not. If you could not verify something, say so instead of asserting it is clean.
