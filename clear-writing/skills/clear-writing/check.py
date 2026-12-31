@@ -16,6 +16,7 @@ there, change it here too.
 
 import argparse
 import re
+from pathlib import Path
 from statistics import median as statistics_median
 import sys
 import unicodedata
@@ -854,6 +855,8 @@ def run(raw, opts):
             r.review(f"{name}: dash rate ~1 per {h['dash']}w",
                      "none used; house style uses them")
 
+        # A chosen format owns layout; the profile's bans then only review.
+        ban = r.review if opts.format else r.fail
         nsub = len([1 for lvl, _ in hs if lvl >= 2])
         if h["subheads"] == "optional":
             # Two of five full articles carry crossheads and three carry none,
@@ -863,14 +866,14 @@ def run(raw, opts):
             (r.ok if nsub else r.review)(f"{name}: uses subheads",
                                          f"{nsub} found")
         else:
-            (r.ok if not nsub else r.fail)(
+            (r.ok if not nsub else ban)(
                 f"{name}: no subheads", "none" if not nsub else f"{nsub} found")
 
         nb = len(re.findall(r"^\s*[-*+]\s", raw, re.M))
         if h["bullets"]:
             (r.ok if nb else r.review)(f"{name}: uses bullets", f"{nb} found")
         else:
-            (r.ok if not nb else r.fail)(
+            (r.ok if not nb else ban)(
                 f"{name}: no bullets", "none" if not nb else f"{nb} found")
 
         top = [t for lvl, t in hs if lvl == 1]
@@ -1363,6 +1366,11 @@ def main():
     p.add_argument("--house", choices=sorted(HOUSE),
                    help="target a measured publication's conventions "
                         "(see voices/en/)")
+    p.add_argument("--format", choices=sorted(
+                       f.stem for f in (Path(__file__).parent / "formats").glob("*.md")
+                       if f.stem != "README"),
+                   help="the chosen format (formats/). It decides layout, so a "
+                        "profile's bullet and subhead bans only review")
     p.add_argument("--compare", metavar="ORIGINAL",
                    help="style-only mode: fail if the draft lost more than "
                         "15%% of the original's words (i.e. it compressed "

@@ -39,6 +39,7 @@ Flags, set by what you're writing:
 | `--article-half` / `--article-full` | short article (headline length, subhead count, thin sections) |
 | `--client` | client-facing note. Adds the fix-ETA, next-update, empty-apology and vendor-blaming checks, plus its own budget of ~200 words / 12 sentences. **Do not combine with `--email`.** Those caps belong to the management-summary variant and a client note cannot meet them while satisfying `audiences.md`'s eight rules. |
 | `--nonnative` | non-native readership (phrasal verbs, idioms, tense stacks) |
+| `--format NAME` | a format from `formats/` was picked. With `--house`, the profile's bullet and subhead bans then only review |
 | `--house NAME` | the user asked for a specific outlet's conventions. Sets subhead/bullet policy, sentence-median and dash-rate targets from `voices/en/`. Its dash target does **not** override the ban below. |
 | `--dashes-ok` | **do not use.** `inputs/voice-sample.md` shows zero em dashes across every sample, so the ban applies to this user. Only revisit if a future sample contradicts that. |
 

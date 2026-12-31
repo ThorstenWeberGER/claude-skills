@@ -23,6 +23,6 @@ A voice sets words, sentence building, sentence length, humour and suspense. A f
 | The Pragmatic Engineer | `pragmatic-engineer.md` | 2 texts (draft) |
 | Boris Cherny | `boris-cherny.md` | 4 blog posts |
 
-`check.py --house economist|ft|reuters|hbr` checks what can be counted for those four. See `choosing-a-publication.md` and `publication-method.md`.
+`check.py --house economist|ft|reuters|hbr` checks what can be counted for those four. Add `--format NAME` so the format decides bullets and subheads. See `choosing-a-publication.md` and `publication-method.md`.
 
 A new voice is one new file and one row here. Another language gets its own folder next to `en/`.

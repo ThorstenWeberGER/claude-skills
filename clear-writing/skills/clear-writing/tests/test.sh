@@ -82,6 +82,17 @@ else
   echo "  FAIL    house-reuters.md: median $rmed outside reuters range"; rc=1
 fi
 
+# A chosen format owns layout: a list must not fail an Economist-voice draft.
+printf '# A plan\n\n- First step\n' > /tmp/fmt-$$.md
+bare=$(python3 check.py /tmp/fmt-$$.md --house economist 2>&1 | grep -c '^  FAIL    economist: no bullets')
+fmt=$(python3 check.py /tmp/fmt-$$.md --house economist --format practical-guide 2>&1 | grep -c '^  REVIEW  economist: no bullets')
+rm -f /tmp/fmt-$$.md
+if [ "$bare" = "1" ] && [ "$fmt" = "1" ]; then
+  echo "  pass    --format turns the bullet ban into a review"
+else
+  echo "  FAIL    --format: expected 1 FAIL bare and 1 REVIEW with a format, got $bare and $fmt"; rc=1
+fi
+
 echo "=== house voices: each draft fits its own profile best ==="
 # The discriminating property. A voice guide that cannot tell its four voices
 # apart is decoration, so every fixture is scored against all four profiles and
