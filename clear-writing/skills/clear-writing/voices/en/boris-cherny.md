@@ -1,16 +1,16 @@
 # Voice: the blog of Boris Cherny
 
-**Status:** three blog posts: an essay (1,716 words), a personal account (1,287 words) and a note to a team (334 words). Rules only, no text quoted.
+**Status:** four blog posts: an essay (1,716 words), a personal account (1,287 words), a list of tips (1,755 words) and a note to a team (334 words). Rules only, no text quoted.
 
 ## Words
 
-- Plain and direct. 13% of words have three or more syllables in the two long posts and 6% in the note.
+- Plain and direct. 6 to 13% of words have three or more syllables.
 - Technical terms stay, with everyday words around them.
 - Numbers and dates carry the claims: how long, how much, since when.
 
 ## Sentences
 
-- Longer in the two long posts (median 21 words, 31 to 37% over 25) than in the note (median 17, 15% over 25). About one in ten has 8 words or fewer. The skill's 25-word check still applies.
+- The median is 17 to 21 words. 15 to 37% have more than 25, most in the essay. 8 to 18% have 8 words or fewer, most in the list of tips. The skill's 25-word check still applies.
 - A short sentence states the turn, often at the start of a paragraph. The long ones that follow give the proof.
 - Lists inside a sentence run in order, from earlier to later or from small to large.
 - First person. "We" for the team, "I" for what the writer saw.
@@ -44,3 +44,12 @@
 - A short aside or a question to the reader keeps it conversational.
 - Give the changed habits as a list, each as "instead of the old way, the new way", with the gain.
 - Close with what it does not solve, thanks, and a request to hear from readers.
+
+## In a list of tips
+
+- Open with what the writer did and how new it was to them, in plain numbers.
+- Group the tips under short subheadings.
+- Start each tip with a short command or a short claim, then explain it in one paragraph.
+- Tell what happened to the writer: estimate against result, what helped, what failed.
+- A light joke or aside now and then, often about the writer.
+- End with a hope that it helps and an invitation to send additions.
