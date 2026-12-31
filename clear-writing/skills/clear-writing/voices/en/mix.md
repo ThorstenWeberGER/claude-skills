@@ -1,8 +1,6 @@
-# Mix style: an open, direct LinkedIn post
+# Voice: mix style (open and direct, for posts)
 
-A second style next to the author's own in [`voice.md`](voice.md). Use it only when the author asks for "the mix style". It combines four
-posts, taken as four different writers (December 2026). The counts say how many of the four posts show a habit. Four posts are a small
-base: treat every rule as a starting point.
+A second voice next to the user's own (`own.md`). Use it only when the user asks for "the mix style". It combines four posts, taken as four different writers (December 2026). The counts say how many of the four posts show a habit. Four posts are a small base: treat every rule as a starting point.
 
 ## Language
 
@@ -34,7 +32,7 @@ Each shape comes from one post, so none is a proven pattern.
 | **Story of a change** | The decision in the first sentence. How things were before. What the author did, with numbers. Thanks. Why now. What the author feels, then one closing line. |
 | **Loose talk** | One block, like talking to a friend. Start with a number. Asides are fine. End on a joke. |
 
-## Where this style differs from the rules in SKILL.md
+## Where this voice differs from the general rules
 
 - **Emojis:** the mix style allows one or two.
 - **Ending:** a closing question is optional here.

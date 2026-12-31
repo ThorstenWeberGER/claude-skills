@@ -21,6 +21,10 @@ Apply this skill any time you draft or edit prose for the user, or the user asks
 
 Every path and command below is relative to this skill's folder: `${CLAUDE_PLUGIN_ROOT}/skills/clear-writing`. Give `check.py` the full path of the draft.
 
+## Loaded by another skill
+
+If another skill, such as `linkedin-posts:post-writing`, loads this one for its rules, read only the files that skill names, from this folder. Skip the modes and passes below. The other skill sets the steps.
+
 ## Pick the mode first
 
 **First ask: does the text already exist?** Editing the user's text is style-only mode. Writing a new text is full mode.
@@ -46,7 +50,7 @@ Verify with `python3 check.py DRAFT.md --compare ORIGINAL.md`, which fails if th
 1. **`references/foundations.md`**. Always. Find the strongest point (clustering related findings before ranking them), work out why it matters to this specific reader, then lead with it. Plus plain wording, sentence and paragraph limits, headings and lists.
 2. **`formats/`**. What goes where: parts, order, length. Pick one from `formats/README.md`.
 3. **`voices/`**. How it sounds. Pick one from `voices/README.md`; with no name given, use `voices/en/own.md`. For Economist, FT, Reuters or HBR, also run `check.py --house economist|ft|reuters|hbr --format NAME`, where NAME is the format file's name.
-   For a headline or a hook, read `references/headlines.md`: write six, challenge them, present three. For a social media post, read `references/length.md`.
+   For a text that argues for something, fill in the table in `references/benefits.md` first. For a headline or a hook, read `references/headlines.md`: write six, challenge them, present three. For a social media post, read `references/length.md`.
 4. **`references/audiences.md`**. What changes for this reader: technical peer, external client, non-native English readers. Also the rule for when a technical term is the *right* choice rather than jargon to be replaced. Skip if the audience is a decision-maker, because `formats/management-summary.md` already covers that.
 5. **`references/DONTS.md`** and **`inputs/examples.md`**. Check against known violations. If you catch a new one this conversation and the user confirms it's worth keeping, append it to `clear-writing/skills/clear-writing/references/DONTS.md` in the `claude-skills` repo and commit it. Never edit the installed copy: the next plugin update replaces it. If that repo is not open, give the user the line to add. Only add to `inputs/examples.md` if the pair is real, never invented.
 6. **`references/humanizer.md`**. Final pass for AI-writing tells. If the user's own writing is in this conversation, match its voice per that file's opening section.

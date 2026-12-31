@@ -178,6 +178,7 @@ skills/clear-writing/
 │   ├── foundations.md    always applies: find the point, why it matters, plain wording
 │   ├── audiences.md      deltas per reader + when jargon is correct
 │   ├── DONTS.md          growing list of specific things to avoid
+│   ├── benefits.md       problem and benefit of every point, before writing
 │   ├── headlines.md      headlines and hooks: write six, present the best three
 │   ├── review.md         a fresh agent challenges the draft
 │   └── humanizer.md      final anti-AI-slop pass
@@ -231,6 +232,8 @@ A jargon table plus ten general don'ts. It grows when you flag something mid-con
 It holds only genuine before/after pairs from your writing or captured conversation, never invented ones, which is why it stays separate from `DONTS.md`. It is still at its 5 launch pairs. An empty slot is the honest state.
 
 ### `voices/`: measured publications and other voices
+
+`voices/en/own.md` is your voice and `voices/en/mix.md` the mix style for posts. The `linkedin-posts` plugin reads both from here, so change them in this plugin.
 
 ~25,000 words from The Economist, FT, Reuters and HBR, all supplied by you. This is where publication measurements live as *selectable targets*. `foundations.md` holds the same data as *evidence for or against our rules*.
 
