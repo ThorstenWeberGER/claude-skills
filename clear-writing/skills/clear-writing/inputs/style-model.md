@@ -76,6 +76,12 @@ For articles and essays only, never for emails or reports.
 - **Rare words and idioms.** The sample has many. Use the common word, so every reader follows.
 - **Its facts, names, jokes and phrases.** Borrow the moves, never the wording.
 
+### Words, sentences, interest
+
+- **Words:** educated and witty. In the sample 16% of words have three or more syllables, a little above the story essays. Keep the wit, drop the rare words.
+- **Sentences:** the main point comes early, with the doubt or the joke after it. A short question follows a run of longer statements.
+- **Interest:** name a hope or fear early, then show late in the piece how it has changed.
+
 ## Takeaway post
 
 **When to apply:** writing a post or newsletter that passes on what the writer learned from a talk, podcast or article. Not for work summaries or status reports, which follow `formats.md`.
@@ -103,6 +109,12 @@ For articles and essays only, never for emails or reports.
 - **Ads, sponsor blocks and subscribe lines.** They are not part of the style.
 - **Long quoted passages.** Quote one or two sentences and explain the rest in your own words.
 - **Its facts, names and phrases.** Borrow the moves, never the wording.
+
+### Words, sentences, interest
+
+- **Words:** plain and friendly, with the field's own terms where the reader knows them.
+- **Sentences:** the advice comes first as a short command, then longer sentences explain it.
+- **Interest:** show what was at stake with one number, or with a chance someone missed.
 
 ## Practical guide
 
@@ -133,6 +145,12 @@ For articles and essays only, never for emails or reports.
 - **Long quoted blocks,** including from the writer's own earlier articles. Say it again in a sentence or two and link it.
 - **Its facts, names and phrases.** Borrow the moves, never the wording.
 
+### Words, sentences, interest
+
+- **Words (writing advice sample):** very plain. Verbs say what to do.
+- **Sentences:** a short command, then two or three sentences with the reason. A few short questions in a row make the reader check their own work.
+- **Interest:** comes from usefulness. Do not add suspense.
+
 ## Roundup
 
 **When to apply:** writing a newsletter or post that collects several stories or updates, such as a year in review or a monthly digest. Not for work status reports, which follow `formats.md`.
@@ -159,6 +177,12 @@ For articles and essays only, never for emails or reports.
 - **Hype words** in the opening. `humanizer.md` still applies.
 - **Tracking links.** Link the plain address.
 - **Its facts, names and phrases.** Borrow the moves, never the wording.
+
+### Words, sentences, interest
+
+- **Words:** lively, with some play on the subject. Leave out the sample's inflated adjectives.
+- **Sentences:** each item starts with a short headline sentence, then the date, then detail.
+- **Interest:** name the odd detail of a story and leave the explanation for the link.
 
 ## News explainer
 
@@ -189,6 +213,12 @@ For articles and essays only, never for emails or reports.
 - **Quotes you do not have.** Never invent a quote, expert or number.
 - **Its facts, names and phrases.** Borrow the moves, never the wording.
 
+### Words, sentences, interest
+
+- **Words:** everyday words around the few technical names.
+- **Sentences:** the key fact first, then a short description of each new name. Split sentences that pack in several descriptions.
+- **Interest:** open with a question, then build step by step to the stranger or bigger news.
+
 ## Outlook
 
 **When to apply:** writing an article or post that predicts what will change and what it means for the reader. A personal view told as a story follows Personal opinion column.
@@ -217,6 +247,12 @@ For articles and essays only, never for emails or reports.
 - **Quotes you do not have.** Never invent a quote or expert.
 - **Figures of speech** and rare words.
 - **Its facts, names and phrases.** Borrow the moves, never the wording.
+
+### Words, sentences, interest
+
+- **Words:** business language. Prefer the plain word where the sample uses jargon.
+- **Sentences:** important first. A paragraph builds the reason, then closes on one short, firm sentence.
+- **Interest:** set the old habit against what is coming, so the reader sees what they could lose.
 
 ## Idea essay
 
