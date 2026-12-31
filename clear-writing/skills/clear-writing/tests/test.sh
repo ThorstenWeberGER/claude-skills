@@ -216,7 +216,7 @@ echo "=== the skill's own files pass every check ==="
 # the HBR convention, so it fails bare and passes under --house hbr, which the
 # house-profile assertion above already checks.
 own=0
-for f in SKILL.md CHECKLIST.md references/*.md templates/*.md inputs/*.md formats/*.md voices/*.md voices/en/*.md \
+for f in SKILL.md ../storyline-sketch/SKILL.md CHECKLIST.md references/*.md templates/*.md inputs/*.md formats/*.md voices/*.md voices/en/*.md \
          evals/README.md tests/fixtures/README.md \
          ../../README.md ../../../CLAUDE.md ../../docs/v2-checklist.md \
          ../../docs/how-to-derive-a-style-guide.md \
