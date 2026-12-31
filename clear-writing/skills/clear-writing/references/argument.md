@@ -4,7 +4,7 @@ Use this for a new text that argues or asks for something: a recommendation, an 
 
 ## 1. Reader profile
 
-Fill it in before you write, one line each:
+If the reader is in `../inputs/readers.md`, start from that line. Fill it in before you write, one line each:
 
 | Question | Example |
 | --- | --- |
