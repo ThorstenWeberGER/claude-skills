@@ -29,6 +29,7 @@ prompt. [`series.md`](series.md) holds the post length and the structures used s
 
 ## 1. Before you write
 
+- **For a new post, agree a sketch first:** load `clear-writing:storyline-sketch`. Skip it if the author asks for the text straight away, already agreed a sketch, or runs `/linkedin-posts:new-post`.
 - **For a LinkedIn post, pick the type first:** Experience, Explainer or Built. [`post-types.md`](post-types.md) has the questions that
   find it, the pattern, what must be true and what to ask the author.
 - **For an Explainer or Built post, fill in the reader profile and the argument** as `references/argument.md` of clear-writing says.

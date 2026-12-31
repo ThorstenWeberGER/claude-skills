@@ -43,6 +43,8 @@ Verify with `python3 check.py DRAFT.md --compare ORIGINAL.md`, which fails if th
 
 **Full mode** is for every new text ("write X", "draft", "summarize") and for an edit that asks for a new shape ("turn this into a one-pager"). Run the full pass order below: format, voice, headline step where the text has a headline or hook, and the second reader.
 
+**Articles and posts start with a sketch.** Before a new article or post, load `clear-writing:storyline-sketch`, agree the sketch, then come back here. Skip it if the user asks for the text straight away or already agreed a sketch. Offer it for any other long text with an unclear message.
+
 **Chat replies and short notes stay light,** also when new: a few lines to a colleague, or an answer in the chat. Use plain wording, `DONTS.md` and `humanizer.md`. No format, no questions, no second reader.
 
 **When in doubt about an existing text, style-only.** "Clean this up," "does this read well," "make it sound like me" change the wording and keep the shape.
