@@ -46,7 +46,7 @@ A one-page explainer of new-post, review-posts and schedule-posts is in [`explai
 | Command `/linkedin-posts:review-posts` | Reviews posts and carousels you already have: story check, carousel check, your decision, then the changes, a new render and a commit |
 | Skill `schedule-posts` | Sets the order of your posts from what they say about each other, asks for the cadence, writes `SCHEDULE.md` and names each post, notes file and carousel after its date (`20270105_...`), and sets a push reminder for each posting day |
 | Skill `story-check` | A fresh agent ranks what is wrong with each storyline and rewrites nothing; Claude verifies the findings and splits them into moves and questions for you. With an editorial method and analysis checks adapted from two public skills |
-| Skill `post-writing` | Writing rules for readers outside the field, three post types with their patterns and conditions, the author's LinkedIn voice, patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
+| Skill `post-writing` | Writing rules for readers outside the field, three post types with their patterns and conditions, the author's LinkedIn voice, an optional mix style ("write it in the mix style"), patterns that sound machine-made, and an editor review with a LinkedIn editor prompt |
 | Skill `carousel` | The Night Desk Coral design system, the builder for 1080 × 1350 px PDF pages from a pages file, a design brief that ChatGPT reviews with the post, and a check of the pages against the post text |
 
 The voice profile in `skills/post-writing/voice.md` is the author's. To write in your own voice, replace it.

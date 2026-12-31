@@ -9,6 +9,8 @@ The reader is outside the field: a junior analyst, a recruiter, a manager. The g
 
 For a LinkedIn post, also follow the author's voice in [`voice.md`](voice.md) in this folder, run the story check in section 4, then the editor review in section 5 with the author's editor prompt.
 
+When the author asks for "the mix style", follow [`style-mix.md`](style-mix.md) instead of `voice.md`. The post type and both checks stay.
+
 ## 1. Before you write
 
 - **For a LinkedIn post, pick the type first:** Experience, Explainer or Built. [`post-types.md`](post-types.md) has the questions that
@@ -104,7 +106,7 @@ Short brief for other texts:
 - Does every sentence carry a fact or a message? If one can go without loss, cut it.
 - Is every fact in the source? Is every number exact?
 - Read the first two lines alone: would you click "see more"?
-- For LinkedIn: does it sound like the author in `voice.md`, and does its structure differ from the last post?
+- For LinkedIn: does it sound like the author in `voice.md` (or follow `style-mix.md`, if asked for), and does its structure differ from the last post?
 - Does any line match a pattern in section 3?
 
 ## Sources
