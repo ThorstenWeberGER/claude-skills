@@ -189,6 +189,7 @@ skills/clear-writing/
 ├── voices/               how it sounds: one file per voice, per language
 ├── inputs/               material you supply. The only part that grows with use
 │   ├── voice-sample.md   your own writing, verbatim, plus measured patterns
+│   ├── readers.md        readers you write for often
 │   └── examples.md       real before/after pairs only. Never invented
 ├── templates/            README, installation, meeting notes + Diátaxis routing
 └── tests/                maintenance only. The skill never reads these

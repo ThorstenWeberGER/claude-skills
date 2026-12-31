@@ -5,7 +5,7 @@ description: Write and edit LinkedIn posts and carousel pages for readers outsid
 
 # Post writing
 
-The reader is outside the field: a junior analyst, a recruiter, a manager. The goal: they understand every sentence on the first read and want to read on.
+The readers are recruiters and data engineers. Write for someone outside the field, so the recruiter understands every sentence on the first read, and give the data engineer a lesson they can use. The goal: both want to read on.
 
 ## Load the shared rules first
 
@@ -16,6 +16,7 @@ The voice and the writing rules live in the plugin `clear-writing`, installed wi
 |---|---|
 | `voices/en/own.md` | The author's voice. For "the mix style", read `voices/en/mix.md` instead |
 | `references/argument.md` | Reader profile and argument, for an Explainer or Built post |
+| `inputs/readers.md` | The two LinkedIn readers: what they want, know and doubt |
 | `references/benefits.md` | The problem and benefit table, the why helper, key message first |
 | `references/headlines.md` | How to pick the hook |
 | `references/foundations.md`, section "Plain wording" | Words, sentences, paragraphs |
