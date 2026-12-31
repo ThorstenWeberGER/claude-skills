@@ -21,7 +21,7 @@ A voice sets words, sentence building, sentence length, humour and suspense. A f
 | Longreads | `longreads.md` | 3 pieces |
 | IBM Think | `ibm-think.md` | 3 articles |
 | The Pragmatic Engineer | `pragmatic-engineer.md` | 2 texts (draft) |
-| Boris Cherny | `boris-cherny.md` | 2 blog posts (draft) |
+| Boris Cherny | `boris-cherny.md` | 3 blog posts |
 
 `check.py --house economist|ft|reuters|hbr` checks what can be counted for those four. See `choosing-a-publication.md` and `publication-method.md`.
 
