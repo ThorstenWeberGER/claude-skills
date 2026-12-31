@@ -1,6 +1,6 @@
 # Voice: IBM Think
 
-**Status:** three company tech articles, by different authors. Read, not measured. Rules only, no text quoted. Dashes and rare words are not copied. Layout from these samples sits in `../../formats/` (roundup, news explainer, outlook).
+**Status:** three company tech articles, by different authors. Read, not measured. Rules only, no text quoted. Dashes and rare words are not copied. Layout from these samples sits in `../../formats/` (explainer).
 
 ## Words
 

@@ -36,7 +36,7 @@ Flags, set by what you're writing:
 |---|---|
 | `--summary` | management summary (enforces 150-250 words) |
 | `--email` | email variant (≤125 words, ≤5 sentences, CATEGORY subject tag) |
-| `--article-half` / `--article-full` | short article (headline length, subhead count, thin sections) |
+| `--article-half` / `--article-full` | half to full page text (headline length, subhead count, thin sections) |
 | `--client` | client-facing note. Adds the fix-ETA, next-update, empty-apology and vendor-blaming checks, plus its own budget of ~200 words / 12 sentences. **Do not combine with `--email`.** Those caps belong to the management-summary variant and a client note cannot meet them while satisfying `audiences.md`'s eight rules. |
 | `--nonnative` | non-native readership (phrasal verbs, idioms, tense stacks) |
 | `--format NAME` | a format from `formats/` was picked. With `--house`, the profile's bullet and subhead bans then only review |
@@ -70,7 +70,8 @@ If you have no file to check (the draft is going straight into chat), write it t
 
 ## Step 3: format (from `formats/`)
 
-- [ ] **Right format chosen?** Management summary, short article, or plain prose under `foundations.md` alone.
+- [ ] **Right format chosen?** One from `formats/README.md`, or plain prose under `foundations.md` alone.
+- [ ] **The format's own "Check before you send" list is done.**
 
 **If summary or report of any length:**
 - [ ] Each point opens with an outcome. Small items are merged, ranked by business impact, in business language, 10 bullets at most (`formats/management-summary.md`, "Points in a summary or report").
@@ -83,7 +84,7 @@ If you have no file to check (the draft is going straight into chat), write it t
 - [ ] **Is genuinely unresolved uncertainty still present?** Compressing away a "this correlation may not be causal" makes the recommendation look better-supported than it is. Cut restatement; never cut an open question that would change the reader's confidence.
 - [ ] **Both the full version and the email variant are present, back to back** (unless the user asked for one).
 
-**If short article:**
+**If half to full page (`references/article-layout.md`):**
 - [ ] Each subheading marks a genuine topic shift, not a word-count interval.
 - [ ] Opening paragraph and closing line are prose, not bullets.
 - [ ] Headline front-loads the claim and works as a miniature nut graf.
@@ -115,9 +116,9 @@ If you have no file to check (the draft is going straight into chat), write it t
 
 - [ ] **Facts audit: was any fact, number, name, date, quote, or citation added or dropped?** Both are errors. **This is the item most likely to catch a real problem.** In testing it caught a vague source reference ("approximately last Tuesday") silently rewritten as a specific date, which had survived two earlier review passes. Check dates and figures against the source explicitly, one at a time.
 - [ ] **Dash scan actually run** (script step 0, or a literal character search). The user-sample exemption is *verified*, not assumed.
-- [ ] **Voice matched against `inputs/voice-sample.md`** (or a fresher sample in this conversation, which takes precedence) on sentence length, word choice, punctuation habits, em-dash rate. Match rhythm and word choice; never reproduce typos or missing punctuation from a sample.
+- [ ] **Voice matched against the chosen voice file.** For the user's own voice or an edit of their text, match `inputs/voice-sample.md` (or a fresher sample in this conversation, which takes precedence). Compare sentence length, word choice and punctuation. Match rhythm and word choice; never reproduce typos or missing punctuation from a sample.
 - [ ] **One format and one voice picked** (`formats/`, `voices/`). Say which. Words and sentences follow the voice, parts and order follow the format, and nothing from a voice's source appears in the draft.
-- [ ] **Paragraph-level voice:** `inputs/voice-sample.md` currently holds only short-form material, so paragraph openings and transitions fall back to `humanizer.md` defaults (the chosen voice file fills the gap). Don't claim voice-matched paragraphs until a connected-prose sample exists.
+- [ ] **Paragraph-level voice, own voice only:** `inputs/voice-sample.md` currently holds only short-form material, so paragraph openings and transitions fall back to `humanizer.md` defaults (the chosen voice file fills the gap). Don't claim voice-matched paragraphs until a connected-prose sample exists.
 - [ ] **No virtue by invented contrast.** Search for "rather than". For each, delete everything from it onward. If you only lose the implication that you were thoughtful, cut it. Both recorded cases came from chat replies, not documents.
 - [ ] **Read the whole thing once more and ask: what still sounds AI-generated?** Fix by restating naturally, not by patching the flagged phrase.
 - [ ] **Didn't over-correct.** Polished grammar, one *however*, curly quotes, a single short sentence for emphasis, real scope statements, and genuinely weighed alternatives are all fine. Several tells together are evidence; one is not.
@@ -125,6 +126,8 @@ If you have no file to check (the draft is going straight into chat), write it t
 ---
 
 ## Reporting
+
+- [ ] **New text in full mode:** headline step done where it has a headline or hook (`references/headlines.md`), and second reader done (`references/review.md`).
 
 State what you ran. "Ran `check.py --summary --client`: 0 FAIL, 1 REVIEW (passive in *are affected*, kept under the actor-irrelevant exception). Judgment steps 1-6 clear." That's a claim someone can audit.
 

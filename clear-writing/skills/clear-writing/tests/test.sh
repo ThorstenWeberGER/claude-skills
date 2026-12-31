@@ -85,7 +85,7 @@ fi
 # A chosen format owns layout: a list must not fail an Economist-voice draft.
 printf '# A plan\n\n- First step\n' > /tmp/fmt-$$.md
 bare=$(python3 check.py /tmp/fmt-$$.md --house economist 2>&1 | grep -c '^  FAIL    economist: no bullets')
-fmt=$(python3 check.py /tmp/fmt-$$.md --house economist --format practical-guide 2>&1 | grep -c '^  REVIEW  economist: no bullets')
+fmt=$(python3 check.py /tmp/fmt-$$.md --house economist --format explainer 2>&1 | grep -c '^  REVIEW  economist: no bullets')
 rm -f /tmp/fmt-$$.md
 if [ "$bare" = "1" ] && [ "$fmt" = "1" ]; then
   echo "  pass    --format turns the bullet ban into a review"
