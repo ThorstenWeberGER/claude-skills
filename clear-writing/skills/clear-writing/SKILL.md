@@ -46,6 +46,8 @@ Verify with `python3 check.py DRAFT.md --compare ORIGINAL.md`, which fails if th
 5. **`references/DONTS.md`** and **`inputs/examples.md`**. Check against known violations. If you catch a new one this conversation and the user confirms it's worth keeping, append it to `clear-writing/skills/clear-writing/references/DONTS.md` in the `claude-skills` repo and commit it. Never edit the installed copy: the next plugin update replaces it. If that repo is not open, give the user the line to add. Only add to `inputs/examples.md` if the pair is real, never invented.
 6. **`references/humanizer.md`**. Final pass for AI-writing tells. If the user's own writing is in this conversation, match its voice per that file's opening section.
 
+**Ask only when something is unclear.** For a new text, if you cannot tell the format, the reader or what the reader should do, or you lack facts, ask before writing. Ask at most three questions. The four to pick from: what is it and where will it be read; who reads it and what should they do; what facts and sources are there; how should it sound. Otherwise pick yourself and say what you chose. Never ask about the voice alone, and never ask when only editing.
+
 **Format and voice:** for any new text, pick one of each and say which. The format wins on structure, the voice on wording, and the user's fixed bans always win.
 
 ## Pass 6: enforcement, and it is not optional
