@@ -9,6 +9,7 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 | Article that teaches the reader how to do something better | Practical guide |
 | Newsletter or post that collects several stories or updates | Roundup |
 | Article that explains a news event and what experts make of it | News explainer |
+| Article or post that says what will change and how to prepare | Outlook |
 
 ## Personal opinion column
 
@@ -148,4 +149,33 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 - **Dashes.** The user's ban applies.
 - **Company promotion,** subscribe boxes and cross-selling.
 - **Quotes you do not have.** Never invent a quote, expert or number.
+- **Its facts, names and phrases.** Borrow the moves, never the wording.
+
+## Outlook
+
+**When to apply:** writing an article or post that predicts what will change and what it means for the reader. A personal view told as a story follows Personal opinion column.
+
+**Evidence:** one sample, a company article with expert predictions for a coming year. The rules come from reading it. Sentence and paragraph lengths were not measured.
+
+### Structure
+
+- **One section per prediction.** The heading is a full sentence that states the claim.
+- **Open each section with how things are now,** then what will change, in two or three short sentences.
+- **Give the reason,** then a quote or source that backs it.
+- **Say what the reader will see:** concrete effects on budgets, work or decisions.
+- **Order several effects** with "first" and "second".
+- **End each section on what those who do well will do.**
+
+### Sentences and tone
+
+- State claims firmly with "will", and keep the reason next to the claim.
+- Put the sharpest point in a short sentence of its own.
+- Contrast the old way with the new way once per section, where both are real.
+
+### Do not copy
+
+- **Dashes.** The user's ban applies.
+- **Certainty you cannot support.** Mark a guess as a guess.
+- **Quotes you do not have.** Never invent a quote or expert.
+- **Figures of speech** and rare words.
 - **Its facts, names and phrases.** Borrow the moves, never the wording.

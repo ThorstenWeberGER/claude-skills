@@ -25,7 +25,7 @@ Two hard rules while rewriting:
 
 **Read `inputs/voice-sample.md` before rewriting.** It holds verbatim samples of the user's own writing plus the patterns extracted from them. If a fresher sample exists in this conversation, that takes precedence. Note its sentence length, word choice, paragraph openings, punctuation, and recurring phrases. Match those habits, and don't formalize casual wording or strip deliberate quirks.
 
-**For a new English opinion piece, takeaway post, practical guide, roundup or news explainer, also read `inputs/style-model.md`.** It sets structure and tone. The voice sample and the dash ban still apply.
+**For a new English opinion piece, takeaway post, practical guide, roundup, news explainer or outlook, also read `inputs/style-model.md`.** It sets structure and tone. The voice sample and the dash ban still apply.
 
 Match the rhythm and word choice; never reproduce typos, missing punctuation, or slips. `inputs/voice-sample.md` spells out that distinction.
 
