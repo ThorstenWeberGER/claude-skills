@@ -13,3 +13,26 @@
 - **Use subheadings** that say what each part is about.
 - **A personal story can open a long guide:** the problem the writer had, then what they found out.
 - **Show the method through several real people,** one line each.
+
+## Added from outside guides
+
+- Write for one goal of the reader, and name it at the start.
+- Put steps in the order the reader does them. Each step is an action.
+- Keep long background out of the steps. Link it or give it its own section.
+- Prefer useful over complete.
+
+## Length
+
+No firm figure found. Include what the reader needs to act, and no more.
+
+## Check before you send
+
+- [ ] Can the reader act after each step?
+- [ ] Is anything there that does not help reach the goal?
+- [ ] Are warnings placed before the step they belong to?
+
+## Sources
+
+Taken from web search summaries on 2026-12-31. The pages were not read in full.
+
+- [Diátaxis: how-to guides](https://diataxis.fr/how-to-guides/)

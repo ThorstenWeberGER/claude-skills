@@ -11,3 +11,26 @@
 - **Define each term** when it appears, then give an everyday example.
 - **Give the research, then what it looks like** in one person's life.
 - **Meet the obvious objection** before the end.
+
+## Added from outside guides
+
+- Have one clear thesis and spend the whole piece explaining and defending it.
+- Explain why, not how. Keep step by step instructions out.
+- Cut jargon: the reader is not a specialist.
+
+## Length
+
+1,000 to 1,800 words for a short idea essay (Aeon's 2020 figure for Psyche). Long essays run 2,500 and more.
+
+## Check before you send
+
+- [ ] Can you state the thesis in one sentence?
+- [ ] Does every section serve it?
+- [ ] Is each term explained?
+
+## Sources
+
+Taken from web search summaries on 2026-12-31. The pages were not read in full.
+
+- [The Conversation: pitching](https://theconversation.com/how-to-pitch-story-ideas-to-the-conversation-174110)
+- [Diátaxis map](https://diataxis.fr/map/)

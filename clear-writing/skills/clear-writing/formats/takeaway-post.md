@@ -12,3 +12,27 @@
 - **Under each, explain it in a few sentences** and give one concrete example, number or quote.
 - **Add the writer's own experience** where it supports or limits a point, and mark it as the writer's view.
 - **Close with one short wish or next step.**
+
+## Added from outside guides
+
+- Name the speaker, the title and the occasion at the start.
+- Order by idea, not by the order of the talk. Never write a transcript.
+- Write for someone who was not there.
+- Keep the speaker's claims and your own view apart.
+
+## Length
+
+No firm figure found. Much shorter than the source.
+
+## Check before you send
+
+- [ ] Is each claim credited?
+- [ ] Would a reader who missed the talk understand it?
+- [ ] Does each takeaway say what to do or think?
+
+## Sources
+
+Taken from web search summaries on 2026-12-31. The pages were not read in full.
+
+- [Programming Insider: talks into recap articles](https://programminginsider.com/how-to-turn-conference-talks-and-webinars-into-recap-articles/)
+- [Lumen: summaries in technical writing](https://courses.lumenlearning.com/suny-technicalwriting/?p=81)

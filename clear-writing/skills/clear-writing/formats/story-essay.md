@@ -12,3 +12,26 @@
 - **Cut to a new section at a turn,** not when the topic is used up.
 - **Let the writer's own doubts in,** in the first person.
 - Use only real scenes and quotes. Ask the writer for missing details.
+
+## Added from outside guides
+
+- After the opening scene, add one paragraph that says what the story is about and why it matters.
+- Build on scene, people who say things, time and a change in someone.
+- End by returning to the opening scene or person.
+
+## Length
+
+No firm figure found. The two samples are long (about 5,000 words or more).
+
+## Check before you send
+
+- [ ] Does the reader know by the fourth paragraph why to go on?
+- [ ] Is every scene and quote real?
+- [ ] Does the ending connect to the start?
+
+## Sources
+
+Taken from web search summaries on 2026-12-31. The pages were not read in full.
+
+- [Ohio State: feature article organization](https://ohiostate.pressbooks.pub/stratcommwriting/chapter/feature-article-organization/)
+- [LibreTexts: feature story structures](https://human.libretexts.org/Courses/Southern_Illinois_University/The_OER_Guide_to_Media_Writing/06%3A_Writing_Feature_News/6.02%3A_Feature_news_story_structures)

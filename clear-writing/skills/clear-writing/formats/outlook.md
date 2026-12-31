@@ -13,3 +13,27 @@
 - **Say what the reader will see:** concrete effects on budgets, work or decisions.
 - **Order several effects** with "first" and "second".
 - **End each section on what those who do well will do.**
+
+## Added from outside guides
+
+- Make each prediction checkable: what will happen, by when.
+- Say how sure you are. A range is more honest than one exact number.
+- Show the reasoning, including how often such things happened before.
+- Leave out a prediction you have no basis for.
+
+## Length
+
+No firm figure found.
+
+## Check before you send
+
+- [ ] Could a reader check each prediction later?
+- [ ] Does each one have a date and a level of certainty?
+- [ ] Is the reason next to the claim?
+
+## Sources
+
+Taken from web search summaries on 2026-12-31. The pages were not read in full.
+
+- [Forecasting without prophecy](https://dev.to/alex_chernysh/forecasting-without-prophecy-a-plain-text-discipline-5h9c)
+- [DataJournalism: predictive journalism](https://datajournalism.com/read/longreads/the-dos-and-donts-of-predictive-journalism)
