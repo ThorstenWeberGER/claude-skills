@@ -4,7 +4,7 @@ A voice sets words, sentence building, sentence length, humour and suspense. A f
 
 **Priority.** The format wins on structure. The voice wins on wording. The user's fixed bans (`references/DONTS.md`, `inputs/voice-sample.md`, no em dashes) always win.
 
-**Default.** If the user names no voice, use `en/own.md`.
+**Default.** If the user names no voice, use `en/own.md`. For a German text, use `de/klartext.md` and say so.
 
 **Draft voices** have fewer than three texts behind them. Say so when one is used.
 
@@ -23,4 +23,10 @@ A voice sets words, sentence building, sentence length, humour and suspense. A f
 
 `check.py --house economist|ft|reuters|hbr` checks what can be counted for those four. Add `--format NAME` so the format decides bullets and subheads. See `choosing-a-publication.md` and `publication-method.md`.
 
-A new voice is one new file and one row here. Another language gets its own folder next to `en/`.
+## German (`de/`)
+
+| Voice | File | Based on |
+|---|---|---|
+| Klartext | `klartext.md` | brand eins and Business Punk (6 articles each), Neue Narrative headlines only (draft) |
+
+A new voice is one new file and one row here. Another language gets its own folder next to `en/` and `de/`.
