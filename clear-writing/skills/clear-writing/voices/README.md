@@ -20,7 +20,7 @@ A voice sets words, sentence building, sentence length, humour and suspense. A f
 | Harvard Business Review | `hbr.md` | 5 articles |
 | Personal essay | `personal-essay.md` | 10 texts: Psyche, Longreads, Boris Cherny |
 | IBM Think | `ibm-think.md` | 3 articles |
-| The Pragmatic Engineer | `pragmatic-engineer.md` | 2 texts (draft) |
+| The Pragmatic Engineer | `pragmatic-engineer.md` | 9 measured texts, 2 read |
 
 `check.py --house economist|ft|reuters|hbr` checks what can be counted for those four. Add `--format NAME` so the format decides bullets and subheads. See `choosing-a-publication.md` and `publication-method.md`.
 
