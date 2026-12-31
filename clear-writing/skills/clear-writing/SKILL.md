@@ -3,9 +3,9 @@ name: clear-writing
 description: |
   Applies structure, plain-wording, style and anti-AI-slop rules to English
   prose, and verifies mechanically that they were applied. Covers drafts,
-  summaries, management emails, client notes, short articles, README and docs
-  pages, PR descriptions and chat replies. Offers article formats (opinion
-  column, news explainer, takeaway post, roundup, outlook, essay and more) and
+  summaries, management emails, client notes, articles, README and docs
+  pages, PR descriptions and chat replies. Offers formats (sharing
+  a source, sharing an idea, explainer, project story) and
   voices (Economist, FT, Reuters, HBR, IBM Think, Pragmatic
   Engineer, personal essay, or the user's own). Use when asked to write, draft,
   summarize, edit, review, tighten, clean up, de-slop or restructure written

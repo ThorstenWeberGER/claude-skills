@@ -112,7 +112,7 @@ Say what you want in plain words. The table shows a phrase that picks each forma
 | A short article or docs page | "write this up as a one-pager" | `--article-half` or `--article-full` | Genre-routed subheads |
 | For a mixed international team | add "for the international team" | `--nonnative` | Phrasal verbs, idioms, tense stacks |
 | A certain voice | "in the Economist voice" | `--house economist\|ft\|reuters\|hbr` for those four | See `voices/README.md` |
-| A certain format | "as a news explainer" | none | See `formats/README.md` |
+| A certain format | "as an explainer" | none | See `formats/README.md` |
 | A README / install doc / meeting notes | "use the template" | none | See `templates/` |
 
 Flags combine, as in `--client --nonnative` or `--article-full --nonnative`. The exception is `--client` with `--email`: the email caps belong to the management-summary variant, so `check.py` asks you to drop `--email`.

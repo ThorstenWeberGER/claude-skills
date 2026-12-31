@@ -1,6 +1,6 @@
-# Format: short article (half page to full page)
+# Article layout: headline, subheads, bullets
 
-A standalone piece: project write-up, internal blog post, docs page, one-pager.
+Use this on top of a format when a text is half a page to a full page. It is not a format of its own.
 
 ## Short article (half page to full page)
 

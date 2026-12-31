@@ -1,6 +1,6 @@
 # Voice: the tech newsletter from Gergely Orosz
 
-**Status:** draft: two texts from one tech newsletter. Read, not measured. Rules only, no text quoted. Dashes and rare words are not copied. Layout from these samples sits in `../../formats/` (takeaway post, practical guide).
+**Status:** draft: two texts from one tech newsletter. Read, not measured. Rules only, no text quoted. Dashes and rare words are not copied. Layout from these samples sits in `../../formats/` (sharing a source).
 
 ## Words
 

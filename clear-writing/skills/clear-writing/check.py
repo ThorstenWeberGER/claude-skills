@@ -272,12 +272,12 @@ SOURCES = {
     "email <=5 sentences":          "formats/management-summary.md: Email variant",
     "email subject CATEGORY tag":   "formats/management-summary.md: Email variant",
     "email subject line":           "formats/management-summary.md: Email variant",
-    "headline":                     "formats/short-article.md: Short article, headline",
-    "headline 5-10 words":          "formats/short-article.md: Short article, rule 1",
-    "half page 150-300 words":      "formats/short-article.md: Short article, length table",
-    "full page 400-700 words":      "formats/short-article.md: Short article, length table",
-    "half page: no subheadings":    "formats/short-article.md: Short article, length table",
-    "section >=40 words":           "formats/short-article.md: Short article",
+    "headline":                     "references/article-layout.md: Short article, headline",
+    "headline 5-10 words":          "references/article-layout.md: Short article, rule 1",
+    "half page 150-300 words":      "references/article-layout.md: Short article, length table",
+    "full page 400-700 words":      "references/article-layout.md: Short article, length table",
+    "half page: no subheadings":    "references/article-layout.md: Short article, length table",
+    "section >=40 words":           "references/article-layout.md: Short article",
     "length preserved":             "SKILL.md: Style-only mode",
     "structure preserved":          "SKILL.md: Style-only mode",
     "naming contexts excluded":     "check.py: under_judgment()",
@@ -1247,7 +1247,7 @@ def run(raw, opts):
             r.fail("email subject CATEGORY tag",
                    "expected one of " + "/".join(t.rstrip(':') for t in CATEGORY_TAGS))
 
-    # --- conditional: article layout (formats/ short article) -----------
+    # --- conditional: article layout (references/article-layout.md) -----------
     if opts.article_half or opts.article_full:
         n = len(all_words)
         subs = [h for lvl, h in hs if lvl >= 2]

@@ -33,16 +33,16 @@ Show only the result, unless the user asks to see all six.
 
 | Type | The headline promises | Example | Fits |
 | --- | --- | --- | --- |
-| Cost | what it costs and what you get | What a new data platform really costs | practical guide, explainer |
-| Best of | which option is best | The five tools our team keeps | roundup, recommendation |
-| How to | how to get a result | How to keep code reviews short | practical guide |
-| Problem | why something fails | Seven reasons dashboards go unused | opinion, practical guide |
-| Benefit | what the reader gains | What tests give you on a Monday morning | short article |
-| Definition | what a thing is | What a data warehouse does | news explainer, idea essay |
-| Pros and cons | both sides and a verdict | Serverless: what helps and what hurts | opinion, short article |
-| Myth | a common belief that is wrong | Five myths about data quality | opinion, roundup |
-| Review | an honest test | One month with a new editor | recommendation |
-| Comparison | a choice between options | Power BI or Superset for a small team | practical guide |
+| Cost | what it costs and what you get | What a new data platform really costs | explainer |
+| Best of | which option is best | The five tools our team keeps | sharing a source |
+| How to | how to get a result | How to keep code reviews short | project story |
+| Problem | why something fails | Seven reasons dashboards go unused | sharing an idea, project story |
+| Benefit | what the reader gains | What tests give you on a Monday morning | project story |
+| Definition | what a thing is | What a data warehouse does | explainer, sharing an idea |
+| Pros and cons | both sides and a verdict | Serverless: what helps and what hurts | sharing an idea |
+| Myth | a common belief that is wrong | Five myths about data quality | sharing an idea |
+| Review | an honest test | One month with a new editor | sharing a source |
+| Comparison | a choice between options | Power BI or Superset for a small team | explainer |
 
 ## Hook types
 

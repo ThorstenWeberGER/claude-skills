@@ -19,13 +19,11 @@ A format sets the parts of a text, their order and its length. A voice (`../voic
 
 | Format | For |
 |---|---|
-| `short-article.md` | half page to full page: write-up, one-pager, internal post |
-| `opinion-column.md` | arguing your own view |
-| `takeaway-post.md` | lessons from a talk, podcast or article |
-| `practical-guide.md` | teaching the reader to do something better |
-| `roundup.md` | several stories or updates in one |
-| `news-explainer.md` | something new, and why it matters |
-| `outlook.md` | what will change, and how to prepare |
-| `idea-essay.md` | explaining an idea |
-| `story-essay.md` | a true story with a question behind it |
-| `recommendation.md` | why something is worth reading |
+| `sharing-a-source.md` | something you read, watched or heard |
+| `sharing-an-idea.md` | explaining an idea or arguing your view |
+| `explainer.md` | something new or coming, and why it matters |
+| `project-story.md` | your own project and what you learned |
+
+**LinkedIn post:** use the `linkedin-posts` skill.
+
+For headline, subheads and bullets in a half to full page, add `../references/article-layout.md`.
