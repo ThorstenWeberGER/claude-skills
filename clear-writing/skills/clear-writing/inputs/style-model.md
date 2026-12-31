@@ -2,6 +2,8 @@
 
 Styles the user likes and asked the skill to use. **None of this is the user's own writing.** `voice-sample.md` holds that.
 
+Read **Words and sentences** first, then the one section that fits the task.
+
 | Writing task | Section |
 |---|---|
 | Article, column or post that argues the writer's view | Personal opinion column |
@@ -10,6 +12,40 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 | Newsletter or post that collects several stories or updates | Roundup |
 | Article that explains a news event and what experts make of it | News explainer |
 | Article or post that says what will change and how to prepare | Outlook |
+| Essay that explains an idea | Idea essay |
+| True story with a question behind it | Story essay |
+| A few lines on why something is worth reading | Recommendation |
+
+## Words and sentences
+
+This matters more than structure and headings. It applies to every section below.
+
+**Evidence:** six magazine articles the user pointed to, measured on 2026-12-31. Three explain ideas or give advice, three are essays and reading picks.
+
+### Word level
+
+- Write the plain adult English of the story essays: in them, 11 to 14% of words have three or more syllables, and a word averages about 4.5 letters.
+- The two idea essays were harder (19 to 22%). Do not copy that level.
+- Pick concrete words: things, people, actions. Use a strong verb before adding an adverb.
+- Use the everyday word. Where a hard term is needed, explain it once in the same sentence.
+
+### How sentences are built
+
+- **Important first** when explaining: who does what at the start, detail after it.
+- **One main idea per sentence.** Add detail after the main clause, not in front of it.
+- **Vary the length.** The samples have a median of 16 to 19 words. 7 to 22% of sentences have 8 words or fewer, and 19 to 28% have more than 25. After two or three long ones, write a short one. The skill's 25-word check still applies.
+- Starting a sentence with And, But or So is fine, now and then.
+
+### Interest and suspense
+
+For articles and essays only, never for emails or reports.
+
+- **Open in a concrete moment:** a scene, a person, something odd that happened.
+- **Raise a question and answer it later.** Tell the reader enough to want the answer.
+- **Put the surprise at the end** of the sentence or paragraph. This is the one exception to important first.
+- **Follow a long build with a short sentence** that turns it.
+- **Show doubt** where the writer has it, and keep both sides open for a while.
+- **End on the answer, or say plainly that there is none,** and return to the opening.
 
 ## Personal opinion column
 
@@ -72,7 +108,7 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 
 **When to apply:** writing an article that teaches the reader how to do something better, such as writing, reviewing or running a meeting. Not for technical setup docs or READMEs, which follow `templates/`.
 
-**Evidence:** one sample, part of a tech author's article on writing well. The rules come from reading it. Sentence and paragraph lengths were not measured.
+**Evidence:** two samples, a tech author's article on writing well and a magazine guide on living on less. The rules come from reading it. Sentence and paragraph lengths were not measured.
 
 ### Structure
 
@@ -81,6 +117,8 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 - **Show the process as a short list,** each step a label and one sentence.
 - **Give the methods as a numbered list.** Start each with a short instruction, then the reason, then an example.
 - **Use subheadings** that say what each part is about.
+- **A personal story can open a long guide:** the problem the writer had, then what they found out.
+- **Show the method through several real people,** one line each.
 
 ### Sentences and tone
 
@@ -179,3 +217,38 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 - **Quotes you do not have.** Never invent a quote or expert.
 - **Figures of speech** and rare words.
 - **Its facts, names and phrases.** Borrow the moves, never the wording.
+
+## Idea essay
+
+**When to apply:** writing an essay that explains an idea or argues how to see something.
+
+**Evidence:** two magazine essays by subject experts.
+
+- **Open with one picture** (an old story, or an imagined scene with a few people) and use it again later.
+- **Ask the question** the essay answers, in plain words, early.
+- **Define each term** when it appears, then give an everyday example.
+- **Give the research, then what it looks like** in one person's life.
+- **Meet the obvious objection** before the end.
+
+## Story essay
+
+**When to apply:** telling a true story that leads to a larger question.
+
+**Evidence:** two long magazine essays.
+
+- **Start in a scene** with a date or place, something people said, and one detail that does not fit.
+- **Tell it in order,** and step back for background only when the reader wants it.
+- **Show people through what they do and say,** with small physical details.
+- **Cut to a new section at a turn,** not when the topic is used up.
+- **Let the writer's own doubts in,** in the first person.
+- Use only real scenes and quotes. Ask the writer for missing details.
+
+## Recommendation
+
+**When to apply:** a short note on why an article, book or talk is worth the time.
+
+**Evidence:** one sample, a list of editors' yearly reading picks.
+
+- **Start with what caught the writer's eye,** often a surprising fact or a question to the reader.
+- **Say what the piece is about** without giving away the ending.
+- **Add one short quote** from it, and end on why it stays with the writer.
