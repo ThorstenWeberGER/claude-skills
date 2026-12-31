@@ -22,7 +22,9 @@ Every path and command below is relative to this skill's folder: `${CLAUDE_PLUGI
 
 ## Pick the mode first
 
-**Style-only mode** is the default for ordinary writing and for editing the user's own text. Runs three things and nothing else:
+**First ask: does the text already exist?** Editing the user's text is style-only mode. Writing a new text is full mode.
+
+**Style-only mode** is for editing text the user already has. It runs three things and nothing else:
 
 - `references/foundations.md` → **the plain-wording section only** (words, sentences, paragraphs). Not the point-finding, pain-point, or pyramid sections.
 - `references/DONTS.md`
@@ -32,9 +34,11 @@ Every path and command below is relative to this skill's folder: `${CLAUDE_PLUGI
 
 Verify with `python3 check.py DRAFT.md --compare ORIGINAL.md`, which fails if the draft lost more than 15% of the original's words. That guard exists because silent compression is this mode's characteristic failure.
 
-**Full mode** applies only when the user asks for a deliverable with a shape: a summary, a recommendation, a status update for a decision-maker, a structured article, a README. Then run the full pass order below.
+**Full mode** is for every new text ("write X", "draft", "summarize") and for an edit that asks for a new shape ("turn this into a one-pager"). Run the full pass order below: format, voice, headline step where the text has a headline or hook, and the second reader.
 
-**When in doubt, style-only.** "Write X," "clean this up," "does this read well," "make it sound like me" are all style-only. Full mode needs an actual signal: "summarize," "recommend," "write the update for my boss," "turn this into a one-pager."
+**Chat replies and short notes stay light,** also when new: a few lines to a colleague, or an answer in the chat. Use plain wording, `DONTS.md` and `humanizer.md`. No format, no questions, no second reader.
+
+**When in doubt about an existing text, style-only.** "Clean this up," "does this read well," "make it sound like me" change the wording and keep the shape.
 
 ## Full-mode pass order
 

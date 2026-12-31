@@ -57,11 +57,11 @@ Paths in this file are relative to the plugin folder `clear-writing/`. Paths ins
 
 ## 1. Pick the mode first
 
-The skill runs in one of two modes, and picking the wrong one is the most common way to get an unwanted result. **Style-only is the default, because compression is the failure mode people don't ask for.** When in doubt the skill picks style-only. Full mode needs an explicit signal.
+The skill runs in one of two modes, and picking the wrong one is the most common way to get an unwanted result. **Editing your own text is style-only, because compression is the failure mode people don't ask for.** A new text runs in full mode. Chat replies and short notes stay light.
 
-| | **Style-only** (default) | **Full** |
+| | **Style-only** | **Full** |
 |---|---|---|
-| Trigger | "write X", "clean this up", "does this read well", "make it sound like me" | "summarise", "recommend", "write the update for my boss", "turn this into a one-pager" |
+| Trigger | "clean this up", "does this read well", "make it sound like me" | "write X", "summarise", "write the update for my boss", "turn this into a one-pager" |
 | Runs | plain wording + `DONTS.md` + `humanizer.md` | the whole pass order |
 | Restructures? | **No.** No reordering, no compressing, no cutting, no merging paragraphs, no imposed format | Yes, that is the job |
 | Verify with | `check.py DRAFT.md --compare ORIGINAL.md` | flags matching the format |
