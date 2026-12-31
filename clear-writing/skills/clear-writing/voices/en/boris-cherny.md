@@ -1,4 +1,4 @@
-# Voice: Boris Cherny
+# Voice: the blog of Boris Cherny
 
 **Status:** draft: one blog essay (1,716 words, 74 sentences). Rules only, no text quoted.
 
