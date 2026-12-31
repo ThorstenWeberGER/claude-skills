@@ -82,6 +82,17 @@ else
   echo "  FAIL    house-reuters.md: median $rmed outside reuters range"; rc=1
 fi
 
+# A chosen format owns layout: a list must not fail an Economist-voice draft.
+printf '# A plan\n\n- First step\n' > /tmp/fmt-$$.md
+bare=$(python3 check.py /tmp/fmt-$$.md --house economist 2>&1 | grep -c '^  FAIL    economist: no bullets')
+fmt=$(python3 check.py /tmp/fmt-$$.md --house economist --format practical-guide 2>&1 | grep -c '^  REVIEW  economist: no bullets')
+rm -f /tmp/fmt-$$.md
+if [ "$bare" = "1" ] && [ "$fmt" = "1" ]; then
+  echo "  pass    --format turns the bullet ban into a review"
+else
+  echo "  FAIL    --format: expected 1 FAIL bare and 1 REVIEW with a format, got $bare and $fmt"; rc=1
+fi
+
 echo "=== house voices: each draft fits its own profile best ==="
 # The discriminating property. A voice guide that cannot tell its four voices
 # apart is decoration, so every fixture is scored against all four profiles and
@@ -171,26 +182,25 @@ n = sum(len(e["expected_behavior"]) for e in d)
 print(f"  pass    evals.json: {len(d)} cases, {n} assertions, all input files present")
 EOF
 
-echo "=== measured numbers live in exactly one reference file ==="
-# house-styles.md used to restate house-voices.md's measurements. A review found
-# it stale on three figures check.py had already moved, and the drift test could
-# not see it: its anchors point at the file that was being kept current. So the
-# guard is structural. Only house-voices.md may carry a measurement table row.
+echo "=== measured numbers live only in the voice files ==="
+# A second copy of the publication measurements once went stale on three figures,
+# and the drift test could not see it. So the guard is structural: only voices/en/
+# may carry a measurement table row.
 dup=0
-for f in references/house-styles.md references/formats.md references/foundations.md; do
+for f in voices/README.md voices/choosing-a-publication.md formats/*.md references/foundations.md; do
   n=$(grep -cE '^\| (Sentence median|Em dashes|Over 25 words|Semicolons) \|' "$f")
   if [ "$n" != "0" ]; then
-    echo "  FAIL    $f carries $n measurement row(s); house-voices.md owns those"
+    echo "  FAIL    $f carries $n measurement row(s); voices/en/ owns those"
     dup=1
   fi
 done
-own=$(grep -cE '^\| (Sentence median|Em dashes|Over 25 words)' references/house-voices.md)
+own=$(cat voices/en/*.md | grep -cE '^\| (Sentence median|Em dashes|Over 25 words)')
 if [ "$own" = "0" ]; then
-  echo "  FAIL    house-voices.md carries no measurement rows; the owner moved"
+  echo "  FAIL    voices/en/ carries no measurement rows; the owner moved"
   dup=1
 fi
 if [ $dup -eq 0 ]; then
-  echo "  pass    measurements only in house-voices.md ($own rows)"
+  echo "  pass    measurements only in voices/en/ ($own rows)"
 else
   rc=1
 fi
@@ -206,7 +216,7 @@ echo "=== the skill's own files pass every check ==="
 # the HBR convention, so it fails bare and passes under --house hbr, which the
 # house-profile assertion above already checks.
 own=0
-for f in SKILL.md CHECKLIST.md references/*.md templates/*.md inputs/*.md \
+for f in SKILL.md CHECKLIST.md references/*.md templates/*.md inputs/*.md formats/*.md voices/*.md voices/en/*.md \
          evals/README.md tests/fixtures/README.md \
          ../../README.md ../../../CLAUDE.md ../../docs/v2-checklist.md \
          ../../docs/how-to-derive-a-style-guide.md \

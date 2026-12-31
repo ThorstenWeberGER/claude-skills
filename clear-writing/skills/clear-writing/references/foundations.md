@@ -1,11 +1,12 @@
 # Foundations: structure, wording, and formatting
 
-These rules apply to every piece of writing, before choosing a format (`formats.md`), adjusting for audience (`audiences.md`), or checking for violations (`DONTS.md`, `inputs/examples.md`).
+These rules apply to every piece of writing, before choosing a format (`formats/`), adjusting for audience (`audiences.md`), or checking for violations (`DONTS.md`, `inputs/examples.md`).
 
 ## Contents
 
 - Structure: lead with the point
 - Plain wording
+- Habits that help the reader
 - Headings and lists
 - Sources
 
@@ -108,6 +109,15 @@ Different target groups can produce different pain points from the same fact, so
 1. **Anchor the abstract in something specific, then generalize.** Don't describe an issue only in the abstract. Show its effect on a real person, team, or number first, and widen from there. "Our support operation experienced high call volumes due to systemic outages" says less than "Over 400 clients waited 45 minutes on hold yesterday after our main server failed." A concrete opening detail earns attention before the broader point does. (This is the journalistic narrative-lede/nut-graf move, applied at sentence scale.)
 2. **On technical topics, be precise *and* accessible.** Explain the technical term once, plainly, then use it freely. Don't avoid precision to seem approachable, and don't assume the reader already has the term. When jargon *is* the precise word, keeping it is correct; see `audiences.md` on when the plain-word rule should not apply.
 
+## Habits that help the reader
+
+- **Cut the warm-up.** Delete opening paragraphs that only lead up to the topic.
+- **Show the benefit.** Say what problem a thing solves for the reader, not only what it has.
+- **Assume the reader knows nothing about the topic, and is not stupid.**
+- **Do not lecture.** Saying where you got it wrong persuades better than telling the reader what to do.
+
+Source: [takeoff: writing good texts](https://www.takeoffpr.com/blog/gute-texte-schreiben), tips taken from Ann Handley's book *Everybody Writes*.
+
 ## Headings and lists
 
 1. **Headings tell the reader what's coming.** A heading should let someone decide whether to read the section at all, before they read it. Clear beats clever.
@@ -170,7 +180,7 @@ All rules are original synthesis. Quoted fragments are under 15 words and attrib
   - **A rhetorical question can carry a structural pivot** ("Has the policy worked?" turns description into assessment).
   - **A single sentence fragment for comic timing is legitimate** ("Which is in Munich."), consistent with `humanizer.md`'s caveat that a row of fragments is the tell, not one.
 
-  Four rules were corrected against this material: the subhead table, convert-series-to-lists, the pyramid rule's scope (now three registers), and rule 4 on abbreviations. The headline rule was corrected and then partly reverted; see `formats.md`, where a single 4-word outlier briefly overturned a range that four samples then vindicated.
+  Four rules were corrected against this material: the subhead table, convert-series-to-lists, the pyramid rule's scope (now three registers), and rule 4 on abbreviations. The headline rule was corrected and then partly reverted; see `formats/`, where a single 4-word outlier briefly overturned a range that four samples then vindicated.
 
 - **The Financial Times is now partly primary.** Four articles supplied as PDFs (two news, one world report, one long read on AI-generated financial scams) and measured: ~3,400 words of body prose, 130 usable sentences.
 
@@ -188,7 +198,7 @@ All rules are original synthesis. Quoted fragments are under 15 words and attrib
 
   - **The 25-word threshold is weaker than one publication suggested.** Two quality broadsheets exceed it routinely: a fifth of Economist sentences, around half of FT's. Rule 8's threshold is a prompt to look at a sentence, and nothing more. Do not treat it as a ceiling.
   - **Em dashes are more common in the FT** than the Economist, at roughly one per 214 words. Across both publications the mark is unremarkable in professional prose. This is now two independent sources confirming that `humanizer.md`'s dash ban is a voice preference for this user, not a quality standard.
-  - **Headline conventions differ by publication, and the difference is instructive.** FT headlines are longer and fully informational: "Russian 'double-tap' attack on Ukrainian shopping mall kills at least 16" tells you the whole story. Economist headlines are shorter and allusive ("Why everybody hates Palantir") and lean on the standfirst to deliver the point. Both pair a headline with a standfirst; they divide the labour differently. See `formats.md`.
+  - **Headline conventions differ by publication, and the difference is instructive.** FT headlines are longer and fully informational: "Russian 'double-tap' attack on Ukrainian shopping mall kills at least 16" tells you the whole story. Economist headlines are shorter and allusive ("Why everybody hates Palantir") and lean on the standfirst to deliver the point. Both pair a headline with a standfirst; they divide the labour differently. See `formats/`.
 
 - **HBR is now primary, and it exposed three defects in our own checker.** Five articles measured: three magazine features, one digital article, and one curated-tips list. 14,557 words, 665 sentences.
 
@@ -223,7 +233,7 @@ All rules are original synthesis. Quoted fragments are under 15 words and attrib
   - **A bulleted summary block above every article.** 3-4 bullets, 6-17 words each, median 11. It is a BLUF summary: the news, the mechanism, the consequence.
   - **All-caps crossheads in longer pieces**, 5-6 words each ("LARGER VEHICLES, OTHER STICKING POINTS").
 
-  This is the third time in this project that a finding held across two sources and then broke on the third. The correct generalisation is narrower: **magazine and broadsheet features, leaders and news avoid subheads and bullets; wire copy uses both**, because it is written to be scanned and re-cut by subscribing editors. That is exactly the split `formats.md` routes on, so the genre rule is confirmed even as the universal claim fails.
+  This is the third time in this project that a finding held across two sources and then broke on the third. The correct generalisation is narrower: **magazine and broadsheet features, leaders and news avoid subheads and bullets; wire copy uses both**, because it is written to be scanned and re-cut by subscribing editors. That is exactly the split `formats/` routes on, so the genre rule is confirmed even as the universal claim fails.
 
   | Measure | Economist (9 excerpts) | FT (4 articles) | Reuters (4 articles) |
   |---|---|---|---|

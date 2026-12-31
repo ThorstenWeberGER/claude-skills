@@ -1,6 +1,6 @@
 # Audiences: what changes when the reader changes
 
-Deltas only: what differs from `foundations.md`, which still applies underneath. Audience is a separate axis from format: a management summary can go to a CTO or to a client, so read this alongside `formats.md` rather than instead of it.
+Deltas only: what differs from `foundations.md`, which still applies underneath. Audience is a separate axis from format: a management summary can go to a CTO or to a client, so read this alongside `formats/` rather than instead of it.
 
 - **[Decision-maker](#decision-maker)** (manager, exec, budget holder)
 - **[Technical peer](#technical-peer)** (PR descriptions, RFCs, design docs, ADRs)
@@ -23,7 +23,7 @@ Deltas only: what differs from `foundations.md`, which still applies underneath.
 
 ## Decision-maker
 
-Fully covered by `formats.md` → Management summary. Nothing to add here: BLUF, one ask, triage under constraint, and the paired email variant are the deltas.
+Fully covered by `formats/` → Management summary. Nothing to add here: BLUF, one ask, triage under constraint, and the paired email variant are the deltas.
 
 ---
 
