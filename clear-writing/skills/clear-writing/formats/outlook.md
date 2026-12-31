@@ -17,7 +17,6 @@
 ## Added from samples
 
 - Close each reasoning paragraph on one short, firm sentence.
-
 - Say at the start what the predictions rest on, and their limits.
 - Number the trends. End each with one clearly marked prediction and a date.
 
