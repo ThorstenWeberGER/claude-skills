@@ -37,6 +37,8 @@ If another skill, such as `linkedin-posts:post-writing`, loads this one for its 
 
 **Do not restructure in this mode.** Don't reorder to lead with the point, don't compress, don't cut content, don't merge or split paragraphs, don't impose a format, don't add a summary or an email variant. Change wording; remove slop; leave the shape alone. If the structure genuinely hurts the text, say so in one sentence and let the user decide. Don't act on it.
 
+**Check the benefit.** If the text argues or asks for something, see whether the reader learns early what they get from it. If the benefit is missing or comes late, say so in one sentence and point to where it is now. Don't move it or write one in.
+
 Verify with `python3 check.py DRAFT.md --compare ORIGINAL.md`, which fails if the draft lost more than 15% of the original's words. That guard exists because silent compression is this mode's characteristic failure.
 
 **Full mode** is for every new text ("write X", "draft", "summarize") and for an edit that asks for a new shape ("turn this into a one-pager"). Run the full pass order below: format, voice, headline step where the text has a headline or hook, and the second reader.
@@ -50,7 +52,7 @@ Verify with `python3 check.py DRAFT.md --compare ORIGINAL.md`, which fails if th
 1. **`references/foundations.md`**. Always. Find the strongest point (clustering related findings before ranking them), work out why it matters to this specific reader, then lead with it. Plus plain wording, sentence and paragraph limits, headings and lists.
 2. **`formats/`**. What goes where: parts, order, length. Pick one from `formats/README.md`.
 3. **`voices/`**. How it sounds. Pick one from `voices/README.md`; with no name given, use `voices/en/own.md`. For Economist, FT, Reuters or HBR, also run `check.py --house economist|ft|reuters|hbr --format NAME`, where NAME is the format file's name.
-   For a text that argues for something, fill in the table in `references/benefits.md` first. For a headline or a hook, read `references/headlines.md`: write six, challenge them, present three. For a social media post, read `references/length.md`.
+   For a text that argues or asks for something, first fill in the reader profile and the argument in `references/argument.md`, then the table in `references/benefits.md`. For a headline or a hook, read `references/headlines.md`: write six, challenge them, present three. For a social media post, read `references/length.md`.
 4. **`references/audiences.md`**. What changes for this reader: technical peer, external client, non-native English readers. Also the rule for when a technical term is the *right* choice rather than jargon to be replaced. Skip if the audience is a decision-maker, because `formats/management-summary.md` already covers that.
 5. **`references/DONTS.md`** and **`inputs/examples.md`**. Check against known violations. If you catch a new one this conversation and the user confirms it's worth keeping, append it to `clear-writing/skills/clear-writing/references/DONTS.md` in the `claude-skills` repo and commit it. Never edit the installed copy: the next plugin update replaces it. If that repo is not open, give the user the line to add. Only add to `inputs/examples.md` if the pair is real, never invented.
 6. **`references/humanizer.md`**. Final pass for AI-writing tells. If the user's own writing is in this conversation, match its voice per that file's opening section.
@@ -70,7 +72,7 @@ finding leads back to the guidance. `python3 check.py --rules` prints the whole
 check-to-rule map plus the judgment-only rules no check covers.
 
 - **`check.py` decides everything mechanical:** 26 checks on a plain draft and up to 40 with flags, including the literal em-dash scan, sentence and paragraph limits, passive constructions, noun strings, hidden verbs, the AI-tell and buzzword lists, plus conditional checks for summary word counts, email variant limits, article layout, client-facing promises, and non-native readability. Run it with the flags for what you're writing. Every FAIL gets fixed; every REVIEW gets a recorded decision.
-- **`CHECKLIST.md`'s steps 1-6 cover the judgment calls** no script can make: is this the strongest point, did the three-why chain run, is the triage stated, was uncertainty preserved, do the four jargon tests pass for this reader, and, the item most likely to catch something real, was any fact, number, or date added or dropped.
+- **`CHECKLIST.md`'s steps 1-6 cover the judgment calls** no script can make: is this the strongest point, did the why chain run, is the triage stated, was uncertainty preserved, do the four jargon tests pass for this reader, and, the item most likely to catch something real, was any fact, number, or date added or dropped.
 
 **When you report back, say what you ran and what it returned.** Not "applied the clear-writing skill", which is exactly the phrasing that let unenforced passes go unnoticed.
 

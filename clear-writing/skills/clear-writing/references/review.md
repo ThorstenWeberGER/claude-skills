@@ -35,7 +35,7 @@ In style-only mode the review changes nothing by itself. Show the findings and l
 > 4. **Structure.** Does each part have one job, in an order the reader can follow? Can the reader scan it?
 > 5. **Readability.** Long or packed sentences, repetition, text that can go.
 > 6. **Format and voice.** Where does the text break the chosen files?
-> 7. **Challenge.** What would a skeptical reader doubt or ask? Which claim has no support?
+> 7. **Challenge.** What would a skeptical reader doubt or ask? Which claim has no support? Is the strongest objection or other option answered?
 >
 > Return a verdict in one sentence: ready, or not ready and why. Then at most 5 findings, most serious first. For each: the quoted words, the problem for this reader, a suggested fix, and **must fix** or **could fix**. Invent no facts, numbers or examples. Where something is missing, ask the author for it.
 

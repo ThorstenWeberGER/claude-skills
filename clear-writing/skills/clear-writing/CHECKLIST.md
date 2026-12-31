@@ -63,8 +63,9 @@ If you have no file to check (the draft is going straight into chat), write it t
 
 ## Step 2: why this reader cares (from `foundations.md`)
 
+- [ ] **If a new text argues or asks for something: are the reader profile and the five argument steps done** (`references/argument.md`)? Is the profile shown with the draft, the claim backed by proof, and a real objection answered?
 - [ ] **Is the audience named specifically?** Not "stakeholders" or "the team". Name finance leadership, the on-call engineer, this client.
-- [ ] **Did the three-why chain run for that audience?** "Why does this matter to them?" three times, until you reach the goal they have and the obstacle blocking it.
+- [ ] **Did the why chain run for that audience?** "Why does this matter to them?" up to five times, until you reach the goal they have and the obstacle blocking it (`benefits.md`).
 - [ ] **Is the point framed as something they have a stake in**, rather than stated as a bare fact?
 - [ ] **If this goes to more than one audience: did you run the chain separately for each?** The same fact produces different pain points.
 

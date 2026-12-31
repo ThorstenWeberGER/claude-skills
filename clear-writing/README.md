@@ -179,6 +179,7 @@ skills/clear-writing/
 │   ├── audiences.md      deltas per reader + when jargon is correct
 │   ├── DONTS.md          growing list of specific things to avoid
 │   ├── benefits.md       problem and benefit of every point, before writing
+│   ├── argument.md       reader profile and argument, before writing
 │   ├── headlines.md      headlines and hooks: write six, present the best three
 │   ├── review.md         a fresh agent challenges the draft
 │   └── humanizer.md      final anti-AI-slop pass
@@ -260,7 +261,7 @@ This single blind spot caused twelve false positives during development, each pa
 
 ### `CHECKLIST.md`: judgment
 
-Six steps no script can decide: is this the strongest point, did the three-why chain run, is the triage stated, was uncertainty preserved, do the four jargon tests pass for this reader, and was any fact, number, or date added or dropped.
+Six steps no script can decide: is this the strongest point, did the why chain run, is the triage stated, was uncertainty preserved, do the four jargon tests pass for this reader, and was any fact, number, or date added or dropped.
 
 That last step is the one most likely to catch something real. It has caught a genuine error three times, including a vague source reference ("approximately last Tuesday") silently rewritten as a specific date, which had survived two earlier review passes.
 

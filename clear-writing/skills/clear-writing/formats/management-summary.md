@@ -4,7 +4,7 @@ For anything a decision-maker reads to act on. Always paired with an email varia
 
 ## Management summary
 
-For anything read by a decision-maker who needs the point before the detail.
+For anything read by a decision-maker who needs the point before the detail. For a recommendation or decision, fill in `../references/argument.md` first. The strongest objection gets one sentence in the full version.
 
 1. **BLUF (Bottom Line Up Front).** The first sentence is the conclusion, recommendation, or ask. A reader who stops after sentence one should still know what you want from them.
 2. **Situation → Complication → Solution.** After the BLUF sentence, give just enough of: what's the situation, what's the problem, what's proposed, in that order, each in one or two sentences.

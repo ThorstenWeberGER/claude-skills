@@ -1,6 +1,6 @@
 # Format: sharing an idea
 
-**When to apply:** explaining an idea or arguing your view.
+**When to apply:** explaining an idea or arguing your view. Fill in `../references/argument.md` first.
 
 **Evidence:** two magazine essays on ideas and two opinion columns.
 

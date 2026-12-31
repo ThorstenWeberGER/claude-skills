@@ -68,18 +68,9 @@ Once you've found the point this way, feed it into the pyramid: that point goes 
 
 A correctly identified point can still fall flat if it's stated as a fact rather than as something the reader has a stake in. Before leading with the point, translate it into the target group's pain point:
 
-1. State the point in one sentence, naming the specific target group (not "people" or "the team", but the actual audience: finance leadership, the on-call engineer, a specific customer segment).
-2. Ask "why does this matter to [that group]?" and answer in one sentence.
-3. Ask "why does *that* matter to them?" of your own answer.
-4. Ask a third time. Three rounds is usually enough to move past a restated fact and land on the actual pain point: the goal they have and the obstacle stopping them, which together explain why they'd act.
+Name the reader, state the point in one sentence, then ask why it matters to them, up to five times. `benefits.md`, "Helper: ask why, up to five times", has the steps, when to stop and a worked example. The pain point is the goal they have and the obstacle that stops them.
 
-**Worked example:**
-- Point: "Vendor B costs 18% less than the incumbent."
-- Why does that matter to finance leadership? → "It frees up budget this quarter."
-- Why does that matter to them? → "They're already over budget on tooling and need to make cuts somewhere."
-- Why does that matter to them? → "Without a cut, they have to choose between cutting tooling or cutting headcount." → *That's* the pain point: switching vendors isn't about the discount, it's the alternative to a headcount cut.
-
-Different target groups can produce different pain points from the same fact, so run the three-why chain separately for each audience the same point is going to, rather than assuming one chain covers everyone.
+Different target groups can produce different pain points from the same fact, so run the why chain separately for each audience the same point is going to, rather than assuming one chain covers everyone.
 
 **Signal this rule catches:** a point stated as a bare fact with no stake attached ("Latency increased by 200ms"); the same pitch sent to two different audiences with no change in what's emphasized; an argument that's technically true but that the specific reader has no reason to act on.
 
@@ -142,7 +133,7 @@ The plain-wording and heading/list rules are derived from primary text, retrieve
 
 The two rules under "beyond word choice" absorb a since-removed `style-general-writing.md` (its other three rules duplicated the plain-wording list above): the concrete-anchor rule generalizes the Wall Street Journal's narrative-lede/nut-graf convention, and the technical-accessibility rule generalizes the Financial Times' approach to technical topics.
 
-Method rules: "Finding the point before you lead with it" generalizes Barbara Minto's Pyramid Principle (the "so what?"/"why?" test, plus its MECE grouping requirement, which is the basis for "cluster before you rank") and its SCQA framework, together with journalism's inverted-pyramid and nut-graf convention for ranking competing points. "Identifying why the point matters to the target group" generalizes the Toyota "5 Whys" technique (cut to three rounds and aimed at audience relevance rather than root cause) and the Jobs-to-be-Done framing of a pain point as an unmet goal plus its blocking obstacle.
+Method rules: "Finding the point before you lead with it" generalizes Barbara Minto's Pyramid Principle (the "so what?"/"why?" test, plus its MECE grouping requirement, which is the basis for "cluster before you rank") and its SCQA framework, together with journalism's inverted-pyramid and nut-graf convention for ranking competing points. "Identifying why the point matters to the target group" generalizes the Toyota "5 Whys" technique (aimed at why something matters to the reader, see `benefits.md`) and the Jobs-to-be-Done framing of a pain point as an unmet goal plus its blocking obstacle.
 
 All rules are original synthesis. Quoted fragments are under 15 words and attributed.
 
