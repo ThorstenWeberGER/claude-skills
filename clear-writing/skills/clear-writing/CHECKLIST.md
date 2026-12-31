@@ -16,7 +16,7 @@ Work top to bottom. If you cannot confirm an item, say so in your response rathe
 - Step 0: run the mechanical checks
 - Step 1: the point (from `foundations.md`)
 - Step 2: why this reader cares (from `foundations.md`)
-- Step 3: format (from `formats.md`)
+- Step 3: format (from `formats/`)
 - Step 4: audience deltas (from `audiences.md`)
 - Step 5: known violations (from `DONTS.md` and `inputs/examples.md`)
 - Step 6: final pass (from `humanizer.md`)
@@ -39,7 +39,7 @@ Flags, set by what you're writing:
 | `--article-half` / `--article-full` | short article (headline length, subhead count, thin sections) |
 | `--client` | client-facing note. Adds the fix-ETA, next-update, empty-apology and vendor-blaming checks, plus its own budget of ~200 words / 12 sentences. **Do not combine with `--email`.** Those caps belong to the management-summary variant and a client note cannot meet them while satisfying `audiences.md`'s eight rules. |
 | `--nonnative` | non-native readership (phrasal verbs, idioms, tense stacks) |
-| `--house NAME` | the user asked for a specific outlet's conventions. Sets subhead/bullet policy, sentence-median and dash-rate targets from `house-styles.md`. Its dash target does **not** override the ban below. |
+| `--house NAME` | the user asked for a specific outlet's conventions. Sets subhead/bullet policy, sentence-median and dash-rate targets from `voices/en/`. Its dash target does **not** override the ban below. |
 | `--dashes-ok` | **do not use.** `inputs/voice-sample.md` shows zero em dashes across every sample, so the ban applies to this user. Only revisit if a future sample contradicts that. |
 
 Each flagged line is followed by a `rules behind the flags` footer naming the reference file and section behind it. If one reads `NO SOURCE RECORDED`, the check has no rule written down and that is itself a defect. `python3 check.py --rules` prints the full map.
@@ -67,12 +67,12 @@ If you have no file to check (the draft is going straight into chat), write it t
 - [ ] **Is the point framed as something they have a stake in**, rather than stated as a bare fact?
 - [ ] **If this goes to more than one audience: did you run the chain separately for each?** The same fact produces different pain points.
 
-## Step 3: format (from `formats.md`)
+## Step 3: format (from `formats/`)
 
 - [ ] **Right format chosen?** Management summary, short article, or plain prose under `foundations.md` alone.
 
 **If summary or report of any length:**
-- [ ] Each point opens with an outcome. Small items are merged, ranked by business impact, in business language, 10 bullets at most (`formats.md`, "Points in a summary or report").
+- [ ] Each point opens with an outcome. Small items are merged, ranked by business impact, in business language, 10 bullets at most (`formats/management-summary.md`, "Points in a summary or report").
 
 **If management summary:**
 - [ ] First sentence is the conclusion, recommendation, or ask.
@@ -89,7 +89,7 @@ If you have no file to check (the draft is going straight into chat), write it t
 
 ## Step 4: audience deltas (from `audiences.md`)
 
-- [ ] **Which profile applies?** Technical peer, external client, non-native readers, decision-maker (→ `formats.md`), or none.
+- [ ] **Which profile applies?** Technical peer, external client, non-native readers, decision-maker (→ `formats/management-summary.md`), or none.
 - [ ] **Deltas for that profile actually applied**, not just read.
 - [ ] **Run the four tests on the chat reply too, not just the draft.** A reply explaining the work is prose written for this reader. "Dogfooding" failed three of four and shipped anyway.
 - [ ] **For every technical term, run the four tests:** shared by this audience · non-substitutable without losing precision · canonical (the name in the code, API, logs) · referential not evaluative. A term failing any test gets substituted or glossed.
@@ -97,11 +97,11 @@ If you have no file to check (the draft is going straight into chat), write it t
 - [ ] **Mixed audience?** Evaluate those tests against the *least-expert reader who has to act on the text*, not the average one.
 - [ ] **Technical + non-native at once?** Keep domain nouns at full precision; simplify everything around them. The failure mode is the inverse: plain nouns wrapped in native-speaker idiom.
 
-**If a house voice was requested (`house-voices.md`):**
+**If a publication voice was requested (`voices/en/`):**
 - [ ] **Register picked before masthead, for the standfirst only.** The standfirst follows the register, not the publication: news states the next fact, a feature turns against the headline. Confirmed 6 of 6 in the FT sample. Treating this as a house difference was a recorded error. **The headline does not follow the same rule.** FT news is informational in every case, but an FT feature can be either allusive or stating, so pick the headline on whether it must survive travelling alone, not on register.
 - [ ] **Right opening move for that outlet and register?** This is the biggest single tell. Economist news leads BLUF, its Leader states the conventional thesis then turns, its feature opens on a particular. HBR names the wrong diagnosis then corrects it. Reuters packs actor, action, time and cause into sentence one.
 - [ ] **Signature device present and earning its place?** A concrete anchor that anchors nothing, a rhetorical question away from the hinge, or an antithesis whose halves say the same thing are all worse than not using the device.
-- [ ] **Nothing quoted from the guide appears in the draft.** The verbatim fragments in `house-voices.md` are graded n=1 and are there to show the move, not to be reused. Imitate the move; never the wording.
+- [ ] **Nothing quoted from the guide appears in the draft.** The verbatim fragments in `voices/en/` are graded n=1 and are there to show the move, not to be reused. Imitate the move; never the wording.
 - [ ] **An `inferred` or `not captured` row was not written as if measured.** If the draft leans on one, say so.
 
 ## Step 5: known violations (from `DONTS.md` and `inputs/examples.md`)
@@ -115,8 +115,8 @@ If you have no file to check (the draft is going straight into chat), write it t
 - [ ] **Facts audit: was any fact, number, name, date, quote, or citation added or dropped?** Both are errors. **This is the item most likely to catch a real problem.** In testing it caught a vague source reference ("approximately last Tuesday") silently rewritten as a specific date, which had survived two earlier review passes. Check dates and figures against the source explicitly, one at a time.
 - [ ] **Dash scan actually run** (script step 0, or a literal character search). The user-sample exemption is *verified*, not assumed.
 - [ ] **Voice matched against `inputs/voice-sample.md`** (or a fresher sample in this conversation, which takes precedence) on sentence length, word choice, punctuation habits, em-dash rate. Match rhythm and word choice; never reproduce typos or missing punctuation from a sample.
-- [ ] **Article, essay or post:** words, sentences, suspense and structure follow `inputs/style-model.md`, and nothing from its source appears in the draft.
-- [ ] **Paragraph-level voice:** `inputs/voice-sample.md` currently holds only short-form material, so paragraph openings and transitions fall back to `humanizer.md` defaults (pieces covered by `inputs/style-model.md` use it). Don't claim voice-matched paragraphs until a connected-prose sample exists.
+- [ ] **One format and one voice picked** (`formats/`, `voices/`). Say which. Words and sentences follow the voice, parts and order follow the format, and nothing from a voice's source appears in the draft.
+- [ ] **Paragraph-level voice:** `inputs/voice-sample.md` currently holds only short-form material, so paragraph openings and transitions fall back to `humanizer.md` defaults (the chosen voice file fills the gap). Don't claim voice-matched paragraphs until a connected-prose sample exists.
 - [ ] **No virtue by invented contrast.** Search for "rather than". For each, delete everything from it onward. If you only lose the implication that you were thoughtful, cut it. Both recorded cases came from chat replies, not documents.
 - [ ] **Read the whole thing once more and ask: what still sounds AI-generated?** Fix by restating naturally, not by patching the flagged phrase.
 - [ ] **Didn't over-correct.** Polished grammar, one *however*, curly quotes, a single short sentence for emphasis, real scope statements, and genuinely weighed alternatives are all fine. Several tells together are evidence; one is not.

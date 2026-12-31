@@ -8,7 +8,7 @@ This folder holds skeletons for three document types with real normative backing
 | `installation.md` | Install/setup instructions, standalone or as a README section |
 | `meeting-notes.md` | Notes that produce decisions and action items |
 
-**Summaries have no template here on purpose.** Management summaries, executive summaries, and status write-ups are fully covered by `references/formats.md`, which has the length targets, the BLUF structure, and the always-paired email variant. A separate template would duplicate it.
+**Summaries have no template here on purpose.** Management summaries, executive summaries, and status write-ups are fully covered by `formats/management-summary.md`, which has the length targets, the BLUF structure, and the always-paired email variant. A separate template would duplicate it.
 
 ## Before picking a template: which kind of document is this?
 

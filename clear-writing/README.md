@@ -111,7 +111,8 @@ Say what you want in plain words. The table shows a phrase that picks each forma
 | A client / incident note | "write the client update" | `--client` | Blocks fix-ETAs, empty apologies, vendor-blaming; requires a next-update time |
 | A short article or docs page | "write this up as a one-pager" | `--article-half` or `--article-full` | Genre-routed subheads |
 | For a mixed international team | add "for the international team" | `--nonnative` | Phrasal verbs, idioms, tense stacks |
-| To imitate an outlet's shape | "write this like the Economist" | `--house economist\|ft\|reuters\|hbr` | Conventions, not voice |
+| A certain voice | "in the Economist voice" | `--house economist\|ft\|reuters\|hbr` for those four | See `voices/README.md` |
+| A certain format | "as a news explainer" | none | See `formats/README.md` |
 | A README / install doc / meeting notes | "use the template" | none | See `templates/` |
 
 Flags combine, as in `--client --nonnative` or `--article-full --nonnative`. The exception is `--client` with `--email`: the email caps belong to the management-summary variant, so `check.py` asks you to drop `--email`.
@@ -138,7 +139,7 @@ The shape: a subject line that survives being forwarded alone, three bullets tha
 
 ### Which house style for an email?
 
-None of them whole. The email cap of 125 words over 5 sentences implies a 25-word ceiling, and Reuters' median is 30. Take the informational 7-14 word subject line from FT/Reuters, the summary bullets from Reuters, and the sentence length from HBR's tips format (median 12). Reject the article medians of all four publications, which run too long for an email, and write 10-20 word sentences. `house-styles.md` has the full transfer table.
+None of them whole. The email cap of 125 words over 5 sentences implies a 25-word ceiling, and Reuters' median is 30. Take the informational 7-14 word subject line from FT/Reuters, the summary bullets from Reuters, and the sentence length from HBR's tips format (median 12). Reject the article medians of all four publications, which run too long for an email, and write 10-20 word sentences. `voices/choosing-a-publication.md` has the full transfer table.
 
 ---
 
@@ -175,12 +176,11 @@ skills/clear-writing/
 ├── evals/                six baseline cases in the documented eval format
 ├── references/           the ruleset, loaded on demand
 │   ├── foundations.md    always applies: find the point, why it matters, plain wording
-│   ├── formats.md        deliverable shape: management summary, email, short article
 │   ├── audiences.md      deltas per reader + when jargon is correct
-│   ├── house-styles.md   which profile to pick, and what one cannot give you
-│   ├── house-voices.md   the four profiles: every measured number, plus generators
 │   ├── DONTS.md          growing list of specific things to avoid
 │   └── humanizer.md      final anti-AI-slop pass
+├── formats/              what goes where: one file per format
+├── voices/               how it sounds: one file per voice, per language
 ├── inputs/               material you supply. The only part that grows with use
 │   ├── voice-sample.md   your own writing, verbatim, plus measured patterns
 │   └── examples.md       real before/after pairs only. Never invented
@@ -198,8 +198,8 @@ The rules run to about 22,000 words across `SKILL.md`, `CHECKLIST.md` and `refer
 ### Full-mode pass order
 
 1. **`foundations.md`**. Always. Find the strongest point (cluster related findings before ranking them), work out why it matters to *this* reader, then lead with it. Plus plain wording, sentence and paragraph limits, headings and lists.
-2. **`formats.md`**. The deliverable's shape. Management summary (always paired with an email variant), or a short article. For notes and general prose, `foundations.md` alone is the whole ruleset.
-3. **`house-styles.md`** + **`house-voices.md`**. Only if you asked for a specific outlet. The first gives its shape, the second its voice. Skip otherwise.
+2. **`formats/`**. What goes where: parts, order, length.
+3. **`voices/`**. How it sounds. With no voice named, your own.
 4. **`audiences.md`**. What changes for a technical peer, an external client, non-native readers.
 5. **`DONTS.md`** + **`inputs/examples.md`**. Known violations.
 6. **`humanizer.md`**. The anti-slop pass, reading `inputs/voice-sample.md` for voice.
@@ -227,7 +227,7 @@ A jargon table plus ten general don'ts. It grows when you flag something mid-con
 
 It holds only genuine before/after pairs from your writing or captured conversation, never invented ones, which is why it stays separate from `DONTS.md`. It is still at its 5 launch pairs. An empty slot is the honest state.
 
-### `house-styles.md` and `house-voices.md`: measured publications
+### `voices/`: measured publications and other voices
 
 ~25,000 words from The Economist, FT, Reuters and HBR, all supplied by you. This is where publication measurements live as *selectable targets*. `foundations.md` holds the same data as *evidence for or against our rules*.
 
@@ -285,14 +285,15 @@ The drift test keeps documentation and enforcement honest: change a wordlist in 
 | A thing to avoid | `DONTS.md`, then the matching list in `check.py` | The drift test fails if you do only one |
 | A real before/after pair | `inputs/examples.md` | Must be genuine. Never invented |
 | Voice material | `inputs/voice-sample.md` as a new Source | Verbatim. Report what it shows, not what it suggests about the writer |
-| A house style | `house-styles.md` + the `HOUSE` dict in `check.py` | Needs measurements, not impressions |
+| A voice | a file in `voices/en/` and a row in `voices/README.md` | Fewer than three texts means draft. `check.py --house` needs measurements |
+| A format | a file in `formats/` and a row in `formats/README.md` | Parts, order, length only |
 | A new rule | the relevant `references/` file + a `check.py` check + a `RULE_ANCHORS` entry | Otherwise it is documentation nobody enforces |
 
 ---
 
 ## 7. Design decisions
 
-**Format matters more than publication.** HBR's tips list runs a 12-word median sentence against 19-22 in its own features. Same masthead, same editors. This is why `formats.md` routes on how a piece will be read, not on who publishes it.
+**Format matters more than publication.** HBR's tips list runs a 12-word median sentence against 19-22 in its own features. Same masthead, same editors. This is why the format files route on how a piece will be read, not on who publishes it.
 
 **"Zero subheadings" was wrong.** It held across nine Economist excerpts and four FT articles, then broke on Reuters and HBR, which both use subheads. Reuters also opens its articles with summary bullets. Wire copy is written to be re-cut; a weekly feature is read end to end. The conditional rule survived and the universal claim did not. This happened three times in development, a finding holding on two sources and breaking on the third, and the pattern is recorded in-file as a caution.
 

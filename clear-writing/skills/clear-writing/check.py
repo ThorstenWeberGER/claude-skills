@@ -166,7 +166,7 @@ STOPWORDS = {
 # appearing as ordinary register. HBR sits at 1 per 644-787; slop is far denser.
 AI_TELL_WORDS_PER_HIT = 200
 
-# references/house-styles.md holds the measured conventions per publication.
+# voices/en/ holds the measured conventions per publication.
 # (sentence-median low, high, dash words-per-hit or None, subheads, bullets)
 HOUSE = {
     # Re-measured over six full articles, 5,286 words, 269 sentences. The
@@ -202,9 +202,9 @@ HOUSE = {
                       hedge=(130, 200), subhead_term=0.5),
 }
 
-# house-voices.md, Economist: acronyms glossed once then used bare and lowercase.
+# voices/en/economist.md: acronyms glossed once then used bare and lowercase.
 GLOSSED_ACRONYM = re.compile(r"\((?:the\s+)?([A-Za-z]{2,6})\)")
-# house-voices.md, Reuters: a claim carries its basis, or says it cannot.
+# voices/en/reuters.md: a claim carries its basis, or says it cannot.
 ATTRIBUTION = re.compile(
     r"\b(according to|said|told (?:reuters|the)|people familiar"
     r"|could not be (?:named|reached)|declined to comment"
@@ -228,7 +228,7 @@ US_SPELLING = re.compile(
     r"|\b(?:analyze|analyzed|analyzing|analyzes)\b"
     r"|\b(?:neighbor|labor|behavior|favor|color|center|centers"
     r"|defense|license|program|traveling|modeling)s?\b", re.I)
-# house-voices.md, HBR: ordinary management register at ~1 per 700 words.
+# voices/en/hbr.md: ordinary management register at ~1 per 700 words.
 HBR_REGISTER = ("actually", "crucial", "underscore", "underscores",
                 "commitment to", "fundamentally", "landscape", "valuable")
 
@@ -266,51 +266,51 @@ SOURCES = {
     "client note <=200 words":      "audiences.md: External client",
     "client note <=12 sentences":   "audiences.md: External client",
     "--client with --email":        "CHECKLIST.md: Step 0 flag table",
-    "summary 150-250 words":        "formats.md: Management summary, rule 6",
-    "email <=125 words":            "formats.md: Email variant",
-    "email <=5 sentences":          "formats.md: Email variant",
-    "email subject CATEGORY tag":   "formats.md: Email variant",
-    "email subject line":           "formats.md: Email variant",
-    "headline":                     "formats.md: Short article, headline",
-    "headline 5-10 words":          "formats.md: Short article, rule 1",
-    "half page 150-300 words":      "formats.md: Short article, length table",
-    "full page 400-700 words":      "formats.md: Short article, length table",
-    "half page: no subheadings":    "formats.md: Short article, length table",
-    "section >=40 words":           "formats.md: Short article",
+    "summary 150-250 words":        "formats/management-summary.md: Management summary, rule 6",
+    "email <=125 words":            "formats/management-summary.md: Email variant",
+    "email <=5 sentences":          "formats/management-summary.md: Email variant",
+    "email subject CATEGORY tag":   "formats/management-summary.md: Email variant",
+    "email subject line":           "formats/management-summary.md: Email variant",
+    "headline":                     "formats/short-article.md: Short article, headline",
+    "headline 5-10 words":          "formats/short-article.md: Short article, rule 1",
+    "half page 150-300 words":      "formats/short-article.md: Short article, length table",
+    "full page 400-700 words":      "formats/short-article.md: Short article, length table",
+    "half page: no subheadings":    "formats/short-article.md: Short article, length table",
+    "section >=40 words":           "formats/short-article.md: Short article",
     "length preserved":             "SKILL.md: Style-only mode",
     "structure preserved":          "SKILL.md: Style-only mode",
     "naming contexts excluded":     "check.py: under_judgment()",
     # House checks are keyed on the part after the profile name.
-    "sentence median":              "house-styles.md: the profile tables",
-    "dash rate":                    "house-styles.md: the profile tables",
-    "no em dashes":                 "house-styles.md: the profile tables",
-    "uses subheads":                "house-styles.md: the profile tables",
-    "no subheads":                  "house-styles.md: the profile tables",
-    "uses bullets":                 "house-styles.md: the profile tables",
-    "no bullets":                   "house-styles.md: the profile tables",
-    "headline 4-10 words":          "house-styles.md: the profile tables",
-    "headline 7-14 words":          "house-styles.md: the profile tables",
-    "semicolons":                   "house-voices.md: Punctuation signature",
-    "no semicolons":                "house-voices.md: Punctuation signature",
-    "spelling":                     "house-voices.md: Register",
-    "claims attributed":            "house-voices.md: Reuters, Attribution",
-    "lowercase acronyms":           "house-voices.md: Economist, Register",
-    "management register":          "house-voices.md: HBR, Register",
-    "register":                     "house-voices.md: HBR, Register",
-    "correction dek":               "house-voices.md: HBR, The opening move",
-    "coined term across subheads":  "house-voices.md: HBR, The signature move",
-    "hedge":                        "house-voices.md: HBR, Attribution",
-    "allusive headline":            "house-voices.md: Economist, Refusals",
-    "informational headline":       "house-voices.md: FT, The opening move",
-    "subheads optional":            "house-voices.md: Economist, Refusals",
-    "crossheads":                   "house-voices.md: Economist, The signature move",
-    "quote before attribution":     "house-voices.md: Reuters, Attribution",
-    "standfirst turns":             "house-voices.md: Economist, The opening move",
-    "standfirst states":            "house-voices.md: FT, The opening move",
-    "standfirst":                   "house-voices.md: FT, The opening move",
-    "attribution":                  "house-voices.md: FT, Attribution",
-    "per cent spelled out":         "house-voices.md: FT, Register",
-    "short flat sentence early":    "house-voices.md: Economist, Register",
+    "sentence median":              "voices/en/: the profile file",
+    "dash rate":                    "voices/en/: the profile file",
+    "no em dashes":                 "voices/en/: the profile file",
+    "uses subheads":                "voices/en/: the profile file",
+    "no subheads":                  "voices/en/: the profile file",
+    "uses bullets":                 "voices/en/: the profile file",
+    "no bullets":                   "voices/en/: the profile file",
+    "headline 4-10 words":          "voices/en/: the profile file",
+    "headline 7-14 words":          "voices/en/: the profile file",
+    "semicolons":                   "voices/publication-method.md: Punctuation signature",
+    "no semicolons":                "voices/publication-method.md: Punctuation signature",
+    "spelling":                     "voices/publication-method.md: Register",
+    "claims attributed":            "voices/en/reuters.md: Attribution",
+    "lowercase acronyms":           "voices/en/economist.md: Register",
+    "management register":          "voices/en/hbr.md: Register",
+    "register":                     "voices/en/hbr.md: Register",
+    "correction dek":               "voices/en/hbr.md: The opening move",
+    "coined term across subheads":  "voices/en/hbr.md: The signature move",
+    "hedge":                        "voices/en/hbr.md: Attribution",
+    "allusive headline":            "voices/en/economist.md: Refusals",
+    "informational headline":       "voices/en/ft.md: The opening move",
+    "subheads optional":            "voices/en/economist.md: Refusals",
+    "crossheads":                   "voices/en/economist.md: The signature move",
+    "quote before attribution":     "voices/en/reuters.md: Attribution",
+    "standfirst turns":             "voices/en/economist.md: The opening move",
+    "standfirst states":            "voices/en/ft.md: The opening move",
+    "standfirst":                   "voices/en/ft.md: The opening move",
+    "attribution":                  "voices/en/ft.md: Attribution",
+    "per cent spelled out":         "voices/en/ft.md: Register",
+    "short flat sentence early":    "voices/en/economist.md: Register",
 }
 
 
@@ -384,7 +384,7 @@ def strip_markup(text):
             it = b.group(2).rstrip()
             line = it if it.endswith((".", "!", "?", ":", ";")) else it + "."
         line = re.sub(r"^\s*>\s?", "", line)
-        # A standfirst or dek is its own unit. house-voices.md makes it a
+        # A standfirst or dek is its own unit. voices/en/ makes it a
         # first-class element for every profile, and a whole-line italic with no
         # terminal stop merged into the first body sentence: one FT fixture
         # reported a 64-word sentence that was a standfirst plus a lead.
@@ -785,7 +785,7 @@ def run(raw, opts):
             if capped >= len(ws[1:]) * 0.75:
                 bad_case.append(h[:40])
     if bad_case:
-        # house-styles.md records HBR's subheads as title case, so writing
+        # voices/en/hbr.md records HBR's subheads as title case, so writing
         # correct HBR would otherwise guarantee a FAIL the profile asked for.
         # A named profile downgrades the general rule; it never silences it.
         if opts.house and HOUSE[opts.house].get("titlecase"):
@@ -879,7 +879,7 @@ def run(raw, opts):
             (r.ok if a <= hw <= b else r.review)(
                 f"{name}: headline {a}-{b} words", f"{hw} words")
 
-        # ---- voice, from house-voices.md -----------------------------------
+        # ---- voice, from voices/en/ -----------------------------------
         # Shape checks above answer "is it built like them". These answer
         # "does it sound like them". Only the measurable half; wit, the quality
         # of a concrete anchor and whether an antithesis names two real
@@ -1214,7 +1214,7 @@ def run(raw, opts):
                 f"{po} -> {pn} paragraphs" +
                 ("" if po == pn else ". Style-only edits should not merge or split"))
 
-    # --- conditional: management summary (formats.md rule 6) --------------
+    # --- conditional: management summary (formats/ rule 6) --------------
     if opts.summary:
         n = len(all_words)
         if 150 <= n <= 250:
@@ -1222,11 +1222,11 @@ def run(raw, opts):
         else:
             r.fail("summary 150-250 words", f"{n} words")
 
-    # --- conditional: email variant (formats.md email rules 1-2) ----------
+    # --- conditional: email variant (formats/ email rules 1-2) ----------
     if opts.email:
         n = len(all_words)
         (r.ok if n <= 125 else r.fail)("email <=125 words", f"{n} words")
-        # formats.md's 5-sentence cap governs prose. Its own summary-block
+        # formats/'s 5-sentence cap governs prose. Its own summary-block
         # guidance encourages bullets, so counting bullet items as sentences
         # would make the two rules contradict each other.
         body = prose_sentences(sents, raw)
@@ -1244,7 +1244,7 @@ def run(raw, opts):
             r.fail("email subject CATEGORY tag",
                    "expected one of " + "/".join(t.rstrip(':') for t in CATEGORY_TAGS))
 
-    # --- conditional: article layout (formats.md short article) -----------
+    # --- conditional: article layout (formats/ short article) -----------
     if opts.article_half or opts.article_full:
         n = len(all_words)
         subs = [h for lvl, h in hs if lvl >= 2]
@@ -1362,7 +1362,7 @@ def main():
                    help="user's own writing sample uses em dashes")
     p.add_argument("--house", choices=sorted(HOUSE),
                    help="target a measured publication's conventions "
-                        "(see references/house-styles.md)")
+                        "(see voices/en/)")
     p.add_argument("--compare", metavar="ORIGINAL",
                    help="style-only mode: fail if the draft lost more than "
                         "15%% of the original's words (i.e. it compressed "

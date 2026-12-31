@@ -35,13 +35,13 @@ Verify with `python3 check.py DRAFT.md --compare ORIGINAL.md`, which fails if th
 ## Full-mode pass order
 
 1. **`references/foundations.md`**. Always. Find the strongest point (clustering related findings before ranking them), work out why it matters to this specific reader, then lead with it. Plus plain wording, sentence and paragraph limits, headings and lists.
-2. **`references/formats.md`**. What shape the deliverable takes. Management summary (always paired with a crisp email variant), or a half-page/full-page article. For notes, messages, and general documentation prose, `foundations.md` alone is the whole ruleset.
-3. **`references/house-styles.md`** and **`references/house-voices.md`**. Only when the user asks for a specific outlet ("write this like the Economist"). `house-styles.md` gives the shape: sentence length, subheads, bullets, headline length. `house-voices.md` gives the voice: the opening move, the signature device, the register band, the punctuation signature, the attribution habit and the refusals, each graded by how strong its evidence is. Both are enforced by `check.py --house economist|ft|reuters|hbr`. The user's own voice preferences override either. Skip entirely otherwise.
-4. **`references/audiences.md`**. What changes for this reader: technical peer, external client, non-native English readers. Also the rule for when a technical term is the *right* choice rather than jargon to be replaced. Skip if the audience is a decision-maker, because `formats.md` already covers that.
+2. **`formats/`**. What goes where: parts, order, length. Pick one from `formats/README.md`.
+3. **`voices/`**. How it sounds. Pick one from `voices/README.md`; with no name given, use `voices/en/own.md`. For Economist, FT, Reuters or HBR, also run `check.py --house economist|ft|reuters|hbr`.
+4. **`references/audiences.md`**. What changes for this reader: technical peer, external client, non-native English readers. Also the rule for when a technical term is the *right* choice rather than jargon to be replaced. Skip if the audience is a decision-maker, because `formats/management-summary.md` already covers that.
 5. **`references/DONTS.md`** and **`inputs/examples.md`**. Check against known violations. If you catch a new one this conversation and the user confirms it's worth keeping, append it to `clear-writing/skills/clear-writing/references/DONTS.md` in the `claude-skills` repo and commit it. Never edit the installed copy: the next plugin update replaces it. If that repo is not open, give the user the line to add. Only add to `inputs/examples.md` if the pair is real, never invented.
 6. **`references/humanizer.md`**. Final pass for AI-writing tells. If the user's own writing is in this conversation, match its voice per that file's opening section.
 
-**Articles, essays and posts:** for a new one in English, follow `inputs/style-model.md`: its words and sentences section, then the section for that kind of piece. Skip it if the user names a house style.
+**Format and voice:** for any new text, pick one of each and say which. The format wins on structure, the voice on wording, and the user's fixed bans always win.
 
 ## Pass 6: enforcement, and it is not optional
 
@@ -60,7 +60,7 @@ check-to-rule map plus the judgment-only rules no check covers.
 
 ## Templates
 
-`templates/` holds skeletons for document types with real normative backing: `project-readme.md`, `installation.md`, `meeting-notes.md`. Its `README.md` carries the Diátaxis routing question for deciding which *kind* of document you're writing (tutorial, how-to, reference, explanation). Worth reading before writing docs, since mixing those modes is the most common documentation failure. Summaries have no template because `formats.md` covers them.
+`templates/` holds the work formats as skeletons for document types with real normative backing: `project-readme.md`, `installation.md`, `meeting-notes.md`. Its `README.md` carries the Diátaxis routing question for deciding which *kind* of document you're writing (tutorial, how-to, reference, explanation). Worth reading before writing docs, since mixing those modes is the most common documentation failure. Summaries have no template because `formats/management-summary.md` covers them.
 
 ## Scope
 
