@@ -7,6 +7,7 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 | Article, column or post that argues the writer's view | Personal opinion column |
 | Post that passes on lessons from a talk, podcast or article | Takeaway post |
 | Article that teaches the reader how to do something better | Practical guide |
+| Newsletter or post that collects several stories or updates | Roundup |
 
 ## Personal opinion column
 
@@ -90,4 +91,31 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 
 - **Dashes.** The user's ban applies.
 - **Long quoted blocks,** including from the writer's own earlier articles. Say it again in a sentence or two and link it.
+- **Its facts, names and phrases.** Borrow the moves, never the wording.
+
+## Roundup
+
+**When to apply:** writing a newsletter or post that collects several stories or updates, such as a year in review or a monthly digest. Not for work status reports, which follow `formats.md`.
+
+**Evidence:** one sample, a company tech newsletter looking back on a year. The rules come from reading it. Sentence and paragraph lengths were not measured.
+
+### Structure
+
+- **Headline that pairs two of the most surprising items,** then names the collection.
+- **One short opening paragraph** that says what period or theme ties the items together.
+- **One block per item,** ordered by time.
+- **Each item starts with a one-sentence mini headline** that has a verb and says what happened.
+- **Then two or three sentences:** when it happened, who looked into it, and why it matters.
+- **End each item with a link** to the full story. No long closing section.
+
+### Sentences and tone
+
+- Each item can be read on its own.
+- Light and curious. A question to the reader or a little wordplay is fine.
+- Mark unproven claims as claims, and say what would confirm them.
+
+### Do not copy
+
+- **Hype words** in the opening. `humanizer.md` still applies.
+- **Tracking links.** Link the plain address.
 - **Its facts, names and phrases.** Borrow the moves, never the wording.
