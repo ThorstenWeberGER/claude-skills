@@ -4,6 +4,7 @@ Use this for a text that argues for something: a post, an article, a recommendat
 
 ## Before you write
 
+- **Fill in the reader profile** in `argument.md`. It says what this reader wants and what stops them.
 - **One message per text.** Write it as one sentence first. If you can't, the text isn't ready.
 - **Collect the facts from the source.** Only these go in. Note where each one comes from.
 

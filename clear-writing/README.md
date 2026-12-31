@@ -179,6 +179,7 @@ skills/clear-writing/
 │   ├── audiences.md      deltas per reader + when jargon is correct
 │   ├── DONTS.md          growing list of specific things to avoid
 │   ├── benefits.md       problem and benefit of every point, before writing
+│   ├── argument.md       reader profile and argument, before writing
 │   ├── headlines.md      headlines and hooks: write six, present the best three
 │   ├── review.md         a fresh agent challenges the draft
 │   └── humanizer.md      final anti-AI-slop pass

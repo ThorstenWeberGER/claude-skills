@@ -15,6 +15,7 @@ The voice and the writing rules live in the plugin `clear-writing`, installed wi
 | File | What it gives |
 |---|---|
 | `voices/en/own.md` | The author's voice. For "the mix style", read `voices/en/mix.md` instead |
+| `references/argument.md` | Reader profile and argument, for an Explainer or Built post |
 | `references/benefits.md` | The problem and benefit table, key message first |
 | `references/headlines.md` | How to pick the hook |
 | `references/foundations.md`, section "Plain wording" | Words, sentences, paragraphs |
@@ -30,6 +31,7 @@ prompt. [`series.md`](series.md) holds the post length and the structures used s
 
 - **For a LinkedIn post, pick the type first:** Experience, Explainer or Built. [`post-types.md`](post-types.md) has the questions that
   find it, the pattern, what must be true and what to ask the author.
+- **For an Explainer or Built post, fill in the reader profile and the argument** as `references/argument.md` of clear-writing says.
 - **Fill in the problem and benefit table** as `references/benefits.md` of clear-writing says. Each point of an Explainer or
   Built post opens with its key message.
 - **An Experience post** may have one row only: what went wrong, and what the reader avoids by knowing it. It opens with the
