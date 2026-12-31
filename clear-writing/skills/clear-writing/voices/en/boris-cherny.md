@@ -1,16 +1,16 @@
 # Voice: the blog of Boris Cherny
 
-**Status:** draft: one blog essay (1,716 words, 74 sentences). Rules only, no text quoted.
+**Status:** draft: two blog posts, a long essay (1,716 words) and a short note to a team (334 words). Rules only, no text quoted.
 
 ## Words
 
-- Plain and direct. 13% of words have three or more syllables, close to the story essays in `longreads.md`.
+- Plain and direct. 13% of words have three or more syllables in the essay and 6% in the note.
 - Technical terms stay, with everyday words around them.
 - Numbers and dates carry the claims: how long, how much, since when.
 
 ## Sentences
 
-- Long. The median is 21 words, 37% have more than 25 and 9% have 8 or fewer. The skill's 25-word check still applies, so split the longest.
+- Longer in the essay (median 21 words, 37% over 25) than in the note (median 17, 15% over 25). About one in ten has 8 words or fewer. The skill's 25-word check still applies.
 - A short sentence states the turn, often at the start of a paragraph. The long ones that follow give the proof.
 - Lists inside a sentence run in order, from earlier to later or from small to large.
 - First person. "We" for the team, "I" for what the writer saw.
@@ -27,3 +27,11 @@
 - Ask what sounds impossible now, using past examples that once did.
 - Name the big idea near the end, after the evidence, and define it in one sentence.
 - Close on a short question and a short answer.
+
+## In a short note to a team
+
+- Say in one bracketed line why the note is shared.
+- Give the method as a short list of steps, each starting with a verb.
+- Then say what happens in practice, and where people most often fail.
+- Say what you expect from others and that you hold yourself to it.
+- Invite people to correct you, and end on why being wrong helps.
