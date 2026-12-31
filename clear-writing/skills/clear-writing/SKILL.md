@@ -7,7 +7,8 @@ description: |
   pages, PR descriptions and chat replies. Offers article formats (opinion
   column, news explainer, takeaway post, roundup, outlook, essay and more) and
   voices (Economist, FT, Reuters, HBR, IBM Think, Pragmatic
-  Engineer, personal essay, or the user's own). Use when asked to write, draft,
+  Engineer, personal essay, the user's own, or the German magazine voice
+  Klartext). Use when asked to write, draft,
   summarize, edit, review, tighten, clean up, de-slop or restructure written
   text, to pick a headline or hook, to
   write in a certain format or voice, or to sound like a publication, an author
@@ -75,4 +76,4 @@ For a full-mode draft, or when the user asks for a review, read `references/revi
 
 ## Scope
 
-English prose. The four audience profiles in `audiences.md` are the ones with a real basis; don't invent speculative ones. Sourcing status and remaining gaps are tracked in `docs/v2-checklist.md`.
+English prose, plus German texts written in a voice from `voices/de/`. The plain-wording word lists and `check.py` are English only. The four audience profiles in `audiences.md` are the ones with a real basis; don't invent speculative ones. Sourcing status and remaining gaps are tracked in `docs/v2-checklist.md`.
