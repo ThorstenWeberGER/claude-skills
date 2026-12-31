@@ -6,6 +6,7 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 |---|---|
 | Article, column or post that argues the writer's view | Personal opinion column |
 | Post that passes on lessons from a talk, podcast or article | Takeaway post |
+| Article that teaches the reader how to do something better | Practical guide |
 
 ## Personal opinion column
 
@@ -62,4 +63,31 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 - **Dashes.** The user's ban applies.
 - **Ads, sponsor blocks and subscribe lines.** They are not part of the style.
 - **Long quoted passages.** Quote one or two sentences and explain the rest in your own words.
+- **Its facts, names and phrases.** Borrow the moves, never the wording.
+
+## Practical guide
+
+**When to apply:** writing an article that teaches the reader how to do something better, such as writing, reviewing or running a meeting. Not for technical setup docs or READMEs, which follow `templates/`.
+
+**Evidence:** one sample, part of a tech author's article on writing well. The rules come from reading it. Sentence and paragraph lengths were not measured.
+
+### Structure
+
+- **Open with what the reader gains,** in one plain sentence.
+- **Explain why it matters before how to do it.**
+- **Show the process as a short list,** each step a label and one sentence.
+- **Give the methods as a numbered list.** Start each with a short instruction, then the reason, then an example.
+- **Use subheadings** that say what each part is about.
+
+### Sentences and tone
+
+- Speak to the reader as "you" and give advice as instructions.
+- Offer questions the reader can ask about their own work.
+- Adjust advice to the situation: say when it applies and when it does not.
+- Back a point with a named source and a link, or with the writer's own earlier work.
+
+### Do not copy
+
+- **Dashes.** The user's ban applies.
+- **Long quoted blocks,** including from the writer's own earlier articles. Say it again in a sentence or two and link it.
 - **Its facts, names and phrases.** Borrow the moves, never the wording.
