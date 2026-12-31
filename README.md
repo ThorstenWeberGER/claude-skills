@@ -24,7 +24,7 @@ Improves an existing Claude skill with tests instead of opinion. Claude tests it
 
 [![clear-writing: a sub-editor for every draft](clear-writing/docs/hero-banner.png)](clear-writing/README.md)
 
-Writes and edits clear English prose: emails, management summaries, client notes, articles and docs. A script then checks that the rules were applied. For LinkedIn posts, use linkedin-posts. **[Read more](clear-writing/README.md)**
+Writes and edits clear English prose: emails, management summaries, client notes, articles and docs. A script then checks that the rules were applied. For LinkedIn posts, use linkedin-posts, which takes your voice and the writing rules from this plugin. **[Read more](clear-writing/README.md)**
 
 ## Install
 

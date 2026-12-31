@@ -15,6 +15,7 @@ Two hard rules while rewriting:
 - Formatting tells
 - Chatbot tells
 - Rhetorical-fakery tells
+- Tells in posts and articles
 - Don't over-correct
 - Before returning the draft
 - Source
@@ -155,6 +156,18 @@ Note the related but milder redundancy: *Let me run it, Let me check, Let me loo
 A command and its output are facts. Your carefulness is not. **Note for this codebase:** this pattern is absent from Wikipedia's *Signs of AI writing*, which this file is condensed from, because encyclopedia articles never narrate their author's care. An assistant writing back to a user does it constantly, so it was added here from observed failure rather than ported.
 
 **Empty upbeat endings.** *The future looks bright, exciting times lie ahead, a major step in the right direction.* End on the last concrete fact instead.
+
+## Tells in posts and articles
+
+| Pattern | Example | Instead |
+|---|---|---|
+| Lesson frame | "The first lesson came fast:" | Say what happened. |
+| Template header | "How it runs:", "Here's how I found out" | Cut it and start with the content. |
+| "Not X, it's Y" as a formula | "The fix wasn't a better prompt. It was a better process." | Say what you did. Keep a contrast only when it carries the point, at most once per text. |
+| Poster advice the text didn't earn | "Treat your AI tool like a data pipeline." | Cut it, or end on the story's own line. |
+| Filler | "I wanted to know why." | Merge it into the next sentence. |
+| Vague word | "got messy", "quietly" | Say what happened. |
+| Product pitch | "No separate ticket tool needed." | Cut it. |
 
 ## Don't over-correct
 

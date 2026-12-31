@@ -79,7 +79,7 @@ what happened and why it matters, not a benefit.
 **Pattern**
 1. The problem the reader knows, or a belief that turns out wrong.
 2. The idea in one plain sentence. The technical term comes after it.
-3. The points, each with its benefit first, then how. Use the benefit table in `SKILL.md`.
+3. The points, each with its benefit first, then how. Use the benefit table (section 1 of `SKILL.md`).
 4. One worked example from real work.
 5. The limit: when it doesn't apply, or what it costs. Then the question.
 
@@ -140,7 +140,7 @@ margin).
 
 - **Check the last three posts** in `SCHEDULE.md`. If all have the same type, prefer another one when the material allows it.
 - **The type is not the structure.** Two Experience posts can still differ: incident and lesson, or before and after. Keep the
-  structure table in `voice.md`.
+  structure table in `series.md`.
 - **Write the type into the post file's briefing,** as the row "Type".
 
 ## Where this comes from

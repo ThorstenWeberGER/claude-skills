@@ -12,7 +12,8 @@ A voice sets words, sentence building, sentence length, humour and suspense. A f
 
 | Voice | File | Based on |
 |---|---|---|
-| Your own | `own.md` | short notes, plus your wishes (draft) |
+| Your own | `own.md` | 4 of your posts and short notes (draft for emails and longer texts) |
+| Mix style, for posts | `mix.md` | 4 posts by 4 writers, only when asked for |
 | The Economist | `economist.md` | 9 excerpts, 6 articles, 1 newsletter |
 | Financial Times | `ft.md` | 6 articles |
 | Reuters | `reuters.md` | 10 articles |

@@ -41,9 +41,10 @@ For people, this flow is on one page: [`explainer.html`](../../explainer.html) i
 5. **Change the texts.** Make only the moves the author approved. Mark each new sentence as Claude's and show it.
    Write the author's answers into the post file's "Editor notes", with the date. Keep each post at about 1,050 to
    1,550 characters.
-6. **Keep the voice profile in step.** If the post-writing voice profile (`voice.md`) quotes a changed post, check
-   every quote word for word, its row in the structure table and the spelling rule (British spelling). Replace a
-   broken quote with a current line of the same habit. If a post says the quotes are checked, update its record.
+6. **Keep the voice file in step.** The voice file (`voices/en/own.md` of clear-writing) quotes posts. If it quotes a
+   changed post, give the author the new quote for that habit (British spelling). Change the file only in the
+   `claude-skills` repo, never in the installed copy. Check the post's row in the structure table in
+   `linkedin-posts:post-writing`, file `series.md`, the same way. If a post says the quotes are checked, update its record.
 7. **Update the carousels.** Follow the skill `linkedin-posts:carousel`: change the pages, build, render, check for
    overflow, then run the check against the text again. At most two check rounds; a fix that changes what a page
    says needs the author's yes. Revert the PDFs of posts you did not change.
