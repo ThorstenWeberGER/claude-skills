@@ -8,7 +8,8 @@ description: |
   column, news explainer, takeaway post, roundup, outlook, essay and more) and
   voices (Economist, FT, Reuters, HBR, IBM Think, Pragmatic
   Engineer, personal essay, or the user's own). Use when asked to write, draft,
-  summarize, edit, tighten, clean up, de-slop or restructure written text, to
+  summarize, edit, review, tighten, clean up, de-slop or restructure written
+  text, to pick a headline or hook, to
   write in a certain format or voice, or to sound like a publication, an author
   or the user.
 ---
@@ -40,7 +41,7 @@ Verify with `python3 check.py DRAFT.md --compare ORIGINAL.md`, which fails if th
 1. **`references/foundations.md`**. Always. Find the strongest point (clustering related findings before ranking them), work out why it matters to this specific reader, then lead with it. Plus plain wording, sentence and paragraph limits, headings and lists.
 2. **`formats/`**. What goes where: parts, order, length. Pick one from `formats/README.md`.
 3. **`voices/`**. How it sounds. Pick one from `voices/README.md`; with no name given, use `voices/en/own.md`. For Economist, FT, Reuters or HBR, also run `check.py --house economist|ft|reuters|hbr --format NAME`, where NAME is the format file's name.
-   For a headline, read `references/headlines.md`. For a social media post, read `references/length.md`.
+   For a headline or a hook, read `references/headlines.md`: write six, challenge them, present three. For a social media post, read `references/length.md`.
 4. **`references/audiences.md`**. What changes for this reader: technical peer, external client, non-native English readers. Also the rule for when a technical term is the *right* choice rather than jargon to be replaced. Skip if the audience is a decision-maker, because `formats/management-summary.md` already covers that.
 5. **`references/DONTS.md`** and **`inputs/examples.md`**. Check against known violations. If you catch a new one this conversation and the user confirms it's worth keeping, append it to `clear-writing/skills/clear-writing/references/DONTS.md` in the `claude-skills` repo and commit it. Never edit the installed copy: the next plugin update replaces it. If that repo is not open, give the user the line to add. Only add to `inputs/examples.md` if the pair is real, never invented.
 6. **`references/humanizer.md`**. Final pass for AI-writing tells. If the user's own writing is in this conversation, match its voice per that file's opening section.
@@ -63,6 +64,10 @@ check-to-rule map plus the judgment-only rules no check covers.
 - **`CHECKLIST.md`'s steps 1-6 cover the judgment calls** no script can make: is this the strongest point, did the three-why chain run, is the triage stated, was uncertainty preserved, do the four jargon tests pass for this reader, and, the item most likely to catch something real, was any fact, number, or date added or dropped.
 
 **When you report back, say what you ran and what it returned.** Not "applied the clear-writing skill", which is exactly the phrasing that let unenforced passes go unnoticed.
+
+## Pass 7: second reader
+
+For a full-mode draft, or when the user asks for a review, read `references/review.md`. A fresh agent challenges the draft, you fix or answer each finding, and you report both.
 
 ## Templates
 

@@ -178,6 +178,8 @@ skills/clear-writing/
 │   ├── foundations.md    always applies: find the point, why it matters, plain wording
 │   ├── audiences.md      deltas per reader + when jargon is correct
 │   ├── DONTS.md          growing list of specific things to avoid
+│   ├── headlines.md      headlines and hooks: write six, present the best three
+│   ├── review.md         a fresh agent challenges the draft
 │   └── humanizer.md      final anti-AI-slop pass
 ├── formats/              what goes where: one file per format
 ├── voices/               how it sounds: one file per voice, per language
@@ -204,6 +206,7 @@ The rules run to about 22,000 words across `SKILL.md`, `CHECKLIST.md` and `refer
 5. **`DONTS.md`** + **`inputs/examples.md`**. Known violations.
 6. **`humanizer.md`**. The anti-slop pass, reading `inputs/voice-sample.md` for voice.
 7. **`CHECKLIST.md`**. The gate. Not optional; it is what makes 1-6 real.
+8. **`review.md`**. A fresh agent reads the draft cold and challenges it. For full-mode drafts, or on request.
 
 ---
 
