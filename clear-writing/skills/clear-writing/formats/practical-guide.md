@@ -40,6 +40,6 @@ No firm figure found. Include what the reader needs to act, and no more.
 
 ## Sources
 
-Taken from web search summaries on 2026-12-31. The pages were not read in full.
+Read on 2026-12-31 through a fetch tool that summarises each page.
 
 - [Diátaxis: how-to guides](https://diataxis.fr/how-to-guides/)

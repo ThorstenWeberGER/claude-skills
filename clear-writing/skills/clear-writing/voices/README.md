@@ -17,11 +17,9 @@ A voice sets words, sentence building, sentence length, humour and suspense. A f
 | Financial Times | `ft.md` | 6 articles |
 | Reuters | `reuters.md` | 10 articles |
 | Harvard Business Review | `hbr.md` | 5 articles |
-| Psyche | `psyche.md` | 3 articles |
-| Longreads | `longreads.md` | 3 pieces |
+| Personal essay | `personal-essay.md` | 10 texts: Psyche, Longreads, Boris Cherny |
 | IBM Think | `ibm-think.md` | 3 articles |
 | The Pragmatic Engineer | `pragmatic-engineer.md` | 2 texts (draft) |
-| Boris Cherny | `boris-cherny.md` | 4 blog posts |
 
 `check.py --house economist|ft|reuters|hbr` checks what can be counted for those four. Add `--format NAME` so the format decides bullets and subheads. See `choosing-a-publication.md` and `publication-method.md`.
 

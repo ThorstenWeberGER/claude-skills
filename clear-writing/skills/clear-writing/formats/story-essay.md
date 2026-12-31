@@ -38,7 +38,7 @@ No firm figure found. The two samples are long (about 5,000 words or more).
 
 ## Sources
 
-Taken from web search summaries on 2026-12-31. The pages were not read in full.
+Read on 2026-12-31 through a fetch tool that summarises each page.
 
 - [Ohio State: feature article organization](https://ohiostate.pressbooks.pub/stratcommwriting/chapter/feature-article-organization/)
 - [LibreTexts: feature story structures](https://human.libretexts.org/Courses/Southern_Illinois_University/The_OER_Guide_to_Media_Writing/06%3A_Writing_Feature_News/6.02%3A_Feature_news_story_structures)

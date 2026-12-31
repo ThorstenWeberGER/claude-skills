@@ -2,7 +2,7 @@
 
 **When to apply:** writing a new article, column or post in English that argues the writer's view. Not for emails, summaries, status updates, docs or chat replies. In style-only mode, apply the sentence rules only and leave the structure alone.
 
-**Evidence:** one sample, a magazine editor's newsletter (469 words, 27 sentences). Every number below comes from that one text. Nothing from it is quoted here.
+**Evidence:** two samples: a magazine editor's newsletter (469 words) and a founder's blog column (about 460 words, read on 2026-12-31). The word and sentence counts below come from the first.
 
 ## Structure
 
@@ -13,17 +13,22 @@
 - **End by returning to the opening image** or feeling.
 - No headings and no bullets at this length.
 
+## Added from samples
+
+- A column can also open on a few short facts from history that lead to the claim in one line.
+
 ## Added from outside guides
 
-- State a clear position early.
-- Tie the opening to something current where you can.
-- Back each point with evidence: a number, a named expert or your own experience.
-- Give one paragraph to the best counter-argument. Do not answer every critic point by point.
-- End by linking back to the opening and saying why it matters.
+- Make one point. If you cannot say it in two sentences, it is too much.
+- Tie it to something current.
+- Say why the reader should care.
+- Offer a concrete recommendation, not only analysis.
+- Acknowledge the other side, even in one sentence.
+- The guides disagree on where the thesis goes: at the start (UNH) or after leading the reader to it (Laurier). Start with it unless the story is the point.
 
 ## Length
 
-500 to 800 words. Guides differ, so the outlet's limit wins.
+About 450 to 800 words. Guides say 600 to 800, or 750 at most. The outlet's limit wins.
 
 ## Check before you send
 
@@ -33,8 +38,7 @@
 
 ## Sources
 
-Taken from web search summaries on 2026-12-31. The pages were not read in full.
+Read on 2026-12-31.
 
-- [Western/WLU: op-ed writing](https://students.wlu.ca/academics/support-and-advising/writing-support/assets/resources/op-ed-writing.html)
-- [Loyola Chicago: op-ed guidelines](https://luc.edu/news/policiesandguidelines/op-edguidelines/)
-- [UNH: op-ed article](https://www.unh.edu/student-success/sites/default/files/media/2023-12/op-ed-article.pdf)
+- [UNH: op-ed article (read in full)](https://www.unh.edu/student-success/sites/default/files/media/2023-12/op-ed-article.pdf)
+- [Wilfrid Laurier: op-ed writing](https://students.wlu.ca/academics/support-and-advising/student-success/assets/resources/writing/op-ed-writing.html)

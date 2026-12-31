@@ -6,6 +6,7 @@ These rules apply to every piece of writing, before choosing a format (`formats/
 
 - Structure: lead with the point
 - Plain wording
+- Habits that help the reader
 - Headings and lists
 - Sources
 
@@ -107,6 +108,15 @@ Different target groups can produce different pain points from the same fact, so
 
 1. **Anchor the abstract in something specific, then generalize.** Don't describe an issue only in the abstract. Show its effect on a real person, team, or number first, and widen from there. "Our support operation experienced high call volumes due to systemic outages" says less than "Over 400 clients waited 45 minutes on hold yesterday after our main server failed." A concrete opening detail earns attention before the broader point does. (This is the journalistic narrative-lede/nut-graf move, applied at sentence scale.)
 2. **On technical topics, be precise *and* accessible.** Explain the technical term once, plainly, then use it freely. Don't avoid precision to seem approachable, and don't assume the reader already has the term. When jargon *is* the precise word, keeping it is correct; see `audiences.md` on when the plain-word rule should not apply.
+
+## Habits that help the reader
+
+- **Cut the warm-up.** Delete opening paragraphs that only lead up to the topic.
+- **Show the benefit.** Say what problem a thing solves for the reader, not only what it has.
+- **Assume the reader knows nothing about the topic, and is not stupid.**
+- **Do not lecture.** Saying where you got it wrong persuades better than telling the reader what to do.
+
+Source: [takeoff: writing good texts](https://www.takeoffpr.com/blog/gute-texte-schreiben), tips taken from Ann Handley's book *Everybody Writes*.
 
 ## Headings and lists
 

@@ -2,7 +2,7 @@
 
 **When to apply:** writing a newsletter or post that collects several stories or updates, such as a year in review or a monthly digest. Not for work status reports, which follow `formats/management-summary.md`.
 
-**Evidence:** one sample, a company tech newsletter looking back on a year. The rules come from reading it. Sentence and paragraph lengths were not measured.
+**Evidence:** two samples: a company tech newsletter looking back on a year, and a developer's two-week digest (about 740 words, read on 2026-12-31).
 
 ## Structure
 
@@ -20,9 +20,10 @@
 
 ## Added from outside guides
 
-- Give the collection one theme.
-- Use the same layout for every item and every issue.
-- Make one item the lead. Do not bury a strong item: the last one also gets read.
+- Put the most important item first and keep the opening short.
+- The last item is read more than you expect, so do not waste it.
+- Short issues are more likely to be read to the end.
+- Put a link at the end of its sentence, with link text that says where it goes.
 
 ## Length
 
@@ -36,7 +37,7 @@ No firm figure found. Keep items short and even.
 
 ## Sources
 
-Taken from web search summaries on 2026-12-31. The pages were not read in full.
+Read on 2026-12-31 through a fetch tool that summarises each page.
 
-- [GIJN: newsletter tips](https://gijn.org/stories/10-newsletter-tips-for-media-outlets/)
 - [Northwestern Local News Initiative: newsletters](https://localnewsinitiative.northwestern.edu/posts/2019/11/19/newsletters-tips/index.html)
+- [Sample: The Syntax Scroll](https://dev.to/mendoncamaria/the-syntax-scroll-by-maria-a-developers-weekly-digest-1f8l)

@@ -2,7 +2,7 @@
 
 **When to apply:** writing an article or post that predicts what will change and what it means for the reader. A personal view told as a story follows Personal opinion column.
 
-**Evidence:** one sample, a company article with expert predictions for a coming year. The rules come from reading it. Sentence and paragraph lengths were not measured.
+**Evidence:** two samples: a company article with expert predictions, and a data engineer's trend post (about 2,000 words, read on 2026-12-31).
 
 ## Structure
 
@@ -17,6 +17,9 @@
 ## Added from samples
 
 - Close each reasoning paragraph on one short, firm sentence.
+
+- Say at the start what the predictions rest on, and their limits.
+- Number the trends. End each with one clearly marked prediction and a date.
 
 ## Added from outside guides
 
@@ -37,7 +40,8 @@ No firm figure found.
 
 ## Sources
 
-Taken from web search summaries on 2026-12-31. The pages were not read in full.
+Read on 2026-12-31 through a fetch tool that summarises each page.
 
 - [Forecasting without prophecy](https://dev.to/alex_chernysh/forecasting-without-prophecy-a-plain-text-discipline-5h9c)
 - [DataJournalism: predictive journalism](https://datajournalism.com/read/longreads/the-dos-and-donts-of-predictive-journalism)
+- [Sample: Joe Reis on data engineering in 2026](https://joereis.substack.com/p/where-data-engineering-is-heading)

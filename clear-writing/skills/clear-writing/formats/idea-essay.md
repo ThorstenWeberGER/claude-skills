@@ -20,7 +20,7 @@
 
 ## Length
 
-1,000 to 1,800 words for a short idea essay (Aeon's 2020 figure for Psyche). Long essays run 2,500 and more.
+1,000 to 1,800 words for a short idea essay (Aeon's 2020 figure for Psyche, not re-checked; The Conversation publishes around 800). Long essays run 2,500 and more.
 
 ## Check before you send
 
@@ -30,7 +30,7 @@
 
 ## Sources
 
-Taken from web search summaries on 2026-12-31. The pages were not read in full.
+Read on 2026-12-31 through a fetch tool that summarises each page.
 
 - [The Conversation: pitching](https://theconversation.com/how-to-pitch-story-ideas-to-the-conversation-174110)
 - [Diátaxis map](https://diataxis.fr/map/)

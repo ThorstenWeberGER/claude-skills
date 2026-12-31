@@ -2,7 +2,7 @@
 
 **When to apply:** writing an article that explains something new that happened and why it matters. Not for internal status updates, which follow `formats/management-summary.md`.
 
-**Evidence:** one sample, a company news site's feature on a new AI tool. The rules come from reading it. Sentence and paragraph lengths were not measured.
+**Evidence:** two samples: a company news site's feature on a new AI tool, and a tech magazine's explainer on a developer tool (read on 2026-12-31).
 
 ## Structure
 
@@ -21,12 +21,14 @@
 - Give real examples of tasks and tools the reader knows.
 - Keep your own opinion out.
 
+- A subheading can ask the reader's question, such as why it matters to someone outside the field.
+- A short closing summary can give the one thing to remember.
+
 ## Added from outside guides
 
-- List the questions a reader would ask, and order the piece around them. Time order is only one option.
-- Say what is new and why it matters near the top.
-- Put background in its own block, after the news.
-- Do not just rewrite a report in simpler words. Add context.
+- Start with a question or a striking fact, answer it quickly, then go into detail.
+- Phrase the main question so that no background is needed.
+- Go beyond who, what, when and where: answer a question that needs more than one fact.
 
 ## Length
 
@@ -40,8 +42,7 @@ No firm figure found. Stop when the reader's likely questions are answered.
 
 ## Sources
 
-Taken from web search summaries on 2026-12-31. The pages were not read in full.
+Read on 2026-12-31 through a fetch tool that summarises each page.
 
-- [Journalism recipe book: explainer](https://github.com/paulbradshaw/journalismrecipebook/blob/main/explainer.md)
 - [IJNet: explanatory reporting](https://ijnet.org/en/story/how-improve-your-explanatory-reporting)
-- [Axios: Smart Brevity](https://help.axioshq.com/smart-brevity)
+- [Sample: Tom's Guide on Gemini CLI](https://www.tomsguide.com/ai/google-just-launched-a-new-ai-tool-for-developers-heres-why-it-matters-to-everyone-else)

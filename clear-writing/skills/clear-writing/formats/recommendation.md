@@ -2,13 +2,17 @@
 
 **When to apply:** a short note on why an article, book or talk is worth the time.
 
-**Evidence:** one sample, a list of editors' yearly reading picks.
+**Evidence:** two samples: a list of editors' yearly reading picks, and picks from a second year-end list (read on 2026-12-31).
 
 ## Structure
 
 - **Start with what caught the writer's eye,** often a surprising fact or a question to the reader.
 - **Say what the piece is about** without giving away the ending.
 - **Add one short quote** from it, and end on why it stays with the writer.
+
+## Added from samples
+
+- The writer can open on a personal experience that leads to the piece.
 
 ## Added from outside guides
 
@@ -17,7 +21,7 @@
 
 ## Length
 
-At most 200 words. Book jacket blurbs run 100 to 200.
+About 150 to 250 words.
 
 ## Check before you send
 
@@ -26,6 +30,7 @@ At most 200 words. Book jacket blurbs run 100 to 200.
 
 ## Sources
 
-Taken from web search summaries on 2026-12-31. The pages were not read in full.
+Read on 2026-12-31 through a fetch tool that summarises each page.
 
 - [Reedsy: blurbs (written for book jackets)](https://reedsy.com/blog/guide/blurb/)
+- [Sample: Longreads story picks](https://longreads.com/2025/12/18/best-of-2025-all-our-number-five-story-picks/)

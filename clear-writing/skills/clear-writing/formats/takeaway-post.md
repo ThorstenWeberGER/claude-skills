@@ -2,7 +2,7 @@
 
 **When to apply:** writing a post or newsletter that passes on what the writer learned from a talk, podcast or article. Not for work summaries or status reports, which follow `formats/management-summary.md`.
 
-**Evidence:** one sample, a tech newsletter that sums up a podcast episode. The rules come from reading it. Sentence and paragraph lengths were not measured.
+**Evidence:** two samples: a tech newsletter that sums up a podcast episode, and a developer's post on a conference (about 1,700 words, read on 2026-12-31).
 
 ## Structure
 
@@ -17,11 +17,16 @@
 
 - Link the source of each idea.
 
+- Numbered lessons or one section per talk both work.
+- A short wrap-up can say what the writer will do next.
+
 ## Added from outside guides
 
-- Name the speaker, the title and the occasion at the start.
+- Pick three to five key ideas and give each its own section.
 - Order by idea, not by the order of the talk. Never write a transcript.
-- Write for someone who was not there.
+- Name the speaker, the title and the occasion.
+- Explain anything a reader who was not there would not know.
+- Keep quotes short and few.
 - Keep the speaker's claims and your own view apart.
 
 ## Length
@@ -36,7 +41,8 @@ No firm figure found. Much shorter than the source.
 
 ## Sources
 
-Taken from web search summaries on 2026-12-31. The pages were not read in full.
+Read on 2026-12-31 through a fetch tool that summarises each page.
 
 - [Programming Insider: talks into recap articles](https://programminginsider.com/how-to-turn-conference-talks-and-webinars-into-recap-articles/)
 - [Lumen: summaries in technical writing](https://courses.lumenlearning.com/suny-technicalwriting/?p=81)
+- [Sample: reflections from InfoQ Munich 2025](https://dev.to/dvddpl/reflections-from-infoq-munich-2025-platforms-people-and-the-path-to-sovereignty-33ob)
