@@ -41,7 +41,7 @@ Verify with `python3 check.py DRAFT.md --compare ORIGINAL.md`, which fails if th
 5. **`references/DONTS.md`** and **`inputs/examples.md`**. Check against known violations. If you catch a new one this conversation and the user confirms it's worth keeping, append it to `clear-writing/skills/clear-writing/references/DONTS.md` in the `claude-skills` repo and commit it. Never edit the installed copy: the next plugin update replaces it. If that repo is not open, give the user the line to add. Only add to `inputs/examples.md` if the pair is real, never invented.
 6. **`references/humanizer.md`**. Final pass for AI-writing tells. If the user's own writing is in this conversation, match its voice per that file's opening section.
 
-**Opinion pieces, takeaway posts, practical guides and roundups:** for a new piece that argues the user's view, passes on lessons from a talk or article, teaches how to do something better, or collects several stories, follow `inputs/style-model.md`. Skip it if the user names a house style.
+**Opinion pieces, takeaway posts, practical guides, roundups and news explainers:** for a new piece that argues the user's view, passes on lessons from a talk or article, teaches how to do something better, collects several stories, or explains a news event, follow `inputs/style-model.md`. Skip it if the user names a house style.
 
 ## Pass 6: enforcement, and it is not optional
 

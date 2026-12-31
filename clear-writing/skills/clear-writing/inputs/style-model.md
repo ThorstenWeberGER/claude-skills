@@ -8,6 +8,7 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 | Post that passes on lessons from a talk, podcast or article | Takeaway post |
 | Article that teaches the reader how to do something better | Practical guide |
 | Newsletter or post that collects several stories or updates | Roundup |
+| Article that explains a news event and what experts make of it | News explainer |
 
 ## Personal opinion column
 
@@ -118,4 +119,33 @@ Styles the user likes and asked the skill to use. **None of this is the user's o
 
 - **Hype words** in the opening. `humanizer.md` still applies.
 - **Tracking links.** Link the plain address.
+- **Its facts, names and phrases.** Borrow the moves, never the wording.
+
+## News explainer
+
+**When to apply:** writing an article that explains something new that happened and why it matters. Not for internal status updates, which follow `formats.md`.
+
+**Evidence:** one sample, a company news site's feature on a new AI tool. The rules come from reading it. Sentence and paragraph lengths were not measured.
+
+### Structure
+
+- **Open with a short question or hook,** then say what the thing is and what it does in everyday terms.
+- **Then say why people care now,** with one or two hard numbers.
+- **Tell what happened next** in order.
+- **Move from the spectacle to the meaning** under a subheading: what changes, for whom.
+- **Give the risks their own section.**
+- **End on what comes next,** stated with its limits.
+
+### Sentences and tone
+
+- Explain each new name in a few words when it first appears.
+- Use named experts with their role. Alternate a short quote with your own plain summary of the point.
+- Give real examples of tasks and tools the reader knows.
+- Keep your own opinion out; let the named people judge.
+
+### Do not copy
+
+- **Dashes.** The user's ban applies.
+- **Company promotion,** subscribe boxes and cross-selling.
+- **Quotes you do not have.** Never invent a quote, expert or number.
 - **Its facts, names and phrases.** Borrow the moves, never the wording.
