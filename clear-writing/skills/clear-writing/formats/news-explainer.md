@@ -14,6 +14,13 @@
 - **Give the risks their own section.**
 - **End on what comes next,** stated with its limits.
 
+## Added from samples
+
+- Explain each new name in a few words when it first appears.
+- Use named experts with their role. Alternate a short quote with a plain summary.
+- Give real examples of tasks and tools the reader knows.
+- Keep your own opinion out.
+
 ## Added from outside guides
 
 - List the questions a reader would ask, and order the piece around them. Time order is only one option.

@@ -14,6 +14,10 @@
 - **Order several effects** with "first" and "second".
 - **End each section on what those who do well will do.**
 
+## Added from samples
+
+- Close each reasoning paragraph on one short, firm sentence.
+
 ## Added from outside guides
 
 - Make each prediction checkable: what will happen, by when.

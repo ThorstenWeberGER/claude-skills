@@ -13,6 +13,13 @@
 - **Let the writer's own doubts in,** in the first person.
 - Use only real scenes and quotes. Ask the writer for missing details.
 
+## Added from samples
+
+- A personal account can open with the unusual situation in two plain sentences, then say what will be shared.
+- Short subheadings can mark the stages.
+- Changed habits can be listed as "instead of the old way, the new way".
+- It can close with what remains unsolved and a request to hear from readers.
+
 ## Added from outside guides
 
 - After the opening scene, add one paragraph that says what the story is about and why it matters.

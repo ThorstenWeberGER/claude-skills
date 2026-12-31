@@ -13,6 +13,10 @@
 - **Add the writer's own experience** where it supports or limits a point, and mark it as the writer's view.
 - **Close with one short wish or next step.**
 
+## Added from samples
+
+- Link the source of each idea.
+
 ## Added from outside guides
 
 - Name the speaker, the title and the occasion at the start.

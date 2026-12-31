@@ -69,11 +69,9 @@ The email variant follows every rule above, plus:
 
 **Management summary.** Patterns drawn from Harvard Business Review's coverage of BLUF-style executive communication (lead with the point so a reader knows what's needed within the first 30 seconds) and Bloomberg/wire-service inverted-pyramid convention (most important fact first, supporting detail in descending order). Email-specific rules drawn from BLUF-for-email guidance on word-count caps (~125-150 words), category-tagged subject lines, and mobile-first skimming, plus the "three-sentence email" convention. Rules 6-8 (length target independent of source length, triage over flattening, preserving genuine uncertainty) came from dry-running this skill against a multi-page source analysis with competing findings, where no documented rule covered any of the three.
 
-**Short article.** Subheading cadence and headline length generalized from short-form web-writing guidance (subheads roughly every 100-300 words; headlines around 5-10 words, front-loaded), scaled down proportionally. That source guidance addresses full blog posts of 1,500-2,500 words, and nothing found addresses sub-page pieces directly. The headline-as-nut-graf framing ties to the journalism convention cited in `foundations.md`.
-
 All rules here are original synthesis, not reproduced source text.
 
-**Status: partly derived from secondary sources.** HBR, Bloomberg and WSJ are paywalled or block automated fetching, so those publication-convention rules still come from write-ups *describing* them rather than analysis of published sentences. **The Economist is no longer in that group:** a full feature supplied by the user was measured directly, and the short-article subhead rule above was corrected as a result. See `foundations.md` sources for the measurements. The short-article length ratios are a proportional extrapolation, not verified against real sub-page examples. See the v2 checklist for what primary sourcing has since been substituted in.
+**Status: partly derived from secondary sources.** HBR, Bloomberg and WSJ are paywalled or block automated fetching, so those publication-convention rules still come from write-ups *describing* them rather than analysis of published sentences. See the v2 checklist for what primary sourcing has since been substituted in.
 
 ---
 

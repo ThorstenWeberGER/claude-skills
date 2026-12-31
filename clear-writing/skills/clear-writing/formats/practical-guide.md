@@ -14,6 +14,13 @@
 - **A personal story can open a long guide:** the problem the writer had, then what they found out.
 - **Show the method through several real people,** one line each.
 
+## Added from samples
+
+- Offer questions the reader can ask about their own work.
+- A list of tips can open with what the writer did and how new it was to them.
+- Group tips under short subheadings. Start each with a short command or claim.
+- End with an invitation to send additions.
+
 ## Added from outside guides
 
 - Write for one goal of the reader, and name it at the start.

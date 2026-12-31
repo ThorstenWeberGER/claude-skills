@@ -13,6 +13,11 @@
 - **Then two or three sentences:** when it happened, who looked into it, and why it matters.
 - **End each item with a link** to the full story. No long closing section.
 
+## Added from samples
+
+- Make each item readable on its own.
+- Leave the explanation of an odd detail to the linked story.
+
 ## Added from outside guides
 
 - Give the collection one theme.
