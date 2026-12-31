@@ -16,7 +16,7 @@ The voice and the writing rules live in the plugin `clear-writing`, installed wi
 |---|---|
 | `voices/en/own.md` | The author's voice. For "the mix style", read `voices/en/mix.md` instead |
 | `references/argument.md` | Reader profile and argument, for an Explainer or Built post |
-| `references/benefits.md` | The problem and benefit table, key message first |
+| `references/benefits.md` | The problem and benefit table, the why helper, key message first |
 | `references/headlines.md` | How to pick the hook |
 | `references/foundations.md`, section "Plain wording" | Words, sentences, paragraphs |
 | `references/humanizer.md` and `references/DONTS.md` | Patterns that sound machine-made |

@@ -1395,7 +1395,7 @@ def main():
                 print(f"    {check.ljust(w)}{src.split(': ', 1)[-1]}")
             print()
         print("  Judgment-only rules, enforced by CHECKLIST.md and not by any")
-        print("  check: is this the strongest point, did the three-why chain")
+        print("  check: is this the strongest point, did the why chain")
         print("  run, is the triage stated, was uncertainty preserved, do the")
         print("  four jargon tests pass, was any fact added or dropped, and")
         print("  the house-voice items in step 4.\n")
