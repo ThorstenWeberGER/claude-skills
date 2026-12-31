@@ -41,6 +41,8 @@ Verify with `python3 check.py DRAFT.md --compare ORIGINAL.md`, which fails if th
 5. **`references/DONTS.md`** and **`inputs/examples.md`**. Check against known violations. If you catch a new one this conversation and the user confirms it's worth keeping, append it to `clear-writing/skills/clear-writing/references/DONTS.md` in the `claude-skills` repo and commit it. Never edit the installed copy: the next plugin update replaces it. If that repo is not open, give the user the line to add. Only add to `inputs/examples.md` if the pair is real, never invented.
 6. **`references/humanizer.md`**. Final pass for AI-writing tells. If the user's own writing is in this conversation, match its voice per that file's opening section.
 
+**Opinion pieces:** for a new article, column or post that argues the user's view, follow `inputs/style-model.md`. Skip it if the user names a house style.
+
 ## Pass 6: enforcement, and it is not optional
 
 **`CHECKLIST.md`**. Run it before returning any draft. It is the only thing that makes passes 1-5 real: reading a reference file is not the same as applying it, and this skill has already shipped drafts where a pass was reported as run while its rules were violated in the same text.
