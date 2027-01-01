@@ -30,7 +30,7 @@ prompt. [`series.md`](series.md) holds the post length and the structures used s
 
 ## 1. Before you write
 
-- **For a new post, agree a sketch first:** load `clear-writing:storyline-sketch`. Skip it if the author asks for the text straight away, already agreed a sketch, or runs `/linkedin-posts:new-post`.
+- **For a new post, agree a sketch first:** load `clear-writing:storyline-sketch`. It asks for voice and reader, offers two angles and shows three hooks before any draft. Skip it if the author asks for the text straight away, already agreed a sketch, or runs `/linkedin-posts:new-post`.
 - **For a LinkedIn post, pick the type first:** Experience, Explainer or Built. [`post-types.md`](post-types.md) has the questions that
   find it, the pattern, what must be true and what to ask the author.
 - **For an Explainer or Built post, fill in the reader profile and the argument** as `references/argument.md` of clear-writing says.
@@ -45,13 +45,15 @@ The voice file and the shared files set words and sentences. These rules are onl
 
 - **Opening:** start with the strongest real moment or number. The first lines must work alone, before "see more". No
   announcement lines such as "Here's how", "Let me explain" or "A thread".
-- **Hook:** write it as `references/headlines.md` of clear-writing says: six, then the best three with one recommended.
+- **Hook:** write it as `references/headlines.md` of clear-writing says: six, then the best three with one recommended. The author
+  picks before you draft. Without a sketch, show the other two below the draft.
 - **Person:** write as "I", about what you built, tested, saw and learned.
-- **Facts:** never invent feelings, scenes, quotes, numbers or results. If a human moment would help, ask the author for it.
+- **Facts:** never invent feelings, scenes, quotes, numbers or results. If a human moment would help, ask the author for it. The one
+  exception is a made-up example the author asks for, worded so the reader sees it is one (`clear-writing:storyline-sketch`).
 - **Looks:** short paragraphs. A list is fine for parallel items, introduced by a short line that ends in a colon. No emojis
   or decorative icons, except in the mix style.
-- **Ending:** end on a memorable line, a practical result or a principle the post has earned. Then one question the reader can
-  answer from their own work, never yes or no. In the mix style the question is optional.
+- **Ending:** end on a memorable line, a practical result or a principle the post has earned. Then one question that asks for the
+  reader's own story from work, never yes or no. In the mix style the question is optional.
 - **Hashtags:** at most 3.
 
 ## 3. Patterns that sound machine-made
@@ -82,7 +84,7 @@ Run this after the story check, before the fact check.
 - Would the reader understand every sentence on the first read?
 - Does each point open with its benefit or the problem it removes? Does the ending answer the problem in the opening?
 - Does every sentence carry a fact or a message? If one can go without loss, cut it.
-- Is every fact in the source? Is every number exact?
+- Is every fact in the source? Is every number exact? Is a made-up example visible as one?
 - Read the first two lines alone: would you click "see more"?
 - Does it sound like the author in `voices/en/own.md` (or follow `mix.md`, if asked for), and does its structure differ from the last post in `series.md`?
 - Does any line match a pattern from section 3?
