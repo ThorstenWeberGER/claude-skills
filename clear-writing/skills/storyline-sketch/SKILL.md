@@ -2,8 +2,9 @@
 name: storyline-sketch
 description: |
   Talks through an article, LinkedIn post or other longer text before it is
-  written. Finds the message, offers angles, shows the storyline as one short
-  statement per part, and writes only after the author agrees. Use when asked
+  written. Asks about voice and reader, offers two angles, shows the storyline
+  as one short statement per part and three openings to pick from, and writes
+  only after the author agrees. Use when asked
   to discuss, brainstorm, plan, sketch or outline a piece, when the author
   has a topic or loose notes, and before writing a new article or post. Not
   for short notes, chat replies or editing an existing text.
@@ -35,8 +36,25 @@ Work out four things:
 | **Proof** | What happened that shows it: a moment, a number, a source? |
 
 - **Ask at most three questions per round,** only about what the material does not answer. With each question, offer your guess and mark it as a guess.
-- **If only a topic is there, offer three angles,** one sentence each, and recommend one. An angle is one claim or one story about the topic.
 - **Ask for the moment.** "What happened, and what surprised you?" finds more than "What do you want to say?"
+
+### Offer two angles, the voice and the reader
+
+Your first reply always holds these choices, also when the material is clear. The author picks before you show a sketch.
+
+- **Two angles.** An angle is one claim or one story about the topic. Make them really differ, for example a story against an argument, or two different claims. Two wordings of one claim are one angle. For each, give the claim in one sentence, how the text would open and how it would end. Recommend one.
+- **Voice.** Name the one you suggest and one or two others (`voices/README.md`, and for a LinkedIn post also the mix style).
+- **Reader.** Name the one you suggest and one or two others. Saved readers are in `inputs/readers.md`.
+
+Keep it short enough to answer in one line, such as "angle 2, my voice, reader 1". A voice or reader the author already named is not asked again.
+
+### A made-up example
+
+If a concrete moment is missing, ask for a real one. If the author has none and asks you to make one up:
+
+- Mark it **(made up)** in the sketch.
+- Word it in the text so the reader sees it is an example ("Say a team asks ...", "Imagine ...").
+- Never tell it as something the author or their company did or saw, and give it no real names.
 
 ## 3. Challenge the message
 
@@ -44,6 +62,7 @@ Check it yourself and tell the author only what fails.
 
 - **So what?** The reader gets something from it (`references/benefits.md`).
 - **One sentence.** If it needs "and", it may be two texts.
+- **Says what changes.** "X is not dead" only defends X. Say what is different now, or who has to do what.
 - **New to this reader.** They would not have said it themselves.
 - **Proof.** Something the author has backs it. If not, ask for it or make the claim weaker.
 - **Objection.** You know the strongest doubt this reader would raise (`references/argument.md`).
@@ -71,20 +90,22 @@ The example is made up.
 - **One statement per part,** about 15 words at most. It says the point. "Background" or "Results" is a label and does not count.
 - **Show the source of each fact,** and write **MISSING** where there is none. Never fill a gap with an invented fact.
 - **Read the statements top to bottom.** Together they must tell the story and pay off the first one.
+- **Open with the concrete moment,** if there is one.
+- **End on something the reader can use.** In a post, that is a question that asks for their own story ("When did this last happen to you?"), which a yes or no cannot answer.
 - **List what you left out,** so the author can bring it back.
-- **Add the title or hook last,** once the parts are agreed (`references/headlines.md`).
+- **Show three openings under the sketch:** hooks, or headlines where the text has a title (`references/headlines.md`). Recommend one. The author picks before you write.
 
 ## 5. Agree
 
 Ask what to change. After each change, show the whole sketch again with the changed lines marked. Say where you disagree, once, with the reason. Then the author decides.
 
-Move on only after a clear yes. A new fact or a comment is not a yes.
+Move on only after a clear yes and a picked opening. A new fact or a comment is not a yes. A yes without a pick means the recommended one.
 
 ## 6. Write
 
 Hand over to the writing skill: `linkedin-posts:post-writing` for a LinkedIn post, otherwise full mode of `clear-writing:clear-writing`.
 
-- **The agreed sketch is the plan.** Its message, reader and format count as answered, so do not ask again.
+- **The agreed sketch is the plan.** Its message, reader, voice, format and opening count as answered, so do not ask again.
 - **Add no new point.** If writing shows a gap or a better order, say so and ask.
 
 ## Sources

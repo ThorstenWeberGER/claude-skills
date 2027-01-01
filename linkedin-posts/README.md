@@ -28,7 +28,7 @@ flowchart LR
     F --> G["7 Store<br/>commit and push"]
 ```
 
-- **Ideas:** a fresh agent, an expert newspaper writer, proposes 4 ideas, each as one of three types (Experience, Explainer or Built) and each with a hook and a storyline: message, problem, benefit, tension, strongest fact, beats in order. It ranks them by the strength of their story and recommends the best.
+- **Ideas:** a fresh agent, an expert newspaper writer, proposes 4 ideas, each as one of three types (Experience, Explainer or Built) and each with a hook and a storyline: message, problem, benefit, tension, strongest fact, beats in order. It ranks them by the strength of their story and recommends the best. For each idea you pick, you then choose one of two angles, the voice, the reader and one of three hooks before anything is drafted.
 - **Drafts:** Claude lists the problem, the benefit and the key message of every point, and you see that table above the draft. Then it writes each post with the skill `post-writing` and the author's voice profile. Then a fresh agent runs a story check: it ranks what is wrong with each storyline and rewrites nothing. You decide which moves to make.
 - **Editor review:** a fresh agent edits the drafts with a LinkedIn editor prompt. You pick the version to take on.
 - **ChatGPT round:** Claude writes a design brief for each carousel, with the final wording of every page and the decisions you made. It gives you one prompt with the posts and the briefs. ChatGPT reviews both, and you paste both back.
