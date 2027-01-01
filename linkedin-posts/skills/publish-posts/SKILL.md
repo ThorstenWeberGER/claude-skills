@@ -86,3 +86,5 @@ procedure and timing log live in `PUBLISHING.md` where the repo has one.
   last 14 days that is not yet confirmed live there. After 14 days without appearing, report it as
   not approved and stop checking. Never resubmit while a copy is unconfirmed.
 - At most two posts per week in the group; the Tuesday/Thursday cadence already satisfies that.
+- If `SCHEDULE.md` has no Destination for a due post, ask the author where it goes before presenting
+  the packet. Never guess the destination and never default silently to the profile.
