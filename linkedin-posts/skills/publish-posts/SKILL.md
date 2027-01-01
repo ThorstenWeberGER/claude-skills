@@ -71,19 +71,18 @@ procedure and timing log live in `PUBLISHING.md` where the repo has one.
 - Report the live link to the author, plus anything that went wrong on the way, such as a group-admin
   submission that could not be withdrawn.
 
-## Groups
+## Destination: profile or group
 
-- After the profile post is live, post the same packet into both groups the author chose on 1 Jan 2027:
-  Enterprise AI & Analytics Group (https://www.linkedin.com/groups/40057/) and Data Analytics, Data
-  Science, Business Analytics, Business Intelligence, Data Scientist & Analyst
-  (https://www.linkedin.com/groups/2064830/).
-- Same text, PDF, document title and first comment. Approval differs per group, verified 1 Jan 2027:
-  Enterprise AI & Analytics held the post for admin approval, the Data Analytics group published
-  instantly. Report each copy exactly as LinkedIn showed it, check the group feed before any
-  resubmission, and never repost around a rejection.
-- At most two posts per week per group; the Tuesday/Thursday cadence already satisfies that. The Data
-  Analytics group bans AI-generated posts, so rejections there are possible for this series.
-- Check group approvals daily: search both groups for the opening line of every post submitted in the
-  last 14 days that is not yet confirmed live there. Report a copy as approved and live, with its URL,
-  the first time it appears. After 14 days without appearing, report it as not approved and stop
-  checking. Never resubmit while a copy is unconfirmed.
+- One destination per post, named in the Destination column of `SCHEDULE.md`. Plan from 1 Jan 2027:
+  about two thirds profile, one third Enterprise AI & Analytics Group
+  (https://www.linkedin.com/groups/40057/), split by topic. Profile for voice, craft and personal
+  posts. The group for enterprise AI topics such as governance, token cost and evaluation. Series
+  stay in one destination. The Data Analytics group is not used: a non-member check on 1 Jan 2027
+  showed group copies as duplicates in the profile activity, so cross-posting the same text to
+  profile and groups makes visible duplicates for everyone.
+- A group post waits for admin approval in Enterprise AI & Analytics. Report it as submitted, not
+  live. When the daily check finds it approved, add the first comment then and report the URL.
+- Check group approvals daily: search the group for the opening line of every post submitted in the
+  last 14 days that is not yet confirmed live there. After 14 days without appearing, report it as
+  not approved and stop checking. Never resubmit while a copy is unconfirmed.
+- At most two posts per week in the group; the Tuesday/Thursday cadence already satisfies that.

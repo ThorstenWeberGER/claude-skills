@@ -19,7 +19,7 @@ import sys
 ROW_RE = re.compile(
     r"^\|\s*(?P<sent>[☐☑])\s*\|\s*(?P<num>\d+)\s*\|\s*(?P<date>[^|]+?)\s*\|"
     r"\s*(?P<post>[^|]+?)\s*\|\s*(?P<text>[^|]+?)\s*\|\s*(?P<carousel>[^|]+?)\s*\|"
-    r"\s*(?P<comment>[^|]+?)\s*\|$"
+    r"\s*(?P<comment>[^|]+?)\s*(?:\|\s*(?P<destination>[^|]+?)\s*)?\|$"
 )
 LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 
@@ -46,6 +46,7 @@ def parse_schedule(text):
             "carousel_file": car_link.group(2) if car_link else "",
             "document_title": title,
             "first_comment": d["comment"].strip(),
+            "destination": (d.get("destination") or "Profile").strip(),
             "raw": line,
         })
     return rows
