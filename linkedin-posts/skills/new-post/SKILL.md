@@ -49,15 +49,17 @@ interviewing.
    types. If the core of a type stays open, that post is not written.
 
    When the author has picked the ideas, and before step 2, load `clear-writing:storyline-sketch` for its choices only:
-   for each post, two angles, the voice and the reader (this replaces the reader named above), each with a suggestion.
-   After the author picks, show three hooks per post for that angle. Wait for the picks.
+   for each post, two angles with their opening lines, the voice and the reader (this replaces the reader named above),
+   each with a suggestion. Wait for the author's answer. Both angles get written.
 2. **Write the posts in full.** Load the skill `linkedin-posts:post-writing` and follow it, with the author's
    voice from the clear-writing files it names and the pattern of the chosen type. Start with its benefit table: problem, benefit and key message of every point. Show
    the table above the draft, so the author corrects a wrong reason before the wording is polished. Also:
    - About 1,050 to 1,550 characters. The first two lines are the hook, readable before "see more".
    - Only facts from the material. No invented numbers, dates or results. Say "recently", not a time span you cannot
      prove.
-   - The hook the author picked in step 1. Write in the picked angle and voice, for the picked reader.
+   - Follow "Two versions, one post" in the post-writing skill for every post: both angles in full, in the picked voice
+     and for the picked reader, your comparison, a test reader, then one combined post with three hooks. The author accepts
+     a version before the story check.
    - One real example per post. End with one question to the reader, then at most 3 hashtags.
 
    Then load the skill `linkedin-posts:story-check` and run it on the drafts: a fresh agent ranks what is wrong with

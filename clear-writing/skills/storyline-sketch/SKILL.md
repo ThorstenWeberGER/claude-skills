@@ -14,7 +14,7 @@ description: |
 
 Agree on what the text says before you write it. A wrong point is cheap to fix in one line and costly to fix in a full draft.
 
-**Write no full text until the author agrees to the sketch.** No opening paragraph, no sample section.
+**Write no full text until the author agrees to the sketch.** No opening paragraph, no sample section. A LinkedIn post is the exception: it is short, so after the choices in section 2 it goes straight to two versions (section 6).
 
 Paths below are relative to `${CLAUDE_PLUGIN_ROOT}/skills/clear-writing`. Use the author's language in the conversation.
 
@@ -42,11 +42,13 @@ Work out four things:
 
 Your first reply always holds these choices, also when the material is clear. The author picks before you show a sketch.
 
-- **Two angles.** An angle is one claim or one story about the topic. Make them really differ, for example a story against an argument, or two different claims. Two wordings of one claim are one angle. For each, give the claim in one sentence, how the text would open and how it would end. Recommend one.
+- **Two angles.** An angle is one claim or one story about the topic. Make them really differ, for example a story against an argument, or two different claims. Two wordings of one claim are one angle. For each, give the claim in one sentence, how the text would open (the first line or two) and how it would end. Recommend one.
 - **Voice.** Name the one you suggest and one or two others (`voices/README.md`, and for a LinkedIn post also the mix style).
 - **Reader.** Name the one you suggest and one or two others. Saved readers are in `inputs/readers.md`.
 
 Keep it short enough to answer in one line, such as "angle 2, my voice, reader 1". A voice or reader the author already named is not asked again.
+
+For a LinkedIn post, the author does not pick an angle here, because both get written. Ask for voice and reader, and whether an angle should change. Then go to section 6 and skip sections 3 to 5, except the checks in section 3.
 
 ### A made-up example
 
@@ -104,6 +106,8 @@ Move on only after a clear yes and a picked opening. A new fact or a comment is 
 ## 6. Write
 
 Hand over to the writing skill: `linkedin-posts:post-writing` for a LinkedIn post, otherwise full mode of `clear-writing:clear-writing`.
+
+- **A LinkedIn post** continues with "Two versions, one post" in `post-writing`. The two angles, the voice and the reader are the plan.
 
 - **The agreed sketch is the plan.** Its message, reader, voice, format and opening count as answered, so do not ask again.
 - **Add no new point.** If writing shows a gap or a better order, say so and ask.
