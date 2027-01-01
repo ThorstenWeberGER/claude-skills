@@ -77,9 +77,10 @@ procedure and timing log live in `PUBLISHING.md` where the repo has one.
   Enterprise AI & Analytics Group (https://www.linkedin.com/groups/40057/) and Data Analytics, Data
   Science, Business Analytics, Business Intelligence, Data Scientist & Analyst
   (https://www.linkedin.com/groups/2064830/).
-- Same text, PDF, document title and first comment. Both groups require admin approval, so a group copy
-  counts as submitted, not live. Check the group feed before any resubmission, and never repost around a
-  rejection.
+- Same text, PDF, document title and first comment. Approval differs per group, verified 1 Jan 2027:
+  Enterprise AI & Analytics held the post for admin approval, the Data Analytics group published
+  instantly. Report each copy exactly as LinkedIn showed it, check the group feed before any
+  resubmission, and never repost around a rejection.
 - At most two posts per week per group; the Tuesday/Thursday cadence already satisfies that. The Data
   Analytics group bans AI-generated posts, so rejections there are possible for this series.
 - Check group approvals daily: search both groups for the opening line of every post submitted in the
