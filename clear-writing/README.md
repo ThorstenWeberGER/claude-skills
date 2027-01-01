@@ -68,7 +68,7 @@ The skill runs in one of two modes, and picking the wrong one is the most common
 
 If the structure genuinely hurts the text, the style-only pass says so in one sentence and leaves the decision to you rather than acting on it. The `--compare` guard fails a draft that lost more than 15% of the original's words. A real style edit measures +4%. A compressed rewrite of the same text measures −59%.
 
-**Before a new article or post, you agree a sketch.** The second skill, `clear-writing:storyline-sketch`, asks for voice and reader, offers two angles, then shows one short statement per part and three openings to pick from. It writes nothing in full until you say yes. Say "write it straight away" to skip it.
+**Before a new article or post, you agree a sketch.** The second skill, `clear-writing:storyline-sketch`, asks for voice and reader, offers two angles, then shows one short statement per part and three openings to pick from. It writes nothing in full until you say yes. For a LinkedIn post, both angles are written out, judged by a test reader and combined into one. Say "write it straight away" to skip it.
 
 ---
 

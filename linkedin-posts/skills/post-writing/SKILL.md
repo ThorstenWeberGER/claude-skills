@@ -30,7 +30,7 @@ prompt. [`series.md`](series.md) holds the post length and the structures used s
 
 ## 1. Before you write
 
-- **For a new post, agree a sketch first:** load `clear-writing:storyline-sketch`. It asks for voice and reader, offers two angles and shows three hooks before any draft. Skip it if the author asks for the text straight away, already agreed a sketch, or runs `/linkedin-posts:new-post`.
+- **For a new post, agree a sketch first:** load `clear-writing:storyline-sketch`. It asks for voice and reader and offers two angles. Then follow "Two versions, one post" below. Skip both if the author asks for the text straight away, already agreed a sketch, or runs `/linkedin-posts:new-post`.
 - **For a LinkedIn post, pick the type first:** Experience, Explainer or Built. [`post-types.md`](post-types.md) has the questions that
   find it, the pattern, what must be true and what to ask the author.
 - **For an Explainer or Built post, fill in the reader profile and the argument** as `references/argument.md` of clear-writing says.
@@ -39,14 +39,32 @@ prompt. [`series.md`](series.md) holds the post length and the structures used s
 - **An Experience post** may have one row only: what went wrong, and what the reader avoids by knowing it. It opens with the
   moment.
 
+### Two versions, one post
+
+For every new post, unless the author asked for the text straight away. Sections 2 and 3 apply to all versions.
+
+1. **Write both angles in full.** Same facts, same reader, same voice. Each gets its own opening and order. Check the story facts before writing: a made-up example is visible as one.
+2. **Compare them yourself.** Answer two questions, each with the reason: Which is more interesting to read? Which gets more people to open and click? The first two lines decide the second one. This is a judgement, not a measurement: say so.
+3. **Ask a test reader.** Start one fresh agent for each reader of the post (for LinkedIn usually two: recruiter and data engineer, from `inputs/readers.md` of clear-writing). Do not give it your judgement. Prompt:
+
+   > You are this reader: [role, wants, what stops them, already knows, usually doubts]. You scroll LinkedIn and see these two posts. Text A: [...]. Text B: [...].
+   > Which one is more interesting to you, and why? Which one would you open and click, and why?
+   > For each post: quote the line where you would stop reading, and the part you would keep.
+   > Rewrite nothing and invent no facts.
+
+4. **Combine them into one post** that is more interesting and gets more clicks: usually the stronger opening of one and the stronger body of the other. Add no new fact. Where the readers disagree, say which one you followed and why. If no agent can be started, judge as that reader yourself and say so.
+5. **Show, in this order:** the combined post; your two answers and the test readers' answers in a few lines each; three openings for the combined post (`references/headlines.md`), the used one first; then both versions, so the author can go back. Wait for the author.
+
+Then run sections 4 to 6 on the version the author accepts.
+
 ## 2. Rules for posts
 
 The voice file and the shared files set words and sentences. These rules are only for posts and carousel pages.
 
 - **Opening:** start with the strongest real moment or number. The first lines must work alone, before "see more". No
   announcement lines such as "Here's how", "Let me explain" or "A thread".
-- **Hook:** write it as `references/headlines.md` of clear-writing says: six, then the best three with one recommended. The author
-  picks before you draft. Without a sketch, show the other two below the draft.
+- **Hook:** write it as `references/headlines.md` of clear-writing says: six, then the best three with one recommended. Show the other
+  two below the draft.
 - **Person:** write as "I", about what you built, tested, saw and learned.
 - **Facts:** never invent feelings, scenes, quotes, numbers or results. If a human moment would help, ask the author for it. The one
   exception is a made-up example the author asks for, worded so the reader sees it is one (`clear-writing:storyline-sketch`).
